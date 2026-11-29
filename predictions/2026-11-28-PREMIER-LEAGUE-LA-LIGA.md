@@ -332,3 +332,153 @@ det spel som uttrycker den nya matchbilden i Ipswich är Ipswich över 0,5, och 
 `PRIS EJ TILLGÄNGLIGT`. Av de positioner som ännu inte sparkat igång ligger därmed 95 kr på
 Elche–Atlético under 2,5 och 30 kr på Alavés under 0,5 — båda på att målen uteblir, och
 dagens enda position på motsatt tes är borta.
+
+---
+
+## 📊 Efteranalys
+
+**90 minuter:** inga förlängningar — samtliga sju matcher är enkelmatcher i serierna.
+Ett mål föll i ordinarie tilläggstid och räknas: Schades 90+1 i Old Trafford, i en match
+som passerat 2,5 redan i 32:a minuten. Dagens övriga mål kom mellan 5:e och 82:a
+minuten. Bellingham blev utvisad i 88:e, efter dagens sista mål.
+
+### Resultat
+
+| Match | Resultat | Nyckelhändelser |
+|---|---|---|
+| Real Betis – Rayo Vallecano | 0–1 | De Frutos 72' (Isi Palazón) · Audero höll nollan · Betis bytte Antony, Bellerín och Cucho samtidigt i 63:e |
+| Leeds United – Coventry City | 3–0 | Calvert-Lewin 40' · Longstaff 45' och 66' · Coventry gjorde fyrdubbelt byte i 64:e vid 2–0 |
+| Manchester United – Brentford | 0–4 | C. Wilson 19' och 32' · Ajer 82' · Schade 90+1' · Pochettinos första hemmamatch, Brentfords första seger på Old Trafford sedan 1937 |
+| Málaga – Athletic Club | 3–4 | Sancet 27' · Berenguer 34' · Cajuste 36' · N. Williams 38' · Rincón 44' · A. Niño 49' och 82' · 4–1 i paus, fem mål på arton minuter före vilan |
+| Elche – Atlético Madrid | 2–3 | Grimaldo 5' (straff) · Lee Kang-in 7' · Martim Neto 26' · J. Álvarez 41' · Sangaré 48' · 0–2 efter sju minuter |
+| Ipswich Town – Aston Villa | 2–2 | Alysson 16' · Emersonn 18' · João Gomes 27' · Leif Davis 56' · Villa tappade ledningen två gånger |
+| Real Madrid – Alavés | 1–2 | Toni Martínez 22' · Á. Pérez 61' (Mariano Díaz) · Mbappé 69' (Bellingham) · Bellingham rött 88' · Real Madrids svit på tio raka bruten |
+
+### Marknader
+
+| Match | Marknad | Sannolikhet | Odds | Insats | Utfall | Resultat |
+|---|---|---|---|---|---|---|
+| Betis–Rayo | Under 2,5 | 49% (43–56%) | 2,43 | 50 kr | 1 mål | ✅ +71,50 kr |
+| Betis–Rayo | Över 2,5 | 51% | 1,53 | — | 1 mål | ❌ |
+| Betis–Rayo | BTTS-Nej | 50% | 2,23 | — | 0–1 | ✅ |
+| Betis–Rayo | Betis över 1,5 | 52% | `PRIS EJ TILLGÄNGLIGT` | — | 0 mål | ❌ |
+| Leeds–Coventry | Under 2,5 | 51% | 2,17 | — | 3 mål | ❌ |
+| Leeds–Coventry | Över 2,5 | 49% | 1,67 | — | 3 mål | ✅ |
+| Leeds–Coventry | BTTS | 52% | 1,80 | — | 3–0 | ❌ |
+| Leeds–Coventry | Coventry över 0,5 | 67% | `PRIS EJ TILLGÄNGLIGT` | — | 0 mål | ❌ |
+| United–Brentford | Över 2,5 | 60% | 1,58 | — | 4 mål | ✅ |
+| United–Brentford | BTTS | 62% | 1,50 | — | 0–4 | ❌ |
+| United–Brentford | Under 2,5 | 40% | 2,35 | — | 4 mål | ❌ |
+| United–Brentford | Brentford över 1,5 | 52% | `PRIS EJ TILLGÄNGLIGT` | — | 4 mål | ✅ |
+| Málaga–Athletic | Under 2,5 | 64% (56–70%) | 1,89 | 110 kr | 7 mål | ❌ −110 kr |
+| Málaga–Athletic | BTTS-Nej | 57% | 1,93 | — | 3–4 | ❌ |
+| Málaga–Athletic | Över 2,5 | 36% | 1,87 | — | 7 mål | ✅ |
+| Málaga–Athletic | Athletic över 1,5 | 42% | `PRIS EJ TILLGÄNGLIGT` | — | 4 mål | ✅ |
+| Elche–Atlético | Under 2,5 | 57% (48–64%) | 2,40 | 95 kr | 5 mål | ❌ −95 kr |
+| Elche–Atlético | BTTS-Nej | 59% | 2,02 | — | 2–3 | ❌ |
+| Elche–Atlético | Över 2,5 | 43% | 1,55 | — | 5 mål | ✅ |
+| Elche–Atlético | Atlético över 1,5 | 51% | `PRIS EJ TILLGÄNGLIGT` | — | 3 mål | ✅ |
+| Ipswich–Villa | Över 2,5 | 61% (53–68%) | 1,55 | dragen 17:40 | 4 mål | ✅ — hade gett +24,75 kr |
+| Ipswich–Villa | BTTS | 65% | 1,49 | — | 2–2 | ✅ |
+| Ipswich–Villa | Ipswich vinst | 36% | 3,45 | — | oavgjort | ❌ |
+| Ipswich–Villa | Ipswich över 1,5 | 51% | `PRIS EJ TILLGÄNGLIGT` | — | 2 mål | ✅ |
+| Real Madrid–Alavés | Alavés under 0,5 | 58% (50–64%) | 1,85 | 30 kr | 2 mål | ❌ −30 kr |
+| Real Madrid–Alavés | Under 2,5 | 37% | 3,40 | — | 3 mål | ❌ |
+| Real Madrid–Alavés | Real Madrid över 1,5 | 72% | 1,15 | — | 1 mål | ❌ |
+| Real Madrid–Alavés | Real Madrid över 2,5 | 47% | 1,66 | — | 1 mål | ❌ |
+| Real Madrid–Alavés | Över 2,5 | 63% | 1,30 | — | 3 mål | ✅ |
+
+Tjugonio bedömda marknader gav **13 träffar mot 15,3 förväntade** räknat på filens egna
+sannolikheter. Av de sex lagtotaler som saknade pris landade fyra.
+
+### Skott på mål
+
+| Lag | Spelare | Linje | Sannolikhet | Minuter | Skott på mål | Utfall |
+|---|---|---|---|---|---|---|
+| Betis | Antony | 1+ | 76% | 63 | ej bedömbar | ej bedömbar |
+| Betis | Isco | 1+ | 63% | 90 | 3 | ✅ |
+| Betis | Cucho Hernández | 1+ | 50% | 63 | 1 | ✅ |
+| Rayo | Sergio Camello | 1+ | 69% | 73 | 2 | ✅ |
+| Rayo | Jorge de Frutos | 1+ | 55% | 90 | 1 (mål 72') | ✅ |
+| Rayo | Álvaro García | 1+ | 36% | 65 | ej bedömbar | ej bedömbar |
+| Leeds | Dominic Calvert-Lewin | 1+ | 66% | 77 | 1+ (mål 40') | ✅ |
+| Leeds | Noah Okafor | 1+ | 33% | 70 | ej bedömbar | ej bedömbar |
+| Leeds | Harry Wilson | — | `underlag saknas` | 20 (inhopp 70') | ej bedömbar | ej bedömbar |
+| Coventry | Jack Rudoni | 1+ | 47% | 90 | ej bedömbar | ej bedömbar |
+| Coventry | Brandon Thomas-Asante | 1+ | 36% | 26 (inhopp 64') | ej bedömbar | ej bedömbar |
+| Coventry | Gustavo Hamer | — | `underlag saknas` | 77 | ej bedömbar | ej bedömbar |
+| United | Bryan Mbeumo | 1+ | 69% | 45 (inhopp 45', bänkad) | ej bedömbar | ej bedömbar |
+| United | Bruno Fernandes | 1+ | 63% | 90 | ej bedömbar | ej bedömbar |
+| United | Matheus Cunha | 1+ | 52% | 27 (inhopp 63', bänkad) | ej bedömbar | ej bedömbar |
+| Brentford | Mikkel Damsgaard | 1+ | 28% | 70 | ej bedömbar | ej bedömbar |
+| Brentford | Callum Wilson | 1+ | 12% | 90 | 2+ (mål 19', 32') | ✅ |
+| Brentford | Yehor Yarmoliuk | — | `underlag saknas` | 0 (spelade inte) | — | ❌ minuter |
+| Málaga | Adrián Niño | 1+ | 76% | 90 | 2+ (mål 49', 82') | ✅ |
+| Málaga | Chupete | 1+ | 46% | 45 (inhopp 46', bänkad) | ej bedömbar | ej bedömbar |
+| Málaga | David Larrubia | 1+ | 27% | 90 | ej bedömbar | ej bedömbar |
+| Athletic | Iñaki Williams | 1+ | 63% | 90 | 1 | ✅ |
+| Athletic | Oihan Sancet | 1+ | 49% | 62 | 2 (mål 27') | ✅ |
+| Athletic | Álex Berenguer | 1+ | 44% | 72 | 1 (mål 34') | ✅ |
+| Elche | Fernando Niño | 1+ | 54% | 85 | ej bedömbar | ej bedömbar |
+| Elche | Lucas Cepeda | 1+ | 50% | 76 | 1 | ✅ |
+| Elche | Gonzalo Villar | 1+ | 34% | 76 | ej bedömbar | ej bedömbar |
+| Atlético | Julián Álvarez | 1+ | 67% | 90 | 2 (mål 41') | ✅ |
+| Atlético | Álex Baena | 1+ | 63% | 56 | ej bedömbar | ej bedömbar |
+| Atlético | Álex Grimaldo | 1+ | 56% | 90 | 1 (straffmål 5') | ✅ |
+| Ipswich | Julio Enciso | 1+ | 56% | 90 | ej bedömbar | ej bedömbar |
+| Ipswich | Emersonn | 1+ | 30% | 75 | 1+ (mål 18') | ✅ |
+| Ipswich | Abdul Fatawu | — | `underlag saknas` | 90 | ej bedömbar | ej bedömbar |
+| Villa | Nicolas Jackson | 1+ | 63% | 84 | ej bedömbar | ej bedömbar |
+| Villa | John McGinn | — | `underlag saknas` | 78 | ej bedömbar | ej bedömbar |
+| Villa | Emiliano Buendía | — | `underlag saknas` | 0 (oanvänd avbytare) | — | ❌ minuter |
+| Real Madrid | Kylian Mbappé | 2+ | 74% | 90 | 4 (mål 69') | ✅ |
+| Real Madrid | Jude Bellingham | 1+ | 66% | 88 (rött kort) | ej bedömbar | ej bedömbar |
+| Real Madrid | Arda Güler | 1+ | 60% | 60 | ej bedömbar | ej bedömbar |
+| Alavés | Lucas Boyé | 1+ | 71% | 0 (oanvänd avbytare) | — | ❌ minuter |
+| Alavés | Mariano Díaz | 1+ | 54% | 77 | ej bedömbar | ej bedömbar |
+| Alavés | Ángel Pérez | 1+ | 53% | 77 | 1 (mål 61') | ✅ |
+
+Fyrtiotvå rader, samtliga med namn och samtliga med verifierad minutsiffra.
+**Sjutton rader gick att avgöra och sexton landade.** Tre rader föll på noll speltid:
+två oanvända avbytare och en spelare som inte var i matchtruppen. Fyra rader som
+skrevs mot en förväntad elva kom in från bänken i stället för att starta — en av dem
+dagens näst högst skattade rad. Filens notering att en av Alavés startspelare stod
+utanför elvan var fel: han startade och assisterade 2–0.
+
+### Kuponger
+
+Ett enda kupongset, lagt 13:00. Tillägget 17:40 drog kupong 3 före avspark.
+
+| Kupong | Resultat | Fallet ben |
+|---|---|---|
+| 1 — Ankare: Málaga–Athletic under 2,5, 110 kr @ 1,89 | ❌ −110 kr | 7 mål, 4–1 redan i paus |
+| 2 — Huvudspel: Elche–Atlético under 2,5, 95 kr @ 2,40 | ❌ −95 kr | 5 mål, 0–2 efter sju minuter |
+| 3 — Hedge: Ipswich–Villa över 2,5, 45 kr @ 1,55 | dragen 17:40 (0 kr) | — (hade landat på 2–2) |
+| 4 — Uppsida: Betis–Rayo under 2,5, 50 kr @ 2,43 | ✅ +71,50 kr | — |
+| Singel: Alavés under 0,5, 30 kr @ 1,85 | ❌ −30 kr | Alavés gjorde två |
+
+### Totalt: 1/3 kuponger · 0/1 singlar · −163,50 kr
+
+Fyra kuponger publicerade, tre spelade, 255 kr i kupongbudget plus 30 kr i singel.
+Kupongnetto −133,50 kr, singelnetto −30,00 kr.
+
+Priserna är indikativa, hämtade ur previewmaterial 26–27 november. Räknat på filens
+egna rättvisa odds (2,04 på den enda vinnaren) blir dagen −183 kr; spannet är −183 till
+−164 kr och den högre posten används.
+
+### Orsak
+
+| Spel | Utfall | Orsak |
+|---|---|---|
+| Málaga–Athletic under 2,5 | −110 kr | Recensbias — tre bortamatcher med ett mål var lästes som anfallstak, gästerna gjorde fyra på arton minuter |
+| Elche–Atlético under 2,5 | −95 kr | Narrativbias — motargumentet namngav exakt förlustscenariot, gästernas produktion, och flyttade ingen insats |
+| Betis–Rayo under 2,5 | +71,50 kr | Bra beslut — brytpunkten låg under bandets nedre kant, och matchen gav ett mål |
+| Ipswich–Villa över 2,5 (dragen) | 0 kr | Bra beslut — bekräftad elva sänkte skattningen under brytpunkten; utfallet retirerar inte beslutet |
+| Alavés under 0,5 | −30 kr | Dålig sannolikhet — 58% nolla mot ett lag som gjort mål i hälften av sina bortamatcher, och målet kom i 22:a från en spelare utanför filens läsning |
+| Leeds–Coventry under 2,5 (passad) | 0 kr | Bra beslut — passet på korrelation undvek en fjärde position på samma tes, och marknaden föll |
+| United–Brentford över 2,5 (passad) | 0 kr | Bra beslut — EV var negativ på priset; 0–4 ändrar inte räkningen |
+| Dagens exponering som helhet | −163,50 kr | Korrelation — när hedgen drogs låg 285 av 285 kr på att målen uteblir, och ingen position kunde överleva en målrik dag |
+
+**Lärdom:** när en bekräftad elva drar dagens enda position på motsatt tes ska den
+kvarvarande exponeringen räknas om, inte bara beskrivas. Filen skrev själv ut att
+motvikten var borta och lät ändå 125 kr ligga kvar oförändrat på samma tes.
