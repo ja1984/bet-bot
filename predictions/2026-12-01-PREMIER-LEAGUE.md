@@ -69,3 +69,63 @@ Flemming och Philogene ligger utanför den förväntade elvan, och Gbohos siffra
 ## 🟨 Kort
 
 Andrew Kitchen ligger på 3,2 gula per match över sex Premier League-matcher i karriären, 3,75 över de fyra han dömde 2025/26. Inget kortspel — säsongsunderlaget är för tunt och ingen linje går att få.
+
+---
+
+## 📊 Efteranalys
+
+**90 minuter:** Premier League spelas i enkelmatch och **ingen förlängning förekom**. Båda målen föll inom ordinarie tid — **42'** och **88'** — och inget mål föll i tilläggstid. Källorna anger det andra målet till 86'–88' (TNT 86', beIN 87', Sky/Sports Mole/Scoremondo/Global Sports Archive 88'); oavsett vilken siffra som används ligger målet inom 90 minuter och ingen marknad byter utfall. **Över 2,5 och BTTS avgörs därmed på 2–0**, inte på något senare tillägg.
+
+### Resultat
+| Match | Resultat | Nyckelhändelser |
+|---|---|---|
+| Coventry – Ipswich | **2–0** (1–0) | Brandon Thomas-Asante 42' (VAR-kontroll för offside, målet godkänt) och 88' (retur efter inhopparen Mason-Clark, Rudoni noterad för passningen). Skott 21–13, **på mål 8–2**. Gula kort: Fatawu Issahaku 57' och Jack Clarke 78' — båda Ipswich, Coventry noll. Coventrys första hemmanolla för säsongen; Ipswich utan seger på sju. |
+
+### Marknader
+| Match | Marknad | Sannolikhet | Odds | Insats | Utfall | Resultat |
+|---|---|---|---|---|---|---|
+| Coventry – Ipswich | **Över 2,5** | 67% (61–72%) | 1,72 | 100 kr | 2 mål | ❌ −100 kr |
+| Coventry – Ipswich | Över 1,5 | 86% (83–89%) | `PRIS EJ TILLGÄNGLIGT` | — | 2 mål | ✅ (ej spelbar) |
+| Coventry – Ipswich | Ipswich över 0,5 | 80% (75–85%) | `PRIS EJ TILLGÄNGLIGT` | — | 0 mål | ❌ (ej spelbar) |
+| Coventry – Ipswich | BTTS | 62% (56–67%) | 1,57 | — | Ipswich 0 mål | ❌ (avstådd) |
+| Coventry – Ipswich | BTTS + över 2,5 | 53% | 1,95 | — | 2–0 | ❌ (avstådd) |
+| Coventry – Ipswich | Ipswich vinst | 37% | 2,85 | — | 0–2 | ❌ (avstådd) |
+| Coventry – Ipswich | Coventry vinst | 41% | 2,35 | — | 2–0 | ✅ (avstådd) |
+| Coventry – Ipswich | BTTS-Nej | 38% | 2,28 | — | 2–0 | ✅ (avstådd) |
+| Coventry – Ipswich | Under 2,5 | 33% | 2,10 | — | 2 mål | ✅ (avstådd) |
+
+Nio bedömda marknader, **fyra landade** — men ingen av de fyra var spelad, och ingen av dem var spelbar till ett pris filen hade. Summan av de nio skattningarna ger 5,0 förväntade träffar.
+
+### Skott på mål
+| Lag | Spelare | Linje | Sannolikhet | Minuter | Skott på mål | Utfall |
+|---|---|---|---|---|---|---|
+| Coventry | Gboho | 1+ | 63% | 77' (ut 77') | 1 (räddad 24'; även utanför 14') | ✅ |
+| Ipswich | Enciso | 1+ | 63% | 90' | 1–2 (räddad 17'; ESPN:s skottkarta anger även 30') | ✅ |
+| Coventry | Rudoni | 1+ | 46% | 90+2' (ut 90+2') | 0 (blockad 5', utanför 13') | ❌ |
+| Ipswich | Flemming | 1+ | 42% | 19' + tillägg (in 71') | 0 (nick utanför 90+4') | ❌ |
+| Coventry | Torp | 1+ | 39% | 77' (ut 77') | 0 (tre avslut 27', 51', 59' — blockade/utanför) | ❌ |
+| Ipswich | Philogene | 1+ | 39% | 58' (ut 58') | ej bedömbar | — |
+| Coventry | Chérif | — | underlag saknades | 0' + tillägg (in 90+2') | ej bedömbar | — |
+| Ipswich | Emersonn | — | underlag saknades | 71' (ut 71') | 0 (nick utanför 15') | ❌ |
+
+**Samtliga åtta rader har verifierad speltid; fem av åtta gick att avgöra mot 1+-linjen och två landade mot 2,53 förväntade.** Ingen rad föll på noll speltid — men **tre av de åtta minutsiffrorna är ändå det som bär utfallet**: Flemming hann 19 minuter av de 90 hans 42% var skattade på, Philogene byttes ut i 58:e och Chérif kom in i 90+2 och hade aldrig en speltid att skjuta på. Ipswich hade **2 skott på mål totalt** och Enciso stod för minst ett av dem, vilket gör det mekaniskt osannolikt att Philogenes obedömbara rad landade — men det är härlett och skrivs inte som utfall. Förhandsanalysens egna förbehåll höll: både Flemming och Philogene flaggades som utanför den förväntade elvan, och båda föll.
+
+### Kuponger
+| Kupong | Resultat | Fallet ben |
+|---|---|---|
+| — | **Inga kuponger publicerades** | Enmatchskväll; två ben på samma nittio minuter är ingen kupong (**H1**, **H4**) |
+
+### Totalt: 0/0 kuponger · 0/1 singlar · −100 kr
+
+Priset 1,72 är indikativt ur förhandsmaterialet (**I7**). Eftersom kvällens enda position **förlorade hela insatsen** är −100 kr detsamma på varje pris; inget spann finns att redovisa.
+
+### Orsak
+
+| Spel | Utfall | Orsak |
+|---|---|---|
+| Över 2,5 (100 kr @ 1,72) | −100 kr | **Varians på utfallet, dålig tolkning i underlaget** — 34 avslut och 10 på mål gav 2 mål, men den bimodala hemmaläsningen (0, 0, 4, 0, 3, 3) vilade på sex matcher och **A3** kräver åtta. |
+| BTTS 1,57 (avstådd) | 0 kr | **Bra beslut** — brytpunkten 63,7% låg över skattningen 62%, och Ipswich nollades. |
+| Under 2,5 2,10 · BTTS-Nej 2,28 (avstådda) | 0 kr | **Varians** — båda är spegelbilder av samma 67%-skattning; att de landar en gång motbevisar den inte. |
+| Coventry vinst 2,35 (avstådd) | 0 kr | **Bra beslut** — 41% mot brytpunkt 42,6%, ett korrekt marginellt pass som råkade landa. |
+| Över 1,5 (utpekad bästa marknad, ej prissatt) | 0 kr | **Informationsmiss** — filens egen toppmarknad gick inte att prissätta (**K4c**) och landade. Noteras utan att argumenteras ur vinnaren: samma post har både landat (7 nov, fyra av fem) och fallit (24 nov, tre av fyra) på senare kvällar. |
+| Coventry över 1,5 (aldrig prissatt) | 0 kr | **Dåligt marknadsval** — matchbilden sa att Coventry gör målen, men lagtotalen som uttrycker just det söktes aldrig (**K4b**); den landade. |
