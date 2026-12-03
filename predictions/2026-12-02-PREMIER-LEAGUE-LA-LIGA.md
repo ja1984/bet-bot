@@ -322,3 +322,169 @@ Fermín López ligger på 1,25 men är avstängd och listas inte. En rad utan un
 ## 🟨 Kort
 
 Kvällens kortrikaste domare är Darren England i Newcastle–Manchester United med 4,50 gula per match över 22 matcher förra säsongen, mot ett ligasnitt på 3,83 — och matchen har både ett jumbolag under press och en fientlig bortaplan. Inget kortspel ändå: ingen kortlinje gick att hämta för någon match, och ett kortspel utan pris är en åsikt, inte ett spel.
+
+---
+
+## 📊 Efteranalys
+
+**90 minuter:** Samtliga tio matcher är ligamatcher utan förlängning, så hela facit avgörs på ordinarie tid inklusive tilläggstid. Tre mål föll i tilläggstid och räknas alla: Liverpools 2–1 i 90+5, Chelseas två vändningsmål i 90+4 och 90+6, samt Hulls kvitteringsstraff i 45+10. Inget mål har räknats bort.
+
+### Resultat
+
+| Match | Resultat | Nyckelhändelser |
+|---|---|---|
+| Real Sociedad – Real Madrid | 0–4 | 0–0 i halvtid; Camavinga 51', Rüdiger 65' (nick), Güler 71' (frispark), Vinícius Júnior 76' |
+| Liverpool – Sunderland | 2–1 | Wirtz 9', Isidor 33', Barcola 90+5' |
+| Chelsea – Crystal Palace | 2–1 | Mateta 49', Colwill 90+4', Estêvão 90+6' |
+| Manchester City – Leeds | 2–0 | Enzo Fernández 28', Haaland 40' |
+| Hull City – Nottingham Forest | 1–1 | Yates 43', McBurnie 45+10' (straff) |
+| Brentford – Arsenal | 1–1 | Eze 29', Ouattara 88' |
+| Newcastle – Manchester United | 2–1 | Barnes 30', Barnes 85', Shaw 88' (nick) |
+| Aston Villa – Everton | 2–1 | O'Brien 7' (nick), João Gomes 60', Madjo 75' |
+| Bournemouth – Brighton | 0–0 | Mållöst; 1 skott på mål per lag efter paus |
+| Barcelona – Atlético Madrid | 2–1 | Raphinha 27' (straff), Lamine Yamal 50', Jonathan David 88' |
+
+Inga röda kort i någon av de tio matcherna. Kvällens kortrikaste match blev Aston Villa–Everton med sju gula, följd av Newcastle–Manchester United med sex.
+
+### Marknader
+
+| Match | Marknad | Sannolikhet | Odds | Insats | Utfall | Resultat |
+|---|---|---|---|---|---|---|
+| Real Sociedad – Real Madrid | Över 2,5 | 73% | 1,27 | — | 4 mål | ✅ |
+| Real Sociedad – Real Madrid | BTTS | 62% | 1,42 | — | Sociedad nollades | ❌ |
+| Real Sociedad – Real Madrid | Real Madrid över 1,5 | 65% | 1,25 | — | 4 mål | ✅ |
+| Real Sociedad – Real Madrid | Real Madrid över 2,5 | 30% | 1,85 | — | 4 mål | ✅ |
+| Liverpool – Sunderland | **BTTS-Nej** | 65% | 1,86 | **100 kr (kupong 1)** | Isidor 33' | ❌ |
+| Liverpool – Sunderland | Under 2,5 | 51% | 2,50 | — | 3 mål, det sista i 90+5 | ❌ |
+| Liverpool – Sunderland | Liverpool vinst till noll | 45% | 1,91 | — | 2–1 | ❌ |
+| Liverpool – Sunderland | Sunderland under 0,5 | 65% | `PRIS EJ TILLGÄNGLIGT` | — | 1 mål | ❌ |
+| Chelsea – Crystal Palace | BTTS-Nej | 51% | 2,38 | — | Båda gjorde mål | ❌ |
+| Chelsea – Crystal Palace | Över 2,5 | 55% | 1,45 | — | 3 mål | ✅ |
+| Chelsea – Crystal Palace | Chelsea vinst | 56% | 1,55 | — | 2–1 | ✅ |
+| Chelsea – Crystal Palace | Chelsea över 1,5 | 62% | `PRIS EJ TILLGÄNGLIGT` | — | 2 mål | ✅ |
+| Manchester City – Leeds | Under 2,5 | 45% | 2,30 | — | 2 mål | ✅ |
+| Manchester City – Leeds | BTTS-Nej | 47% | 2,17 | — | Leeds nollades | ✅ |
+| Manchester City – Leeds | City vinst | 52% | 1,63 | — | 2–0 | ✅ |
+| Manchester City – Leeds | Leeds under 1,5 | 70% | `PRIS EJ TILLGÄNGLIGT` | — | 0 mål | ✅ |
+| Hull City – Nottingham Forest | **Forest under 1,5** | 71% | 1,80 | **100 kr (kupong 1)** | 1 mål | ✅ |
+| Hull City – Nottingham Forest | Under 2,5 | 55% | 1,83 | — | 2 mål | ✅ |
+| Hull City – Nottingham Forest | BTTS | 48% | 1,76 | — | Båda gjorde mål | ✅ |
+| Hull City – Nottingham Forest | Hull vinst | 36% | 3,90 | — | 1–1 | ❌ |
+| Brentford – Arsenal | Under 2,5 | 52% | 2,02 | — | 2 mål | ✅ |
+| Brentford – Arsenal | BTTS-Nej | 34% | 2,12 | — | Båda gjorde mål | ❌ |
+| Brentford – Arsenal | Brentford eller oavgjort | 51% | 1,86 | — | 1–1 | ✅ |
+| Brentford – Arsenal | Arsenal under 1,5 | 64% | `PRIS EJ TILLGÄNGLIGT` | — | 1 mål | ✅ |
+| Newcastle – Manchester United | Över 2,5 | 50% | 1,48 | — | 3 mål | ✅ |
+| Newcastle – Manchester United | BTTS | 41% | 1,42 | — | Båda gjorde mål | ✅ |
+| Newcastle – Manchester United | Newcastle vinst | 45% | 2,25 | — | 2–1 | ✅ |
+| Newcastle – Manchester United | United under 1,5 | 68% | `PRIS EJ TILLGÄNGLIGT` | — | 1 mål | ✅ |
+| Aston Villa – Everton | **Under 2,5** | 56% | 2,10 | **80 kr (kupong 2)** | 3 mål | ❌ |
+| Aston Villa – Everton | BTTS | 44% | 1,64 | — | Båda gjorde mål | ✅ |
+| Aston Villa – Everton | Villa vinst | 47% | 1,93 | — | 2–1 | ✅ |
+| Aston Villa – Everton | Everton under 1,5 | 74% | `PRIS EJ TILLGÄNGLIGT` | — | 1 mål | ✅ |
+| Bournemouth – Brighton | **Under 2,5** | 55% | 2,18 | **80 kr (kupong 2)** | 0 mål | ✅ |
+| Bournemouth – Brighton | BTTS-Nej | 50% | 2,35 | — | 0–0 | ✅ |
+| Bournemouth – Brighton | Bournemouth vinst | 45% | 2,15 | — | 0–0 | ❌ |
+| Bournemouth – Brighton | Brighton under 1,5 | 68% | `PRIS EJ TILLGÄNGLIGT` | — | 0 mål | ✅ |
+| Barcelona – Atlético Madrid | Över 2,5 | 73% | 1,24 | — | 3 mål | ✅ |
+| Barcelona – Atlético Madrid | BTTS | 68% | 1,40 | — | Båda gjorde mål | ✅ |
+| Barcelona – Atlético Madrid | Barcelona vinst | 65% | 1,38 | — | 2–1 | ✅ |
+| Barcelona – Atlético Madrid | Barcelona över 2,5 | 50% | `PRIS EJ TILLGÄNGLIGT` | — | 2 mål | ❌ |
+
+Fyrtio bedömda marknader, varav fyra spelade och tjugonio landade. Av de trettiosex ospelade landade tjugosju. Åtta marknader saknade pris helt och sex av dem landade — och de fyra som uttryckligen pekades ut som sin matchs bästa marknad utan hämtbart pris landade alla fyra.
+
+### Skott på mål
+
+| Lag | Spelare | Linje | Sannolikhet | Minuter | Skott på mål | Utfall |
+|---|---|---|---|---|---|---|
+| Real Madrid | Mbappé | 1+ | 93% | 83 (ut 83') | 3 | ✅ |
+| Real Sociedad | Oyarzabal | 1+ | 68% | 80 (ut 80') | 1 | ✅ |
+| Real Sociedad | Sučić | 1+ | 60% | 90 | 0 | ❌ |
+| Real Madrid | Güler | 1+ | 58% | 80 (ut 80') | 1 | ✅ |
+| Real Madrid | Vinícius Júnior | 1+ | underlag saknas | 90 | 2 | ✅ |
+| Real Sociedad | Kubo | 1+ | underlag saknas | 0 (oanvänd avbytare) | — | ❌ |
+| Liverpool | Isak | 1+ | 72% | 90 | 0 | ❌ |
+| Liverpool | Szoboszlai | 1+ | 59% | 90 | 1 | ✅ |
+| Sunderland | Brobbey | 1+ | 59% | 0 (ej i matchtruppen) | — | ❌ |
+| Liverpool | Wirtz | 1+ | underlag saknas | 90 | 2 | ✅ |
+| Sunderland | Isidor | 1+ | underlag saknas | 90 | 1 | ✅ |
+| Sunderland | Rigg | 1+ | underlag saknas | 90 | 0 | ❌ |
+| Chelsea | Neto | 1+ | 66% | 90 | 0 | ❌ |
+| Chelsea | Palmer | 1+ | 56% | 90 | 2 | ✅ |
+| Crystal Palace | Strand Larsen | 1+ | 59% | 21 (in 69') | 0 | ❌ |
+| Chelsea | Rogers | 1+ | 53% | 90 | 2 | ✅ |
+| Crystal Palace | Mateta | 1+ | underlag saknas | 69 (ut 69') | 1 | ✅ |
+| Crystal Palace | Pino | 1+ | underlag saknas | 69 (ut 69') | 1 | ✅ |
+| Manchester City | Haaland | 1+ | 83% | 90 | 1 | ✅ |
+| Leeds | Calvert-Lewin | 1+ | 69% | 90 | 0 | ❌ |
+| Manchester City | Foden | 1+ | underlag saknas | 0 (oanvänd avbytare) | — | ❌ |
+| Manchester City | Cherki | 1+ | underlag saknas | 0 (oanvänd avbytare) | — | ❌ |
+| Leeds | Okafor | 1+ | underlag saknas | 70 (ut 70') | 0 | ❌ |
+| Leeds | Aaronson | 1+ | underlag saknas | 12 (in 78') | 0 | ❌ |
+| Hull City | McBurnie | 1+ | underlag saknas | 90 | 1 | ✅ |
+| Hull City | Belloumi | 1+ | underlag saknas | 76 (ut 76') | 0 | ❌ |
+| Nottingham Forest | Delap | 1+ | underlag saknas | 60 (ut 60') | 0 | ❌ |
+| Nottingham Forest | Gibbs-White | 1+ | underlag saknas | 90 | 2 | ✅ |
+| Arsenal | Havertz | 1+ | 53% | 5 (in 85') | 0 | ❌ |
+| Brentford | Schade | 1+ | underlag saknas | 90 | 2 | ✅ |
+| Brentford | Lewis-Potter | 1+ | underlag saknas | 79 (ut 79') | 1 | ✅ |
+| Brentford | Ouattara | 1+ | underlag saknas | 90 | 1 | ✅ |
+| Arsenal | Ødegaard | 1+ | underlag saknas | 90 | 0 | ❌ |
+| Arsenal | Eze | 1+ | underlag saknas | 90 | 2 | ✅ |
+| Manchester United | Mbeumo | 1+ | 66% | 45 (in 45') | 1 | ✅ |
+| Manchester United | Bruno Fernandes | 1+ | 60% | 90 | 0 | ❌ |
+| Newcastle | Barnes | 1+ | 56% | 90 | 3 | ✅ |
+| Manchester United | Cunha | 1+ | 53% | 29 (in 61') | 0 | ❌ |
+| Everton | Barry | 1+ | 74% | 82 (ut 82') | 0 | ❌ |
+| Aston Villa | Jackson | 1+ | 66% | 74 (ut 74') | 0 | ❌ |
+| Aston Villa | Manzambi | 1+ | 54% | 85 (ut 85') | 1 | ✅ |
+| Everton | Dewsbury-Hall | 1+ | 53% | 90 | 1 | ✅ |
+| Aston Villa | Alysson | 1+ | underlag saknas | 45 (ut 45') | 0 | ❌ |
+| Bournemouth | Tavernier | 1+ | 76% | 28 (in 62') | 0 | ❌ |
+| Bournemouth | Rayan | 1+ | 63% | 79 (ut 79') | 0 | ❌ |
+| Brighton | Diego Gómez | 1+ | 63% | 79 (ut 79') | 0 | ❌ |
+| Brighton | Kostoulas | 1+ | 60% | 63 (ut 63') | 1 | ✅ |
+| Bournemouth | Evanilson | 1+ | underlag saknas | 79 (ut 79') | 0 | ❌ |
+| Brighton | Ayari | 1+ | underlag saknas | 10 (in 80') | 0 | ❌ |
+| Barcelona | Raphinha | 1+ | 83% | 90 | 2 | ✅ |
+| Barcelona | Lamine Yamal | 1+ | 82% | 62 (ut 62') | 2 | ✅ |
+| Barcelona | Gordon | 1+ | 71% | 86 (ut 86') | 1 | ✅ |
+| Atlético | Julián Álvarez | 1+ | 70% | 90 | 1 | ✅ |
+| Atlético | Baena | 1+ | 61% | 73 (ut 73') | 0 | ❌ |
+
+Sex publicerade rader gick inte att bedöma eftersom de aldrig fick ett namn i förhandsanalysen: två i Hull–Forest, två i Newcastle–United, en Everton-ytter och Atléticos tredje skytt.
+
+**Raderna med angiven sannolikhet: 16/31 mot 20,2 förväntade.** Fem av de femton missarna föll på speltid och inte på skjutande — en spelare som inte ens var i matchtruppen, en inhoppare på 21 minuter, en på 29, en på 28 och en på 5. Räknas de fem bort landar 16/26 mot 17,2 förväntade, vilket är nära rätt. **Raderna utan angiven sannolikhet: 11/23**, och tre av dem föll på att spelaren satt kvar på bänken hela matchen. Totalt av de femtiofyra bedömbara raderna: **27 träffar och 27 missar, varav tio missar kom från rader med under trettio spelade minuter.**
+
+### Kuponger
+
+| Kupong | Resultat | Fallet ben |
+|---|---|---|
+| 1 — Ankare (100 kr, 3,35) | ❌ | Liverpool–Sunderland BTTS-Nej — Isidor 33'. Forest under 1,5 landade |
+| 2 — Huvudspel (80 kr, 4,58) | ❌ | Aston Villa–Everton under 2,5 — 3 mål. Bournemouth–Brighton under 2,5 landade |
+
+Två av fyra ben landade, men ett i vardera kupongen, vilket är det enda utfall av fyra ben och två hits som ger noll utdelning.
+
+### Totalt: 0/2 kuponger · inga singlar · −180 kr
+
+Priserna är indikativa och hämtade ur previewmaterial 30 november–1 december. Båda kupongerna föll, så summan är exakt −180 kr oavsett vilket pris som faktiskt gick att få — hela osäkerheten i oddsen ligger på vinstsidan och den sidan blev aldrig aktuell.
+
+### Orsak
+
+| Spel | Utfall | Orsak |
+|---|---|---|
+| Forest under 1,5 (ben, kupong 1) | ✅ | Bra beslut — lagtotalen bar tesen om Forests anfall, och matchtotalen hade landat också |
+| Liverpool–Sunderland BTTS-Nej (ben, kupong 1) | ❌ | Varians — ligans svagaste anfall kvitterade i 33:e; motargumentet hade pekat ut utklassningen som förlustscenario, inte det vanligaste |
+| Bournemouth–Brighton under 2,5 (ben, kupong 2) | ✅ | Bra beslut — 0–0, rätt läsning till rätt pris |
+| Aston Villa–Everton under 2,5 (ben, kupong 2) | ❌ | Dåligt marknadsval — filen namngav själv Everton under 1,5 som det som överlever att Villa öppnar matchen, och exakt det hände |
+| Kupong 1 | −100 kr | Korrelation — båda benen samma tes, så ett rätt ben gav noll |
+| Kupong 2 | −80 kr | Korrelation — samma |
+| Barcelona–Atlético över 2,5 (ej spelad) | landade | Bra beslut — 1,24 krävde 80,6% mot skattningen 73%; ett vunnet spel hade varit ett dåligt spel |
+| Real Sociedad–Real Madrid över 2,5 (ej spelad) | landade | Bra beslut — 1,27 krävde 78,7%, samma sak |
+| Newcastle–United över 2,5 (ej spelad) | landade | Bra beslut — skattningen 50% mot brytpunkt 67,6%, passet var inte nära |
+| City–Leeds under 2,5 (ej spelad) | landade | Varians — marginellt pass med brytpunkten inne i bandet |
+| Brentford–Arsenal under 2,5 (ej spelad) | landade | Varians — marginellt pass med brytpunkten inne i bandet |
+| Chelsea–Palace BTTS-Nej (ej spelad) | föll | Bra beslut — instabil skattning, och marknaden föll i 90+4 |
+| Skottlistan (60 rader, 0 kr) | 27/54 bedömbara | Informationsmiss — tio av de tjugosju missarna var spelare med under trettio minuter, tre av dem oanvända avbytare skrivna mot en förväntad elva |
+
+Kvällens tes — färre mål än marknaden prissätter — gav 2,5 mål per match över tio matcher och under 2,5 i fyra av tio. Tesen var varken rätt eller fel; den var genomsnittlig, och fyra positioner på samma genomsnittliga tes i två kupongben vardera är en struktur som kräver att tesen har rätt, inte bara att den inte har fel.
