@@ -79,3 +79,13 @@ Maddisons rad vilar på en osäker start. Savio (0,60) och Oscar Bobb (0,55) had
 ## 🟨 Kort
 
 Paul Tierney ligger på 3,23 gula per match över 379 karriärmatcher, med 0,07 röda och en straff var fjärde match — kring ligasnittet, inte över. Inget kortspel: lagens kort per match går inte att belägga och ingen linje finns att hämta.
+
+## 🔄 Tillägg 19:15 — prisrörelse och lagtotalen prissatt
+
+**Tottenham–Fulham.** Under 2,5 går nu att få till 2,00 (Football Whispers, Mr Fixit), 2,05 (DraftKings) och 2,15 (QuinnBet) mot 1,91 i tabellen ovan — priserna är indikativa. Skattningen står kvar på 60% (54–65%) och rättvist odds 1,67, men brytpunkten faller till 50,0% vid 2,00 och EV stiger till +20%. Spelkvaliteten går från 🟡 7 till 🟢 8; utfallskonfidensen är oförändrad 6/10.
+
+**Fulham under 1,5** — matchens bästa marknad, tidigare utan pris — ligger på 1,29 hos Ladbrokes, indikativt. Brytpunkten 77,8% hamnar mitt i bandet 73–84%. Marknaden är prissatt nu, men priset är för kort: den spelas fortfarande inte.
+
+**BTTS-Nej** har följt med upp till 2,05 och klarar värdetestet fristående, men står kvar utanför kupongen. 1–1 fäller den och vinner under 2,5, och båda spelen rider på samma match och samma tes.
+
+**Vad detta gör med spelen:** insatsen på under 2,5 höjs från 60 kr till 75 kr. Inget nytt spel läggs till, och 25 kr av budgeten står kvar ospelade.
