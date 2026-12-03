@@ -476,7 +476,7 @@ Priserna är indikativa och hämtade ur previewmaterial 30 november–1 december
 | Forest under 1,5 (ben, kupong 1) | ✅ | Bra beslut — lagtotalen bar tesen om Forests anfall, och matchtotalen hade landat också |
 | Liverpool–Sunderland BTTS-Nej (ben, kupong 1) | ❌ | Varians — ligans svagaste anfall kvitterade i 33:e; motargumentet hade pekat ut utklassningen som förlustscenario, inte det vanligaste |
 | Bournemouth–Brighton under 2,5 (ben, kupong 2) | ✅ | Bra beslut — 0–0, rätt läsning till rätt pris |
-| Aston Villa–Everton under 2,5 (ben, kupong 2) | ❌ | Dåligt marknadsval — filen namngav själv Everton under 1,5 som det som överlever att Villa öppnar matchen, och exakt det hände |
+| Aston Villa–Everton under 2,5 (ben, kupong 2) | ❌ | Varians på utfallet, dålig sannolikhet på bandet — filen namngav själv Everton under 1,5 som det som överlever att Villa öppnar matchen, och exakt det hände, men den marknaden hade inget pris. Av de prissatta marknaderna var under 2,5 rätt uttryck. Däremot står filens egna under 2,5-rader i bandet 50–59% nu på 11/26 mot ett angivet snitt kring 55, så nedskrivningen med två procentenheter var för försiktig |
 | Kupong 1 | −100 kr | Korrelation — båda benen samma tes, så ett rätt ben gav noll |
 | Kupong 2 | −80 kr | Korrelation — samma |
 | Barcelona–Atlético över 2,5 (ej spelad) | landade | Bra beslut — 1,24 krävde 80,6% mot skattningen 73%; ett vunnet spel hade varit ett dåligt spel |
