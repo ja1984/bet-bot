@@ -89,3 +89,69 @@ Paul Tierney ligger på 3,23 gula per match över 379 karriärmatcher, med 0,07 
 **BTTS-Nej** har följt med upp till 2,05 och klarar värdetestet fristående, men står kvar utanför kupongen. 1–1 fäller den och vinner under 2,5, och båda spelen rider på samma match och samma tes.
 
 **Vad detta gör med spelen:** insatsen på under 2,5 höjs från 60 kr till 75 kr. Inget nytt spel läggs till, och 25 kr av budgeten står kvar ospelade.
+
+---
+
+## 📊 Efteranalys
+
+**90 minuter:** Premier League spelas i enkelmatch och **ingen förlängning förekom**. Båda målen föll inom ordinarie tid — **21'** och **60'** — och inget mål föll i tilläggstid. Vavels livblogg anger 20' respektive 59'; Sky Sports, NBC, 101GreatGoals och Tottenhams egen matchrapport anger 21' och 60', och ingen marknad byter utfall på en minuts skillnad. **Under 2,5 och BTTS avgörs därmed på 1–1 efter 90 minuter**, inte på något senare tillägg. Två underkända mål (Porro 32', Berge strax före paus) räknas inte och är därför inte mål i någon marknad.
+
+### Resultat
+| Match | Resultat | Nyckelhändelser |
+|---|---|---|
+| Tottenham – Fulham | **1–1** (0–1) | Rodrigo Muniz 21' (framspelad av Antonee Robinson), Lucas Bergvall 60' (inhoppare, skott från straffområdeskanten via Calvin Bassey; Marmoush noterad för passningen). **Två underkända mål:** Porros skott in via Leno i 32:e blåstes av för knuff på Affengruber (Sky anger i stället Robinson som utsatt), och Berges nick strax före paus underkändes för offside. Skott 12–9, **på mål 1–4**. Gula kort: van Hecke (Tottenham), Affengruber och Leno (Fulham) — tre totalt. Maddison stod utanför matchtruppen, Solanke var oanvänd avbytare. |
+
+### Marknader
+| Match | Marknad | Sannolikhet | Odds | Insats | Utfall | Resultat |
+|---|---|---|---|---|---|---|
+| Tottenham – Fulham | **Under 2,5** | 60% (54–65%) | 2,00 | 75 kr | 2 mål | ✅ **+75 kr** |
+| Tottenham – Fulham | Fulham under 1,5 | 79% (73–84%) | 1,29 | — | Fulham 1 mål | ✅ (avstådd) |
+| Tottenham – Fulham | Tottenham eller oavgjort | 78% | 1,18 | — | 1–1 | ✅ (avstådd) |
+| Tottenham – Fulham | Tottenham utan oavgjort | 70% | 1,27 | — | oavgjort → insats åter | ➖ (avstådd, ogiltig) |
+| Tottenham – Fulham | BTTS-Nej | 56% (50–62%) | 2,05 | — | båda gjorde mål | ❌ (avstådd) |
+| Tottenham – Fulham | Tottenham vinst | 51% | 1,73 | — | 1–1 | ❌ (avstådd) |
+| Tottenham – Fulham | Maddison över 0,5 skott på mål | 47% | 1,66 | — | 0 min, ej i matchtruppen | ❌ (avstådd) |
+| Tottenham – Fulham | BTTS | 44% | 1,79 | — | 1–1 | ✅ (avstådd) |
+| Tottenham – Fulham | Över 2,5 | 40% (35–46%) | 1,87 | — | 2 mål | ❌ (avstådd) |
+| Tottenham – Fulham | Fulham vinst | 22% | 4,80 | — | 1–1 | ❌ (avstådd) |
+
+Tio bedömda marknader. Åtta av dem avgörs ja/nej på fotbollen (Maddisonraden är en spelarmarknad och DNB blev ogiltig): **fyra landade mot 4,30 förväntade**. Summan är delvis mekanisk — tabellen innehåller två komplementpar (Över/Under och BTTS/BTTS-Nej), som alltid bidrar med exakt en träff vardera — så den riktiga informationen sitter i de fyra fristående raderna: lagtotalen ✅, dubbelchansen ✅, hemmavinsten ❌ och bortavinsten ❌, tillsammans 2/4 mot 2,30 förväntade.
+
+### Skott på mål
+| Lag | Spelare | Linje | Sannolikhet | Minuter | Skott på mål | Utfall |
+|---|---|---|---|---|---|---|
+| Fulham | Joshua King | 1+ | 63% | 71' (ut 71') | 0 (ett närskott utanför i första halvlek) | ❌ |
+| Tottenham | Dominic Solanke | 1+ | 49% | **0' (oanvänd avbytare)** | — | ❌ |
+| Tottenham | James Maddison | 1+ | 47% | **0' (ej i matchtruppen)** | — | ❌ |
+| Fulham | Rodrigo Muniz | 1+ | 45% | 71' (ut 71') | ≥1 (mål 21') | ✅ |
+| Tottenham | Omar Marmoush | 1+ | 42% | 83' (ut 83') | 0 (flera blockade avslut) | ❌ |
+| Fulham | Ryan Sessegnon | 1+ | 32% | 84' (ut 84') | 1 (volley räddad av Kinský; tre avslut totalt) | ✅ |
+
+**Samtliga sex rader har verifierad speltid, och två av dem står på noll minuter.** Kvällen går därmed **2/6 mot 2,78 förväntade** — men **två av de fyra missarna föll på speltid och inte på skjutande**. Räknas de två bort går de återstående fyra **2/4 mot 1,82 förväntade**, alltså något över skattningen. Det är **J4** i sin renaste form: modellen hade rätt om skjutandet och fel om vilka som skulle spela.
+
+Marmoushraden går att avgöra mekaniskt trots att spelarvis fördelning saknas: **Tottenham hade ett enda skott på mål på 90 minuter** — Bergvalls mål — vilket gör noll till enda möjliga siffra för alla Tottenhamsspelare utom Bergvall. Tottenhams egen matchrapport anger bytena till 71' (King, Muniz), 83' (Marmoush) och 84' (Sessegnon) där Vavel anger 72' respektive 83'; en minuts skillnad ändrar ingen rad. Savio och Oscar Bobb nämndes i förhandsanalysen som rader som hade kvalificerat sig men var skadade — de publicerades aldrig som rader och utvärderas därför inte.
+
+### Kuponger
+| Kupong | Resultat | Fallet ben |
+|---|---|---|
+| — | **Inga kuponger publicerades** | Enmatchskväll; två ben på samma nittio minuter är ingen kupong (**H1**, **H4**) |
+
+### Totalt: 0/0 kuponger · 1/1 singlar · **+75 kr**
+
+Priset 2,00 är indikativt ur förhandsmaterialet (**I7**). Kvällen hade fyra noterade priser på samma marknad — 1,91 (Sportsgambler/Football Whispers i ursprungstabellen), 2,00 (Football Whispers/Mr Fixit), 2,05 (DraftKings) och 2,15 (QuinnBet). Insatsen 75 kr låg på 2,00, vilket ger **+75 kr**; spannet över de fyra priserna är **+68,25 kr till +86,25 kr**. 25 kr av budgeten stod medvetet ospelade och räknas inte som förlust.
+
+### Orsak
+
+| Spel | Utfall | Orsak |
+|---|---|---|
+| Under 2,5 (75 kr @ 2,00) | +75 kr | **Bra beslut** — matchbilden sa två lag som gör ett mål var, och det blev exakt det; 12 avslut och 1 på mål bekräftar målmiljön i efterhand. |
+| BTTS-Nej 2,05 (avstådd) | 0 kr | **Bra beslut** — filen namngav 1–1 som enskilt mest sannolika resultat och avstod uttryckligen *därför*; resultatet blev 1–1. |
+| BTTS 1,79 (avstådd) | 0 kr | **Bra beslut** — 44% mot brytpunkt 55,9%; att marknaden landar en gång motbevisar inte skattningen. |
+| Fulham under 1,5 1,29 (utpekad bästa marknad) | 0 kr | **Dåligt pris** — 79% mot brytpunkt 77,8%, brytpunkten inne i bandet 73–84%. Korrekt pass enligt **H8**/**I4**, och den landade. |
+| Tottenham eller oavgjort 1,18 (avstådd) | 0 kr | **Bra beslut** — 78% mot brytpunkt 84,7%; landade utan att någonsin ha varit ett värdespel (**N5**). |
+| Tottenham vinst 1,73 (avstådd) | 0 kr | **Bra beslut** — 51% mot brytpunkt 57,8%, och fem offensiva spelare saknades (**A4**). Föll. |
+| Maddison över 0,5 skott på mål 1,66 (avstådd) | 0 kr | **Bra beslut** — raden flaggades uttryckligen för osäker start; han stod helt utanför matchtruppen. |
+| Skottrader Solanke + Maddison (0 min) | 0 kr | **Informationsmiss** — beslutsraden sa `Förväntad elva`, och filen skrev själv att elvorna släpps ~20:00 utan att någon 20:00-uppdatering gjordes (**J4**, **J4b**). |
+| Skottrad King 63% (0 på mål, 71 min) | 0 kr | **Varians** — kvällens högsta skottskattning på en spelare som fick full speltid och ett avslut. |
+
+**Lärdom:** ingen. Kvällen bekräftar **J4** och **H9** men tillför inget nytt: tolv noll-minutersrader i `CALIBRATION.md` räcker redan för **A2**, och mekanismen står redan skriven i **J4b**. Inget PR öppnas (**A2**, **A2b**).
