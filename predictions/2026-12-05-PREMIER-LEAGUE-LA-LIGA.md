@@ -353,3 +353,30 @@ avspark och inga stora besked — City uppges utan skador och avstängningar. In
 singeltabellen och kvällens exponering går från 270 kr till 230 kr. Forest–Brighton (100 kr)
 och Brentford–Manchester City (80 kr) står orörda, liksom det redan startade
 Manchester United–Coventry (50 kr).
+
+---
+
+## 🔄 Tillägg 20:05 — bekräftade elvor
+
+**Barcelona – Celta Vigo (21:00):** förutsättningen i analysen håller inte. Yamal väntades
+spela men är utesluten med hamstringsskada, och Flick roterar tungt: Joan García; Cancelo,
+Cubarsí, Koundé, Eric García; Gavi och Fermín i mitten; Gabriel Jesus, Adeyemi och Gordon
+framme. Varken Lewandowski, Raphinha, Pedri eller Olmo startar, och Christensen och De Jong
+är borta.
+→ Barcelona vinst **83% (78–87%) → 73% (66–79%)**, rättvist odds **1,37** mot priset 1,14 ·
+Barcelona lagtotal över 2,5 **48% (41–55%) → 37% (30–44%)**, rättvist odds **2,70** mot 1,50 ·
+över 2,5 **61% (54–67%) → 53% (46–60%)**, rättvist odds **1,89** mot 1,20. Bandet kommer från
+en anfallstrio som inte startat ihop och ett mittfält utan Pedri och Olmo.
+**🔴 PASS står kvar, och avståndet upp till lagtotalens pris har vuxit.**
+
+**Brentford – Manchester City (21:00):** Thiago startar efter avstängningen, precis som
+förutsatt. City väljer däremot bort hela sin kreativa sida — **Doku, Foden och Cherki sitter
+alla på bänken** — medan Semenyo startar efter trettio minuter mot Leeds och Dias är tillbaka
+i mittförsvaret. Brentford ställer upp utan Collins, med Ajer och Van den Berg i mitten.
+→ Brentford vinst **40% (34–46%) → 42% (36–48%)**, rättvist odds **2,38** mot priset 3,30,
+EV **+32% → +39%**; bandets nedre kant 36% ligger kvar klart över brytpunkten 30,3%.
+Tre bortvalda anfallsspelare väger tyngre än en återvänd mittback.
+**Oförändrat 🟢 7,5 — 80 kr står kvar.**
+
+**Vad detta gör med spelen:** ingen insats flyttas. Kvällens exponering ligger kvar på
+230 kr, varav 80 kr på Brentford.
