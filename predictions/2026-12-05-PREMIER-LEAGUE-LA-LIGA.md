@@ -323,3 +323,33 @@ säsongen, följd av Kavanagh på 4,20 över 30 matcher; Sánchez Martínez ligg
 349 karriärmatcher och är därmed dagens strängaste, Madley lägst på 3,24. Inget kortspel —
 inga lagkortslinjer gick att hämta för någon match, och utan linje går marknaden inte att
 bedöma.
+
+---
+
+## 🔄 Tillägg 17:35 — bekräftade elvor
+
+**Villarreal – Real Sociedad (18:30):** Villarreals elva är den väntade. Real Sociedads är
+det inte — Matarazzo gör fem ändringar mot Real Madrid-matchen och startar **utan både Take
+Kubo och Orri Óskarsson**: Remiro; Aramburu, Zubeldia, Jon Martín, Sergio Gómez;
+Gorrotxategi, Turrientes, Pablo Marín, Sucic, Guedes; Oyarzabal. Spelet köptes på gästernas
+anfall över sju bortamatcher, och två av de målpunkterna står utanför elvan.
+→ Real Sociedad vinst **32% (26–38%) → 27% (22–32%)**, rättvist odds **3,70** mot priset
+3,60: brytpunkten 27,8% ligger nu ovanför skattningen och EV faller till **−3%**. Bandet
+kommer från rotationen efter fyra raka förluster och en mittfältstrio som inte spelat ihop.
+**🟡 → 🔴 PASS — spelet dras.**
+
+**Nottingham Forest – Brighton (18:30):** Forest startar Ndoye för skadade McAtee och
+Diomande för Milenković; Brighton ställer upp **utan Boscagli**, som varje förhandsbesked
+hade tillbaka från avstängning, och utan Dunk. En omgjord Brighton-backlinje och en vassare
+Forest-kant höjer hemmalagets målchans något — men flyttar inte tesen om vem som gör målen.
+→ BTTS-Nej **63% (56–69%) → 61% (54–67%)**, rättvist odds **1,64** mot 2,20, EV **+34%**;
+bandets nedre kant ligger kvar långt ovanför brytpunkten 45,5%. Priset står sig (BetMGM
+2,15 via SportsGambler, indikativt). **Oförändrat 🟢 8.**
+
+**Barcelona – Celta och Brentford – Manchester City (21:00):** mer än tre timmar till
+avspark och inga stora besked — City uppges utan skador och avstängningar. Ingen ändring.
+
+**Vad detta gör med spelen:** en insats flyttas. Villarreal–Real Sociedad utgår ur
+singeltabellen och kvällens exponering går från 270 kr till 230 kr. Forest–Brighton (100 kr)
+och Brentford–Manchester City (80 kr) står orörda, liksom det redan startade
+Manchester United–Coventry (50 kr).
