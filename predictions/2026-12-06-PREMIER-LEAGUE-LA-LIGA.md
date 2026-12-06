@@ -294,7 +294,7 @@ dagens två strängaste domare, och Getafe–Valencia med Orellana Cid är det m
 lovande läget. Inget kortspel läggs — ingen kort- eller bookinglinje gick att hämta för någon av
 dagens matcher, och utan linje går marknaden inte att bedöma.
 
-## 🔄 Tillägg 14:30 — bekräftade elvor (15:00-matcherna)
+## 🔄 Tillägg 14:15 — bekräftade elvor (15:00-matcherna)
 
 **Newcastle – Sunderland (15:00).** Båda elvorna bekräftade. Brobbey, som analysen förde som
 osäker till start, finns inte i truppen alls — han och Diarra har återupptagit träningen men
