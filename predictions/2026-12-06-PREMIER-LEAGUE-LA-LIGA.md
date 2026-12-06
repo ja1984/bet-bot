@@ -3,7 +3,7 @@
 Omgång 14 i Premier League och omgång 15 i La Liga, sju enkelmatcher utan returmöte —
 formen läses rakt av, utan hänsyn till aggregat.
 
-## Hela dagen (analyserad 12:45)
+## Hela dagen (analyserad 12:30)
 
 ## 📋 Kvällens matcher & domare
 
