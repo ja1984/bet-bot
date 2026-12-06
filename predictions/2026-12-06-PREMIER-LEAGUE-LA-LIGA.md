@@ -293,3 +293,37 @@ Busquets Ferrer (5,08 gula per match på 26 matcher) och Orellana Cid (5,14 på 
 dagens två strängaste domare, och Getafe–Valencia med Orellana Cid är det mest kortmässigt
 lovande läget. Inget kortspel läggs — ingen kort- eller bookinglinje gick att hämta för någon av
 dagens matcher, och utan linje går marknaden inte att bedöma.
+
+## 🔄 Tillägg 14:30 — bekräftade elvor (15:00-matcherna)
+
+**Newcastle – Sunderland (15:00).** Båda elvorna bekräftade. Brobbey, som analysen förde som
+osäker till start, finns inte i truppen alls — han och Diarra har återupptagit träningen men
+inte friskförklarats, och med Alderete fortsatt borta saknar Le Bris åtta seniorspelare. Han
+tar ut en oförändrad elva från Anfield-förlusten: Roefs; Hume, Mukiele, Danso, O'Nien (c),
+Reinildo; Sadiki, Ahoka, Rigg, Talbi, Isidor. Newcastle: Horníček; Livramento, Burn, Thiaw,
+Hall; Miley, Willock, Ramsey; Elanga, Barnes, Osula — Wissa och Joelinton på bänken.
+→ Isidor ersätter Brobbey och är en etablerad förstalagsspelare, så boosten för uteblivna
+anfallare kapas (**E3**) och nudgen blir liten: **Newcastle vinst 60% → 62% (57–66%), rättvist
+odds 1,67 → 1,61.** Brytpunkten 57,4% ligger kvar i bandets nedre kant — edgen är större men
+inte robust (**L1**), så spelet står kvar som ben i kupong 1 utan höjd insats. Utfallskonfidens
+6,5 → 7/10, spelkvalitet oförändrad.
+→ Wissa bänkad fäller hans skottrad (0,46/match). Inget spel låg på den.
+
+**Everton – Fulham (15:00).** Båda elvorna bekräftade och premisserna håller: Everton spelar
+tredje matchen utan Tarkowski (Keane–Branthwaite i mitten), Fulham byter tre från torsdagen och
+lägger King och Iwobi på bänken med Muniz ensam på topp. Rotationen pekar om något nedåt i
+målbilden men inte nog för att flytta skattningen: **under 2,5 står kvar på 57% (52–63%),
+rättvist odds 1,75.** Ingen ändring.
+→ Kings skottrad (0,92/match) faller — han är avbytare. Inget spel låg på den.
+
+**Kupong 1** bär Newcastle-benet och räknas om: **35% → 36% (30–42%), rättvist odds 2,86 →
+2,78**, EV mot 3,31 stiger från +15% till +19%.
+
+**Övriga matcher.** Athletic–Real Madrid (16:15) släpper elvorna först kring 15:15 och har inga
+bekräftade besked sedan 12:30. Tottenham–Arsenal (17:30), Getafe–Valencia (18:30) och
+Atlético–Betis (21:00) ligger mer än tre timmar bort och rörs inte; Saka och Zubimendi är
+fortsatt ute, precis som analysen förutsatte. Osasuna–Elche har sparkat igång och rörs inte.
+
+**Vad detta gör med spelen:** ingen insats flyttas. Kupong 1 ligger kvar på 100 kr till bättre
+EV, Everton–Fulham under 2,5 kvar på 40 kr, och Isco 1+ skott på mål kvar på 25 kr — den
+omprövas i kvällens körning när Atléticos elva är bekräftad.
