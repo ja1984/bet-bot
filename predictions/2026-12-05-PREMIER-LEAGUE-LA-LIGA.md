@@ -380,3 +380,151 @@ Tre bortvalda anfallsspelare väger tyngre än en återvänd mittback.
 
 **Vad detta gör med spelen:** ingen insats flyttas. Kvällens exponering ligger kvar på
 230 kr, varav 80 kr på Brentford.
+
+---
+
+## 📊 Efteranalys
+
+**90 minuter:** inga mål räknas bort. Samtliga elva matcher är enkelmatcher i ligaspel
+och avgjordes på 90 minuter — ingen match hade förlängning, så **C10** får ingen effekt
+någonstans. Tre mål föll sent men inom ordinarie tid och räknas fullt ut: Villa–Palace
+**90'+5'**, Leeds–Ipswich **90'+1'** och Brentford–Manchester City **88'**. Kvällens
+avgörande spel, Forest–Brighton, slutade mållöst och hade inget sent mål att kontrollera.
+
+### Resultat
+
+| Match | Resultat | Nyckelhändelser |
+|---|---|---|
+| Chelsea – Liverpool | 3–0 | Caicedo 17' (nick), Emegha 82', Estêvão 87'. Liverpool mållösa. |
+| Racing Santander – Deportivo | 1–2 | Canales 26' (Racing); Quagliata 38', Aubameyang 47' (volley) för Deportivo. |
+| Manchester United – Coventry | 3–1 | Cunha 8' och 10', Bruno Fernandes 30'; Rudoni 53' (straff) för Coventry. |
+| Bournemouth – Hull City | 0–2 | Gourna-Douath 29', Belloumi 67'. Bournemouth höll inte sin hemmanivå. |
+| Aston Villa – Crystal Palace | 3–3 | Mateta 13' och 42', Pino 35' (Palace 0–3 upp); Alysson 79', Madjo 84' (nick), Mbaye 90'+5' (Villa). |
+| Leeds – Ipswich | 2–1 | Calvert-Lewin 4' och 90'+1' (nick); Florentino 68' för Ipswich. |
+| Rayo Vallecano – Levante | 2–1 | De Frutos 24', Álvaro García 57'; Etta Eyong 79' (nick) för Levante. |
+| Nottingham Forest – Brighton | 0–0 | Mållöst. Brightons nionde nolla, Forests femte mållösa hemmamatch. |
+| Villarreal – Real Sociedad | 3–1 | Romero 57', Mikautadze 67', Ayoze Pérez 89'; Sucic 78' för gästerna. |
+| Barcelona – Celta Vigo | 4–1 | Gavi 42', Gordon 57', Raphinha 68' och 81'; Swedberg 89' för Celta. |
+| Brentford – Manchester City | 1–1 | Haaland 45' (straff); Igor Thiago 88' efter en röra mellan Guéhi och Dias. |
+
+### Singlar — spegling av sektion 3, rad för rad
+
+Samma ordning och samma sannolikheter som singeltabellen i *Dagens spel*. Kolumnen
+*Reviderad* visar vad tilläggen 17:35 och 20:05 gjorde med skattningen; förhandstabellen
+uppdaterades aldrig och städas inte här.
+
+| Tid | Match | Spel | Odds | Sannolikhet | Reviderad | Insats | Utfall | Resultat |
+|---|---|---|---|---|---|---|---|---|
+| 18:30 | Nottingham Forest – Brighton | BTTS-Nej | 2,20 | 63% (56–69%) | 61% (54–67%) | 100 kr | 0–0 | ✅ **+120 kr** |
+| 21:00 | Brentford – Manchester City | Brentford vinst | 3,30 | 40% (34–46%) | 42% (36–48%) | 80 kr | 1–1 | ❌ −80 kr |
+| 16:00 | Manchester United – Coventry | Coventry vinst | 5,00 | 25% (20–30%) | — | 50 kr | 1–3 | ❌ −50 kr |
+| 18:30 | Villarreal – Real Sociedad | Real Sociedad vinst | 3,60 | 32% (26–38%) | 27% (22–32%) → **dragen 17:35** | 0 kr | 1–3 | ❌ (0 kr — draget sparade 40 kr) |
+
+### Marknader
+
+Alla bedömda marknader, spelade som ospelade. Tom insatskolumn = bedömd men inte spelad.
+`Sannolikhet` är den slutliga skattningen där ett tillägg reviderade den.
+
+| Match | Marknad | Sannolikhet | Odds | Insats | Utfall | Resultat |
+|---|---|---|---|---|---|---|
+| Chelsea – Liverpool | Över 2,5 | 62% (56–67%) | 1,53 | — | 3 mål | ✅ |
+| Chelsea – Liverpool | BTTS | 62% (56–67%) | 1,45 | — | 3–0 | ❌ |
+| Chelsea – Liverpool | Under 2,5 | 38% (33–44%) | 2,63 | — | 3 mål | ❌ |
+| Chelsea – Liverpool | Liverpool vinst | 47% (42–52%) | 2,00 | — | 0–3 | ❌ |
+| Chelsea – Liverpool | Liverpool över 1,5 | 59% (52–65%) | inget pris | — | 0 mål | ❌ |
+| Racing – Deportivo | Över 2,5 | 64% (58–69%) | 1,55 | — | 3 mål | ✅ |
+| Racing – Deportivo | Racing vinst | 44% (38–49%) | 2,40 | — | 1–2 | ❌ |
+| Racing – Deportivo | BTTS | 60% (54–66%) | inget pris | — | 1–2 | ✅ |
+| Racing – Deportivo | Racing över 1,5 | 55% (48–61%) | inget pris | — | 1 mål | ❌ |
+| Man United – Coventry | **Coventry vinst** | 25% (20–30%) | 5,00 | **50 kr** | 1–3 | ❌ |
+| Man United – Coventry | United vinst | 51% (45–57%) | 1,53 | — | 3–1 | ✅ |
+| Man United – Coventry | Oavgjort | 24% (20–29%) | 4,80 | — | 3–1 | ❌ |
+| Man United – Coventry | United över 1,5 | 58% (51–64%) | inget pris | — | 3 mål | ✅ |
+| Bournemouth – Hull | Under 2,5 | 62% (55–68%) | inget pris | — | 2 mål | ✅ |
+| Bournemouth – Hull | Bournemouth vinst | 63% (57–69%) | 1,40 | — | 0–2 | ❌ |
+| Bournemouth – Hull | Oavgjort | 23% (19–27%) | 5,00 | — | 0–2 | ❌ |
+| Bournemouth – Hull | Bournemouth över 1,5 | 57% (50–63%) | inget pris | — | 0 mål | ❌ |
+| Villa – Crystal Palace | Över 2,5 | 55% (48–61%) | inget pris | — | 6 mål | ✅ |
+| Villa – Crystal Palace | Villa vinst | 52% (46–58%) | 1,62 | — | 3–3 | ❌ |
+| Villa – Crystal Palace | Oavgjort | 26% (21–31%) | 4,10 | — | 3–3 | ✅ |
+| Villa – Crystal Palace | Villa över 1,5 | 54% (47–60%) | inget pris | — | 3 mål | ✅ |
+| Leeds – Ipswich | Leeds vinst | 62% (56–68%) | 1,46 | — | 2–1 | ✅ |
+| Leeds – Ipswich | Leeds över 1,5 | 59% (52–65%) | inget pris | — | 2 mål | ✅ |
+| Leeds – Ipswich | Under 2,5 | 52% (45–58%) | inget pris | — | 3 mål | ❌ |
+| Leeds – Ipswich | Oavgjort | 23% (19–28%) | 4,70 | — | 2–1 | ❌ |
+| Rayo – Levante | BTTS-Nej | 62% (55–68%) | inget pris | — | 2–1 | ❌ |
+| Rayo – Levante | Under 2,5 | 61% (55–66%) | inget pris | — | 3 mål | ❌ |
+| Rayo – Levante | Rayo vinst | 50% (44–56%) | 1,80 | — | 2–1 | ✅ |
+| Rayo – Levante | Levante över 0,5 | 45% (38–52%) | inget pris | — | 1 mål | ✅ |
+| Forest – Brighton | **BTTS-Nej** | 61% (54–67%) | 2,20 | **100 kr** | 0–0 | ✅ |
+| Forest – Brighton | Under 2,5 | 60% (54–65%) | 2,00 | — | 0 mål | ✅ |
+| Forest – Brighton | Brighton vinst | 41% (35–47%) | 2,50 | — | 0–0 | ❌ |
+| Forest – Brighton | Brighton över 1,5 | 44% (37–50%) | inget pris | — | 0 mål | ❌ |
+| Villarreal – Real Sociedad | **Real Sociedad vinst** | 27% (22–32%) | 3,60 | dragen | 1–3 | ❌ |
+| Villarreal – Real Sociedad | Över 2,5 | 66% (60–71%) | 1,41 | — | 4 mål | ✅ |
+| Villarreal – Real Sociedad | BTTS | 66% (60–71%) | 1,41 | — | 3–1 | ✅ |
+| Villarreal – Real Sociedad | Real Sociedad över 1,5 | 48% (41–54%) | inget pris | — | 1 mål | ❌ |
+| Barcelona – Celta | Barcelona lagtotal över 2,5 | 37% (30–44%) | 1,50 | — | 4 mål | ✅ |
+| Barcelona – Celta | Över 2,5 | 53% (46–60%) | 1,20 | — | 5 mål | ✅ |
+| Barcelona – Celta | Barcelona vinst | 73% (66–79%) | 1,14 | — | 4–1 | ✅ |
+| Barcelona – Celta | Barcelona lagtotal över 1,5 | 73% (66–79%) | inget pris | — | 4 mål | ✅ |
+| Brentford – Man City | **Brentford vinst** | 42% (36–48%) | 3,30 | **80 kr** | 1–1 | ❌ |
+| Brentford – Man City | Manchester City vinst | 35% (29–41%) | 1,95 | — | 1–1 | ❌ |
+| Brentford – Man City | Oavgjort | 25% (21–30%) | 3,80 | — | 1–1 | ✅ |
+| Brentford – Man City | Brentford över 1,5 | 56% (49–62%) | inget pris | — | 1 mål | ❌ |
+
+**45 bedömda marknader gav 22 träffar mot 22,6 förväntade** (summan av de egna
+sannolikheterna). I aggregat är kvällens skattningar alltså ärliga — avvikelsen är
+0,6 marknader, vilket är det närmaste kalibrering kommer på en enskild kväll.
+
+### Skott på mål
+
+| Lag | Spelare | Linje | Sannolikhet | Minuter | Skott på mål | Utfall |
+|---|---|---|---|---|---|---|
+| — | *Inga rader publicerades* | — | — | — | — | — |
+
+Förhandsanalysen skrev `Underlag saknas för samtliga elva matcher` och publicerade
+**noll rader**. Det finns därför ingenting att spegla här, och det är i sig kvällens
+största informationsförlust: **J1** kräver sex rader per match, alltså 66 rader, och
+**J7** räknar dem som den snabbaste kalibreringsdatan i hela filen. **J4c** säger
+uttryckligen att en osäker skottsiffra inte får ta bort raden — namnet och
+minutkontrollen ska stå kvar ändå, och minuter går alltid att verifiera ur den
+bekräftade elvan. Två elvor bekräftades samma kväll (17:35 och 20:05) utan att en enda
+skottrad skrevs. Jämför de två föregående kvällarna, som båda levererade sex rader.
+
+### Kuponger
+
+| Kupong | Resultat | Fallet ben |
+|---|---|---|
+| — | *Inga kuponger publicerades* | — |
+
+Noll kuponger publicerade, noll spelade — ett enda kupongset för hela dagen, lagt 13:00,
+och tilläggen 17:35 och 20:05 ändrade inte den bilden. Motiveringen i förhandsanalysen
+håller efter facit: de fyra värdespelen låg på fyra olika matcher med var sin tes, och
+varje kombination hade krävt ett ben utan värde.
+
+### Totalt: 0/0 kuponger · 1/3 singlar · −10 kr
+
+Insats 230 kr, retur 220 kr. Ett draget spel (40 kr) ligger utanför både insats och
+facit. Hade det stått kvar hade kvällen slutat på −50 kr på 270 kr.
+
+*Priserna är indikativa och hämtade ur previewartiklar (Racing Post, SportsGambler,
+Squawka, OneFootball, Compare.bet, Toffeeweb) — summan bygger på 2,20 / 3,30 / 5,00 och
+kan ha rört sig före avspark; spannet mot filens egna rättvisa odds (1,64 / 2,38 / 4,00)
+är −10 kr till −66 kr, och den högre posten används, samma konvention som tidigare kvällar.*
+
+### Orsak
+
+| Spel | Utfall | Orsak |
+|---|---|---|
+| Forest–Brighton BTTS-Nej | +120 kr | Bra beslut — matchbilden gav exakt det förutsagda 0–0, och **K2b** besvarades i skrift innan spelet togs |
+| Brentford vinst | −80 kr | Varians — ett 42%-spel som slutade 1–1 på en straff i 45:e; krysset låg inne i tesen men var negativt EV (0,25 × 3,80) och var alltså inget bättre val |
+| Coventry vinst | −50 kr | Dålig tolkning — Uniteds "fem förluster på sex" motståndarjusterades aldrig (**L3**); 3–0 efter en halvtimme är inte den jämna match tesen beskrev |
+| Real Sociedad vinst (dragen) | 0 kr | Bra beslut — **L7** tillämpad som den ska: elvan upphävde tesens premiss, spelet drogs i stället för att nudgas, och draget sparade 40 kr |
+| Barcelona lagtotal över 2,5 (ospelad) | — | Dålig sannolikhet — rotationsnedskrivningen 48% → 37% drog åt fel håll; laget gjorde fyra med Raphinha inhoppande och tvåmålsskytt. PASS-beslutet var ändå rätt på priset |
+
+**Lärdom:** skottavsnittet uteblev helt trots att två elvor bekräftades samma kväll.
+Minutkontrollen enligt **J4c** är gratis så snart elvan är känd och är det enda som
+skiljer "han sköt inte" från "han spelade inte" — den ska köras även när skottsiffran
+inte går att hämta. Detta är en regelefterlevnadsmiss mot en befintlig regel, inte ett
+nytt mönster, och föranleder därför ingen regeländring.
