@@ -327,3 +327,158 @@ fortsatt ute, precis som analysen förutsatte. Osasuna–Elche har sparkat igån
 **Vad detta gör med spelen:** ingen insats flyttas. Kupong 1 ligger kvar på 100 kr till bättre
 EV, Everton–Fulham under 2,5 kvar på 40 kr, och Isco 1+ skott på mål kvar på 25 kr — den
 omprövas i kvällens körning när Atléticos elva är bekräftad.
+
+---
+
+## 📊 Efteranalys
+
+**90 minuter:** Alla sju matcher var ligamatcher utan förlängning, så varje mål räknas.
+Betis avgörande 6–5-mål kom i 90+9 och Sunderlands straff i 45+5 — båda ligger i
+ordinarie tilläggstid och räknas fullt ut. Inget mål föll utanför 90 minuter.
+
+### Resultat
+
+| Match | Resultat | Nyckelhändelser |
+|---|---|---|
+| Osasuna – Elche | 2–0 | Oroz 3', Budimir 50' (straff) |
+| Everton – Fulham | 2–2 | Barry 19', Larsson 22', Dewsbury-Hall 68', Tete 82'. Sessegnon ut skadad 14', Larsson ut skadad 30' |
+| Newcastle – Sunderland | 0–1 | Hume 45+5' (straff efter VAR). Dedic utvisad 45+7' (andra gula) — Newcastle en man kort i 45 minuter |
+| Athletic – Real Madrid | 1–1 | Laporte 51', Huijsen 56'. Tchouaméni utvisad 33' — Real Madrid tio man i 57 minuter |
+| Tottenham – Arsenal | 1–1 | Kudus 37', Gabriel 74' |
+| Getafe – Valencia | 0–3 | Pepelu 65' (straff), Danjuma 68', 78'. Boselli utvisad 90+2' |
+| Atlético – Betis | 5–6 | Pubill 6', G. Simeone 31', Isco 39', Ezzalzouli 46', Cucho 51', Deossa 55', Baena 64', David 67', Grimaldo 81' (straff), Parrott 86', Ezzalzouli 90+9' |
+
+### Marknader
+
+| Match | Marknad | Sannolikhet | Odds | Insats | Utfall | Resultat |
+|---|---|---|---|---|---|---|
+| Osasuna – Elche | Under 2,5 | 59% (53–64%) | 1,73 | — | 2 mål | ✅ |
+| Osasuna – Elche | BTTS-Nej | 54% (48–59%) | 1,89 | — | Elche nollades | ✅ |
+| Osasuna – Elche | Över 2,5 | 41% (36–47%) | 2,06 | — | 2 mål | ❌ |
+| Osasuna – Elche | Osasuna över 1,5 | 32% (27–38%) | inget pris | — | 2 mål | ✅ |
+| Everton – Fulham | **Under 2,5** | 57% (52–63%) | 1,83 | **40 kr** | 4 mål | ❌ |
+| Everton – Fulham | BTTS-Nej | 51% (46–57%) | 2,04 | — | båda gjorde mål | ❌ |
+| Everton – Fulham | Everton vinst | 42% (37–47%) | 2,30 | — | 2–2 | ❌ |
+| Everton – Fulham | Fulham över 0,5 | 68% (62–73%) | inget pris | — | 2 mål | ✅ |
+| Newcastle – Sunderland | **Newcastle vinst** | 60% → 62% (57–66%) | 1,74 | **kupongben** | 0–1 | ❌ |
+| Newcastle – Sunderland | Över 2,5 | 54% (48–59%) | 1,82 | — | 1 mål | ❌ |
+| Newcastle – Sunderland | Dubbelchans 1X | 82% (77–86%) | 1,19 | — | Sunderland vann | ❌ |
+| Newcastle – Sunderland | Newcastle över 1,5 | 54% (48–60%) | inget pris | — | 0 mål | ❌ |
+| Athletic – Real Madrid | Real Madrid över 1,5 | 57% (51–63%) | inget pris | — | 1 mål | ❌ |
+| Athletic – Real Madrid | Under 2,5 | 41% (36–47%) | 2,70 | — | 2 mål | ✅ |
+| Athletic – Real Madrid | Över 2,5 | 58% (52–63%) | 1,45 | — | 2 mål | ❌ |
+| Athletic – Real Madrid | BTTS | 54% (48–60%) | 1,54 | — | båda gjorde mål | ✅ |
+| Tottenham – Arsenal | **Under 2,5** | 58% (53–63%) | 1,90 | **kupongben** | 2 mål | ✅ |
+| Tottenham – Arsenal | BTTS-Nej | 55% (49–60%) | 2,04 | — | båda gjorde mål | ❌ |
+| Tottenham – Arsenal | Över 2,5 | 42% (37–47%) | 1,88 | — | 2 mål | ❌ |
+| Tottenham – Arsenal | Arsenal över 1,5 | 32% (27–38%) | inget pris | — | 1 mål | ❌ |
+| Getafe – Valencia | BTTS-Nej | 63% (57–68%) | 1,67 | — | Getafe nollades | ✅ |
+| Getafe – Valencia | Under 2,5 | 69% (64–74%) | 1,45 | — | 3 mål | ❌ |
+| Getafe – Valencia | Över 2,5 | 31% (26–36%) | 2,65 | — | 3 mål | ✅ |
+| Getafe – Valencia | Getafe över 0,5 | 56% (50–62%) | inget pris | — | 0 mål | ❌ |
+| Atlético – Betis | Atlético över 1,5 | 51% (45–57%) | inget pris | — | 5 mål | ✅ |
+| Atlético – Betis | BTTS | 63% (57–68%) | 1,58 | — | båda gjorde mål | ✅ |
+| Atlético – Betis | Under 2,5 | 43% (38–49%) | 2,43 | — | 11 mål | ❌ |
+| Atlético – Betis | Atlético vinst | 55% (49–60%) | 1,56 | — | 5–6 | ❌ |
+| Atlético – Betis | **Isco 1+ skott på mål** | 58% (50–64%) | 2,30 | **25 kr** | 1 skott på mål, mål 39' | ✅ |
+
+Tjugonio bedömda marknader, **12 träffar mot 15,4 förväntade**.
+
+### Singelspel
+
+Speglar singeltabellen i Dagens spel, rad för rad.
+
+| Tid | Turnering | Match | Spel | Typ | Odds | Sannolikhet | Insats | Utfall | Resultat |
+|---|---|---|---|---|---|---|---|---|---|
+| 15:00 | PL | Everton – Fulham | Under 2,5 | Mål | 1,83 | 57% (52–63%) | 40 kr | 4 mål | ❌ |
+| 21:00 | La Liga | Atlético – Betis | Isco 1+ skott på mål | Spelare | 2,30 | 58% (50–64%) | 25 kr | 1 skott på mål, mål 39' | ✅ |
+
+### Skott på mål
+
+| Lag | Spelare | Linje | Sannolikhet | Minuter | Skott på mål | Utfall |
+|---|---|---|---|---|---|---|
+| Osasuna | Ante Budimir | 1+ | 62% | 73 (start, ut 73') | 1 (straffmål 50') | ✅ |
+| Osasuna | Rubén García | 1+ | 30% | 73 (start, ut 73') | 0 (2 avslut) | ❌ |
+| Osasuna | Jonathan Dubasin | 1+ | 27% | 0 (oanvänd avbytare) | 0 | ❌ |
+| Elche | Lucas Cepeda | 1+ | 43% | 59 (start, ut 59') | 0 (2 avslut) | ❌ |
+| Elche | Fer Niño | 1+ | 43% | 90 | 1 (2 avslut) | ✅ |
+| Elche | Gonzalo Villar | 1+ | 27% | 83 (start, ut 83') | 0 (1 avslut) | ❌ |
+| Everton | Thierno Barry | 1+ | 60% | 90 | 1 (mål 19', 4 avslut) | ✅ |
+| Everton | Kiernan Dewsbury-Hall | 1+ | 46% | 90 | 4 (mål 68') | ✅ |
+| Everton | Jarrad Branthwaite | 1+ | 24% | 90 | 0 (1 avslut) | ❌ |
+| Fulham | Joshua King | 1+ | 51% | 29 (in 30', ut 59') | 0 | ❌ |
+| Fulham | Rodrigo Muniz | 1+ | 40% | 90 | 1 (3 avslut) | ✅ |
+| Fulham | Ryan Sessegnon | 1+ | 30% | 14 (start, ut skadad 14') | 1 | ✅ |
+| Newcastle | Harvey Barnes | 1+ | 54% | 90 | 1 (4 avslut) | ✅ |
+| Newcastle | Yoane Wissa | 1+ | 31% | 0 (oanvänd avbytare) | 0 | ❌ |
+| Newcastle | Anthony Elanga | 1+ | 30% | 80 (start, ut 80') | 1 (2 avslut) | ✅ |
+| Sunderland | Brian Brobbey | 1+ | 50% | 0 (ej i matchtruppen) | 0 | ❌ |
+| Sunderland | Wilson Isidor | 1+ | 26% | 81 (start, ut 81') | 0 | ❌ |
+| Sunderland | Nilson Angulo | 1+ | 24% | 27 (in 63') | 0 | ❌ |
+| Real Madrid | Kylian Mbappé | 2+ | 64% | 19 (in 71') | 0 (3 avslut) | ❌ |
+| Real Madrid | Jude Bellingham | 1+ | 54% | 90 | 0 (2 avslut) | ❌ |
+| Real Madrid | Vinícius Júnior | 1+ | 51% | 71 (start, ut 71') | 0 | ❌ |
+| Athletic | Iñaki Williams | 1+ | 54% | 90 | 0 (1 avslut) | ❌ |
+| Athletic | Oihan Sancet | 1+ | 47% | 70 (start, ut 70') | 1 | ✅ |
+| Athletic | Robert Navarro | 1+ | 44% | 20 (in 70') | 1 | ✅ |
+| Arsenal | Noni Madueke | 1+ | 43% | 70 (start, ut 70') | 0 (1 avslut) | ❌ |
+| Arsenal | Kai Havertz | 1+ | 42% | 61 (start, ut 61') | 0 | ❌ |
+| Arsenal | Martin Ødegaard | 1+ | 31% | 62 (start, ut 62') | 1 (2 avslut) | ✅ |
+| Tottenham | Dominic Solanke | 1+ | 41% | 90 | 0 (1 avslut) | ❌ |
+| Tottenham | James Maddison | 1+ | 40% | 71 (start, ut 71') | 2 | ✅ |
+| Tottenham | Omar Marmoush | 1+ | 33% | 1 (in 89') | 0 | ❌ |
+| Valencia | Umar Sadiq | 1+ | 54% | 90 | 0 | ❌ |
+| Valencia | Arnaut Danjuma | 1+ | 39% | 84 (start, ut 84') | 2 (mål 68', 78') | ✅ |
+| Getafe | Iván Azón | 1+ | 38% | 6 (in 84') | 0 (1 avslut) | ❌ |
+| Getafe | Ramón Terrats | 1+ | 35% | 84 (start, ut 84') | 0 (4 avslut) | ❌ |
+| Getafe | Enes Ünal | 1+ | 27% | 90 | 1 (2 avslut) | ✅ |
+| Valencia | Filip Ugrinić | 1+ | 17% | 76 (start, ut 76') | 0 | ❌ |
+| Betis | Antony | 1+ | 62% | 20 (in 70') | 0 | ❌ |
+| Atlético | Julián Álvarez | 1+ | 59% | 34 (in 56') | 0 (1 avslut) | ❌ |
+| Betis | Isco | 1+ | 58% | 58 (start, ut 58') | 1 (mål 39') | ✅ |
+| Atlético | Jonathan David | 1+ | 57% | 90 | 1 (mål 67', 2 avslut) | ✅ |
+| Atlético | Álex Baena | 1+ | 49% | 90 | 2 (mål 64', 3 avslut) | ✅ |
+| Betis | Cucho Hernández | 1+ | 44% | 70 (start, ut 70') | 1 (mål 51', 2 avslut) | ✅ |
+
+De två namngivna raderna utan underlag: **Kudus** 89 minuter (start, ut 89'), 1 skott på
+mål och mål i 37:e — träff; **Hugo Duro** 6 minuter (in 84'), 0 skott på mål — miss.
+
+**18 träffar på 42 rader mot 17,8 förväntade.** Tre rader spelade noll minuter och
+samtliga tre föll: en oanvänd avbytare i varje Premier League-match plus en spelare som
+inte fanns i matchtruppen. Räknas de bort går resten 18/39 mot 16,7 förväntade.
+**Tre av kvällens fem högst skattade rader var avbytare** — Mbappé 19 minuter, Antony 20,
+Julián Álvarez 34 — och alla tre föll. Ingen av de tre matcherna hade fått sin elva
+kontrollerad efter 12:30.
+
+### Kuponger
+
+| Kupong | Resultat | Fallet ben |
+|---|---|---|
+| 1 — Ankare (Tottenham–Arsenal under 2,5 + Newcastle vinst) | ❌ | Newcastle vinst — 0–1 efter straff i 45+5 och utvisning i 45+7 |
+
+### Totalt: 0/1 kuponger · 1/2 singlar · −107,50 kr
+
+Kupongen −100 kr, singlarna −7,50 kr netto (Everton–Fulham −40 kr, Isco +32,50 kr).
+
+Priserna är indikativa, hämtade från Sportsgambler under söndagsförmiddagen; summan
+bygger på de publicerade oddsen 3,31 / 1,83 / 2,30 och kan avvika något mot faktiskt
+spelbara priser.
+
+### Orsak
+
+| Spel | Utfall | Orsak |
+|---|---|---|
+| Tottenham–Arsenal under 2,5 (kupongben) | ✅ | Bra beslut — brytpunkten låg under bandet, och valet av under framför BTTS-Nej avgjorde: 1–1 fällde BTTS-Nej men inte under |
+| Isco 1+ skott på mål | +32,50 kr | Bra beslut — brytpunkten 43,5% låg långt under bandet, och risken som namngavs i förväg (avbytare) slog inte in |
+| Newcastle vinst (kupongben) | ❌ | Varians på utvisningen, dåligt pris på benet — brytpunkten 57,5% låg inne i bandet 57–66% redan före avspark |
+| Everton–Fulham under 2,5 | −40 kr | Dåligt pris — brytpunkten 54,6% låg inne i bandet 52–63%; två andra marknader passades samma kväll på exakt det skälet |
+| Kupong 1 | −100 kr | Överkonfidens på insatsen — kvällens största position på en tvåbenad kupong där ena benets brytpunkt låg inne i bandet |
+| BTTS Atlético–Betis (avstått) | 1,58 landade | Varians — spelet hade negativt förväntat värde på de egna siffrorna och passades korrekt; elva mål ändrar inte det |
+| Under 2,5 Athletic–Real Madrid (avstått) | 2,70 landade | Dåligt marknadsval — marknaden hade +10,7% i förväntat värde och passades på matchbilden; utvisningen i 33:e gjorde den matchbilden irrelevant |
+| Mbappé och Antony skott på mål (avstådda) | båda föll | Bra beslut — båda satt på bänken, och båda passen var rätt av andra skäl |
+| Getafe utan Satriano | ingen insats | Dåliga data — Satriano var inte avstängd, han startade och spelade 84 minuter |
+
+**Lärdom:** Ingen ny regel. Kvällens två förlorade spel hade båda brytpunkten inne i
+sannolikhetsbandet och kvällens två vinnande spel hade den under — samma natt som tre
+andra marknader passades på just det skälet. Det bekräftar en regel som redan står
+skriven, det motsäger den inte.
