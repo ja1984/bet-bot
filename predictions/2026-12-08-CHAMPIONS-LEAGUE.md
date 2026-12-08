@@ -330,3 +330,56 @@ Bayern, Sesko hos United samt Guiu och Ouedraogo hos Leipzig var redan inräknad
 **Vad detta gör med spelen:** 50 kr lyfts från Villarreal–Sabah under 3,5. Exponeringen
 går 230 kr → **180 kr** — kupongen 90 kr orörd, singlarna Aston Villa–PSG 40 kr och
 Napoli–Brugge 50 kr orörda. Kvällens underlinjer ligger nu enbart i kupongen.
+
+## 🔄 Tillägg 19:15 — sena skadebesked slår mot kupongens United-ben
+
+**Manchester United–RB Leipzig (21:00).** Sports Mole uppdaterade sin laguppgift
+**8 dec 15:38**, efter både analysen och 17:15-tillägget. Bekräftat ute: **Baleba,
+Ugarte och Tielemans** utöver Sesko och Rashford — Pochettino uppges ha *upp till tio*
+möjliga frånvaron. Analysen räknade bara anfallet ("saknar Sesko och Rashford"); det
+nya beskedet tar hela det centrala mittfältet. Därtill byttes Yoro, Shaw och Maguire
+ut mot Coventry och Martínez och Mainoo är tveksamma, medan Leipzig väntas få tillbaka
+El Aynaoui, Lukeba, Gruda, Nusa, Raum och Vandevoordt efter helgvilan.
+Tesen var "två trubbiga anfall mot två dåliga försvar" — beskedet försvagar Uniteds
+mittfält och backlinje, inte motståndarens anfall, och det är fel riktning för en
+underlinje.
+→ Under 3,5 sänks **56% (49–62%) → 51% (44–58%)**, rättvist odds **1,96**.
+Bandet breddas av tre namngivna källor (**L2**): okänd elva med tio möjliga frånvaron,
+oavgjord backlinje in i matchen, och Leipzigs sex returer är förväntade och inte
+bekräftade. Brytpunkten vid analysens 2,13 är 46,9% och ligger nu **inne i bandet** —
+benet är marginellt i sig självt (**L1**).
+Utfallskonfidens 6 → **5/10**.
+
+**Prisbilden på samma match.** Två oberoende källor noterar **över 3,5 den 8 december**:
+10/11 = **1,91** (bet365 via Khel Now, 8 dec) och −114 = **1,88** (Sportytrader,
+8 dec). Analysens underpris 2,13 är noterat 6–7 dec och kan inte
+samexistera med dem hos samma bok. Något noterat **under 3,5-pris för 8 december finns
+inte i någon källa som svarar** → `PRIS EJ TILLGÄNGLIGT` (**K4c**); EV mot ett aktuellt
+pris går därför inte att räkna, och 2,13 ska inte längre antas vara tillgängligt.
+
+**Vad det gör med kupongen (Bayern under 3,5 + United under 3,5, 5,33).**
+Bayern-benet står orört på 56% (48–63%) — inget nytt besked där. Kombinationen går
+**31% (24–39%) → 29% (21–37%)**, rättvist odds **3,50**. Brytpunkten 18,8% ligger
+fortfarande utanför bandet och EV mot 5,33 är **+52%** — kupongen behåller alltså sitt
+värde *om priset finns kvar*, men det priset byggdes på ett ben som kvällens noteringar
+motsäger.
+→ 🟢 8 blir **🟡 5**. Insats **90 kr → 45 kr, och bara till 5,33 eller bättre.**
+Fås inte det priset är kupongen en **🔴 PASS** — räkna inte om den mot ett eget pris.
+
+**Napoli–Club Brugge (21:00).** Rafa Marin har avtjänat sin UEFA-avstängning och är
+tillgänglig (Sports Mole, uppdaterad 8 dec 13:42) — en mittback mindre saknad än
+analysen antog, vilket drar svagt mot färre mål. Åt andra hållet drar De Bruyne, som är
+tillbaka i full träning och "kan starta" — men det är förväntat och inte bekräftat och
+används inte (**L7**). De två tar ut varandra. Skattningen står kvar på **51% (45–57%)**.
+Ingen ändring, 🟡 6 och 50 kr orörda.
+
+**Aston Villa–PSG (21:00).** Villa utan Onana och Ruggeri, PSG utan Doué och
+Kvaratskhelia, Fabián Ruiz tveksam — allt noterat 6 december, alltså före analysen.
+Inget nytt. Ingen ändring, 🟡 6 och 40 kr orörda.
+
+**Bayern–Slavia, Barcelona–City, Roma–Sporting, AEK–Galatasaray.** Inga bekräftade
+besked sedan analysen; Gnabry var redan inräknad som saknad. Ingen ändring.
+
+**Exponering:** 180 kr → **135 kr** om 5,33 går att få (kupong 45 kr, Aston Villa–PSG
+40 kr, Napoli–Brugge 50 kr), annars **90 kr** i enbart de två överlinjerna.
+Startelvorna släpps ca 20:00 och stänger den sista luckan.
