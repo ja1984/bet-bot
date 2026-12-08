@@ -307,3 +307,26 @@ Massa ligger på 4,50 gula per match över tjugotvå matcher den här säsongen 
 4,50 över tjugo matcher april–november; Kikacheishvili rapporteras mellan 2,83 och 4,94
 beroende på källa och Colombo gick inte att belägga alls. Inget kortspel — lagens kort per
 match saknas för kvällens matcher och ingen linje går att få.
+
+## 🔄 Tillägg 17:15 — prisrörelse på kvällens tidiga singel
+
+**Villarreal–Sabah (18:45).** Under 3,5 handlas nu **2,20** (kickoff.co.uk, bet365-länkat
+pris, avläst 17:10 — indikativt) mot 2,44 i analysen. Brytpunkten flyttar 41,0% → **45,5%**
+och ligger därmed **inne i bandet**. Sannolikheten står kvar på **48% (42–54%)** — inget
+bekräftat besked har ändrat målbilden — rättvist odds **2,08**. EV faller +17% → **+5,6%**.
+Utfallskonfidens oförändrad 6/10, spelkvalitet 7 → 4.
+→ 🟡 LITET SPEL blir **🔴 PASS till 2,20** (**L1**). Går 2,44 eller bättre fortfarande att
+få hos någon bok står originalspelet kvar oförändrat.
+Rapporterat men ej bekräftat borta för Villarreal: Saliba, Akhomach och Palma Veiga
+(thefootballfaithful, toffeeweb); Sabah utan noterad frånvaro. Drar svagt mot färre mål
+men flyttar inte skattningen före elvorna (**L7**).
+
+**Viking–Feyenoord (18:45).** Ingen ändring — var PASS, förblir PASS.
+
+**21:00-matcherna.** Mer än tre timmar bort och inga stora besked: Kane och Gnabry hos
+Bayern, Sesko hos United samt Guiu och Ouedraogo hos Leipzig var redan inräknade. Ingen
+ändring.
+
+**Vad detta gör med spelen:** 50 kr lyfts från Villarreal–Sabah under 3,5. Exponeringen
+går 230 kr → **180 kr** — kupongen 90 kr orörd, singlarna Aston Villa–PSG 40 kr och
+Napoli–Brugge 50 kr orörda. Kvällens underlinjer ligger nu enbart i kupongen.
