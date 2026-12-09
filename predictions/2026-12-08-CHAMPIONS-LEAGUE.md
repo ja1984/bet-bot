@@ -562,8 +562,8 @@ motsatta valet hade smickrat facit på en natt då filens eget tillägg betvivla
 | Kupong 1, ankaret (45 kr) | −45 kr | Korrelation — två underben uttrycker en enda tes om en målfattig kväll, mot en ligafas vars uppmätta bas är 3,83 mål per match (**C11**) |
 | Bayern under 3,5 (ben) | ❌ | Varians — fem mål på fem skott på mål går inte att prissätta; sekundärt överkonfidens på etiketten "kvällens tydligaste pris" vid 7/10 för ett lag utan tre förstaval efter bortaförlust |
 | Manchester United under 3,5 (ben) | ✅ | Bra beslut — nedskrivningen 56% → 51% kl 19:15 på tre namngivna källor pekade rätt och benet landade |
-| Aston Villa – PSG över 3,5 (40 kr) | −40 kr | Överkonfidens — brytpunkten 46,7% låg inne i bandet 44–62%, vilket är PASS enligt **L1**; insatsen sänktes i stället för att spelet ströks |
-| Napoli – Brugge över 3,5 (50 kr) | −50 kr | Överkonfidens — samma **L1**-brott, brytpunkt 46,9% inne i bandet 45–57% |
+| Aston Villa – PSG över 3,5 (40 kr) | −40 kr | Överkonfidens — brytpunkten 46,7% låg inne i bandet 44–62%; **L5** och checklistan kallar det PASS, **L1**:s egen brödtext bara "marginal at best", och filen valde den svagare läsningen och sänkte insatsen |
+| Napoli – Brugge över 3,5 (50 kr) | −50 kr | Överkonfidens — samma test och samma svagare läsning, brytpunkt 46,9% inne i bandet 45–57% |
 | Villarreal – Sabah under 3,5 (dragen) | +50 kr sparat | Bra beslut — **L1** korrekt tillämpat när priset rörde sig; marknaden föll på sex mål |
 | Barcelona – City under 3,5 (passad) | — | Bra beslut — brytpunkt inne i bandet; marknaden landade, men avståendet följde regeln |
 | Roma – Sporting under 3,5 (passad) | — | Bra beslut — samma test, landade på 0–0 |
@@ -572,10 +572,19 @@ motsatta valet hade smickrat facit på en natt då filens eget tillägg betvivla
 | Nio lagtotaler utan pris | 5/9 mot 5,02 förväntade | Dåligt marknadsval — kvällens bäst kalibrerade kolumn gick åter oprissatt (**K4b**, **K4c**) |
 | Skottraderna | 12/15 mot 9,0 förväntade | Varians åt rätt håll — men elvorna kontrollerades aldrig kl 20:00 trots att filen utlovade det, och två rader vilade på en ogranskad elvgissning (**J4**) |
 
-**Lärdom:** Kvällens två insatser utanför kupongen delar ett och samma fel, och det är
-inget nytt fel: **brytpunkten låg inne i sannolikhetsbandet i båda, vilket enligt L1 är
-PASS, och båda spelades ändå som 🟡 litet spel med sänkt insats.** Samma test
-tillämpades korrekt fyra gånger samma kväll — på den dragna singeln och på tre av
-passen, varav tre marknader sedan landade. Felet är alltså inte okunskap om regeln utan
-att "sänk insatsen" användes som utväg där regeln säger "spela inte". Det går till
-`bet-bot-brain` som daterat underlag till **L1**, inte som ny regel.
+**Lärdom:** Kvällens två insatser utanför kupongen delar ett och samma fel —
+**brytpunkten låg inne i sannolikhetsbandet i båda, och båda spelades ändå som 🟡 litet
+spel med sänkt insats.** Samma test tillämpades åt andra hållet **fem gånger** samma
+kväll — på den dragna singeln och på fyra pass (Viking vinst, Barcelona under 3,5, Roma
+under 3,5, AEK under 2,5), varav **tre av de passade marknaderna sedan landade**. Filen
+var alltså inte omedveten om testet — den tog två olika svar på det under samma kväll.
+
+Orsaken ligger i regelverket och inte i filen. **Samma test besvaras på tre olika sätt i
+`SKILL.md`:** **L5** säger PASS ("the band swallows break-even"), checklistan säger att
+brytpunkten ska ligga utanför bandet och kärnprinciperna säger rakt ut att en brytpunkt
+inne i bandet *är* en PASS — medan **L1**:s egen brödtext stannar vid *"marginal at
+best"*, vilket **L5b**:s 🟡 SMALL BET sedan gör till ett giltigt val. Två av tre
+formuleringar förbjuder spelet, en tillåter det, och kvällen spelade båda läsningarna.
+Det går till `bet-bot-brain` som en **koherensrättelse** — samma kategori som K4b-
+tillägget 7 dec, alltså utan **A2**-krav på åtta datapunkter, eftersom det inte påstår
+ett nytt mönster utan tar bort en motsägelse mellan regler som redan finns.
