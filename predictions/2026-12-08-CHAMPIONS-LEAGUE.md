@@ -383,3 +383,199 @@ besked sedan analysen; Gnabry var redan inräknad som saknad. Ingen ändring.
 **Exponering:** 180 kr → **135 kr** om 5,33 går att få (kupong 45 kr, Aston Villa–PSG
 40 kr, Napoli–Brugge 50 kr), annars **90 kr** i enbart de två överlinjerna.
 Startelvorna släpps ca 20:00 och stänger den sista luckan.
+
+---
+
+## 📊 Efteranalys
+
+**90 minuter:** Ligafasen spelas i enkelmatcher, så **ingen match kunde gå till
+förlängning** — samtliga trettiofem mål föll inom ordinarie tid plus tilläggstid och
+räknas därmed fullt ut (**C10**). Två mål kom i andra halvlekens tilläggstid och är
+kontrollerade särskilt: **Mikautadze 90+5'** (frispark, Villarreal–Sabah) och
+**Zini 90+2'** (AEK–Galatasaray). Båda ligger inom 90 minuter + tillägg och räknas.
+Sena mål i övrigt: Pacho 89' (Villa–PSG) och Valente 87' (Viking–Feyenoord). I
+Viking–Feyenoord underkändes dessutom ett sent Feyenoord-mål av VAR för hands i
+uppspelet — hade det stått sig hade matchen slutat 3–3 och gett sex mål i stället för
+fem; det påverkar ingen av kvällens positioner, men noteras eftersom under 3,5 i den
+matchen var en bedömd marknad. Inget av kvällens avgöranden hänger på ett
+förlängningsmål.
+
+### Resultat
+
+| Match | Resultat | Nyckelhändelser |
+|---|---|---|
+| Villarreal – Sabah FK | 4–2 (HT 2–1) | Ayoze Pérez 10', Ayoze Pérez 12', Simić 27', Solvet 65', Gueye 71', Mikautadze 90+5' (frispark). Skott på mål 10–6. Buchanan ut skadad 17'. Rött: C. Romero 87' (andra gula), Erivaldo Almeida 90+2'. |
+| Viking FK – Feyenoord | 3–2 (HT 2–1) | Askildsen 13', Christiansen 19', Read 25', Stensness 77', Valente 87'. Feyenoord-mål underkänt av VAR (hands) sent i matchen. Skott på mål 9–5. Rött kort Viking 90+7'. |
+| Bayern München – Slavia Praha | 3–5 (HT 1–3) | Ito 5', Jurásek 19', Kubiak 40', Jurásek 45+1', Karl 49', Kubiak 64', Olise 76', Suleiman 78'. **Skott på mål 9–5** — Slavia gjorde fem mål på fem skott på mål. Inga kort. |
+| Barcelona – Manchester City | 2–1 (HT 1–0) | Fermín López 34', Haaland 73', Raphinha 78'. Skott på mål 6–3. Gula: Anderson 16', Enzo Fernández 30'. |
+| Roma – Sporting CP | 0–0 | Mållöst. Skott på mål 3–3. Nio gula kort totalt. Mora 2 skott på mål före paus, ut 46'. |
+| Aston Villa – PSG | 1–1 (HT 1–0) | Goretzka 35', Pacho 89'. **Skott på mål 7–1** — Pachos kvittering var PSG:s enda skott på mål i matchen. Gula: Pacho 60', McGinn 65', Kamara 90', Vitinha 90+4'. |
+| Manchester United – RB Leipzig | 1–1 (HT 1–0) | Mount 33', Baku 63' (assist Gruda). Skott på mål 5–7. Fem gula kort. |
+| Napoli – Club Brugge | 2–1 (HT 1–1) | Højlund 10' (assist Lang), Tresoldi 37', De Bruyne 81' (straff efter hands i boxen). Skott på mål 6–7. Sex gula kort. |
+| AEK – Galatasaray | 3–3 (HT 1–1) | Jović 25' (straff), Torreira 41', B. A. Yılmaz 49', Zini 66', B. A. Yılmaz 69', Zini 90+2'. Skott på mål 4–6. Rött: Rota 90+8' (andra gula), B. A. Yılmaz 90+8', Güvenç 90+6'. |
+
+**Kvällens målbild: 35 mål på nio matcher, 3,89 per match.** Ligafasens uppmätta bas
+är 3,83 (omgång 1, 18 matcher, **C11**); kvällen ligger alltså precis på basen. Över
+2,5 landade i sex av nio, över 3,5 i fyra av nio, BTTS i åtta av nio.
+
+### Marknader
+
+| Match | Marknad | Sannolikhet | Odds | Insats | Utfall | Resultat |
+|---|---|---|---|---|---|---|
+| Villarreal – Sabah | **Under 3,5** | 48% (42–54%) | 2,44 → 2,20 | — (dragen 17:15) | 6 mål | ❌ ospelad |
+| Villarreal – Sabah | BTTS | 64% (58–69%) | 1,70 | — | Båda gjorde mål | ✅ ospelad |
+| Villarreal – Sabah | Över 2,5 | 72% (66–77%) | 1,24 | — | 6 mål | ✅ ospelad |
+| Villarreal – Sabah | Villarreal över 1,5 lagmål | 71% (65–76%) | `PRIS EJ TILLGÄNGLIGT` | — | Villarreal 4 mål | ✅ ospelad |
+| Viking – Feyenoord | Viking vinst | 48% (41–55%) | 2,33 | — | Viking 3–2 | ✅ ospelad |
+| Viking – Feyenoord | Under 3,5 | 52% (46–57%) | 2,00 | — | 5 mål | ❌ ospelad |
+| Viking – Feyenoord | BTTS-Nej | 33% (28–39%) | 3,30 | — | Båda gjorde mål | ❌ ospelad |
+| Viking – Feyenoord | BTTS | — (ej skattad) | 1,32 | — | Båda gjorde mål | ✅ undviken |
+| Viking – Feyenoord | Viking över 1,5 lagmål | 63% (56–69%) | `PRIS EJ TILLGÄNGLIGT` | — | Viking 3 mål | ✅ ospelad |
+| Bayern – Slavia | **Under 3,5** | 56% (48–63%) | 2,50 (kupongben @ 5,33) | 45 kr | 8 mål | ❌ −45 kr |
+| Bayern – Slavia | BTTS-Nej | 54% (47–60%) | 2,12 | — | Båda gjorde mål | ❌ ospelad |
+| Bayern – Slavia | Under 2,5 | 33% (26–41%) | 4,10 | — | 8 mål | ❌ ospelad |
+| Bayern – Slavia | Bayern över 2,5 lagmål | 43% (35–51%) | `PRIS EJ TILLGÄNGLIGT` | — | Bayern 3 mål | ✅ ospelad |
+| Bayern – Slavia | Bayern −2,5 | 40% | 1,96 | — | Bayern förlorade | ✅ undviken |
+| Barcelona – Man City | Under 3,5 | 53% (46–59%) | 2,17 | — | 3 mål | ✅ ospelad |
+| Barcelona – Man City | BTTS-Nej | 30% (25–36%) | 3,70 | — | Båda gjorde mål | ❌ ospelad |
+| Barcelona – Man City | Över 2,5 | 66% (60–72%) | 1,25 | — | 3 mål | ✅ ospelad |
+| Barcelona – Man City | Barcelona över 1,5 lagmål | 57% (50–63%) | `PRIS EJ TILLGÄNGLIGT` | — | Barcelona 2 mål | ✅ ospelad |
+| Roma – Sporting CP | Under 3,5 | 58% (52–64%) | 1,82 | — | 0 mål | ✅ ospelad |
+| Roma – Sporting CP | BTTS | 64% (58–69%) | 1,56 | — | 0–0 | ❌ ospelad |
+| Roma – Sporting CP | Roma vinst | 48% (41–55%) | 1,49 | — | 0–0 | ❌ ospelad |
+| Roma – Sporting CP | Roma över 1,5 lagmål | 57% (50–63%) | `PRIS EJ TILLGÄNGLIGT` | — | Roma 0 mål | ❌ ospelad |
+| Aston Villa – PSG | **Över 3,5** | 52% (44–62%) | 2,14 | 40 kr | 2 mål | ❌ −40 kr |
+| Aston Villa – PSG | Över 2,5 | 73% (66–79%) | 1,44 | — | 2 mål | ❌ ospelad |
+| Aston Villa – PSG | Villa dubbelchans | 49% (42–56%) | 1,91 | — | 1–1 | ✅ ospelad |
+| Aston Villa – PSG | PSG över 1,5 lagmål | 62% (54–70%) | `PRIS EJ TILLGÄNGLIGT` | — | PSG 1 mål | ❌ ospelad |
+| Man United – Leipzig | **Under 3,5** | 56% → 51% (44–58%) | 2,13 (kupongben @ 5,33) | 45 kr | 2 mål | ✅ ben landade |
+| Man United – Leipzig | BTTS-Nej | 35% (30–41%) | 3,40 | — | Båda gjorde mål | ❌ ospelad |
+| Man United – Leipzig | Över 2,5 | 64% (58–70%) | 1,30 | — | 2 mål | ❌ ospelad |
+| Man United – Leipzig | United över 1,5 lagmål | 54% (47–60%) | `PRIS EJ TILLGÄNGLIGT` | — | United 1 mål | ❌ ospelad |
+| Napoli – Club Brugge | **Över 3,5** | 51% (45–57%) | 2,13 | 50 kr | 3 mål | ❌ −50 kr |
+| Napoli – Club Brugge | BTTS | 71% (65–76%) | 1,36 | — | Båda gjorde mål | ✅ ospelad |
+| Napoli – Club Brugge | Över 2,5 | 71% (65–77%) | 1,33 | — | 3 mål | ✅ ospelad |
+| Napoli – Club Brugge | Brugge över 1,5 lagmål | 54% (47–60%) | `PRIS EJ TILLGÄNGLIGT` | — | Brugge 1 mål | ❌ ospelad |
+| AEK – Galatasaray | Under 2,5 | 45% (39–50%) | 2,43 | — | 6 mål | ❌ ospelad |
+| AEK – Galatasaray | BTTS-Nej | 42% (36–47%) | 2,63 | — | Båda gjorde mål | ❌ ospelad |
+| AEK – Galatasaray | Galatasaray vinst | 36% (30–42%) | 2,55 | — | 3–3 | ❌ ospelad |
+| AEK – Galatasaray | Galatasaray över 1,5 lagmål | 41% (35–48%) | `PRIS EJ TILLGÄNGLIGT` | — | Galatasaray 3 mål | ✅ ospelad |
+
+**Trettiosex bedömda stegmarknader gav 15 träffar mot 19,2 förväntade** — kvällens
+skattningar låg alltså samlat för högt, och det är underlinjerna som bär hela
+differensen. **De nio lagtotalerna gick 5/9 mot 5,02 förväntade** och är kvällens klart
+bäst kalibrerade kolumn; ingen av dem gick att prissätta (**K4c**).
+
+### Singlar
+
+Speglar singeltabellen i avsnitt 3 rad för rad, i samma ordning och med samma
+sannolikheter.
+
+| Tid | Match | Spel | Typ | Odds | Sannolikhet | Insats | Utfall | Resultat |
+|---|---|---|---|---|---|---|---|---|
+| 18:45 | Villarreal – Sabah FK | Under 3,5 | Mål | 2,44 | 48% (42–54%) | — (dragen 17:15) | 4–2, sex mål | ❌ ej spelad, 50 kr sparade |
+| 21:00 | Aston Villa – PSG | Över 3,5 | Mål | 2,14 | 52% (44–62%) | 40 kr | 1–1, två mål | ❌ −40 kr |
+| 21:00 | Napoli – Club Brugge | Över 3,5 | Mål | 2,13 | 51% (45–57%) | 50 kr | 2–1, tre mål | ❌ −50 kr |
+
+**0/2 spelade singlar.** Den dragna singeln hade också fallit, så 0/3 på publicerade
+singlar — tillbakadragandet 17:15 sparade 50 kr.
+
+### Skott på mål
+
+| Lag | Spelare | Linje | Sannolikhet | Minuter | Skott på mål | Utfall |
+|---|---|---|---|---|---|---|
+| Villarreal | Mikautadze | 1+ | 72% | 27 (in 63') | 2 (mål 90+5') | ✅ |
+| Villarreal | Moleiro | 1+ | 41% | 0 (oanvänd avbytare) | 0 | ❌ |
+| Bayern | Olise | 2+ | 59% | 90 (start, ej utbytt) | 2 (mål 76', 4 avslut) | ✅ |
+| Bayern | Luis Díaz | 1+ | 68% | 90 (start, ej utbytt) | 1 (6 avslut) | ✅ |
+| Barcelona | Raphinha | 2+ | 54% | 90 (start, ej utbytt) | 2 (mål 78', 7 avslut) | ✅ |
+| Manchester City | Haaland | 2+ | 49% | 90 (start, ej utbytt) | 2 (mål 73', 2 avslut) | ✅ |
+| PSG | Dembélé | 1+ | 71% | 74 (start, ut 74') | 0 (2 avslut) | ❌ |
+| Aston Villa | Jackson | 1+ | 60% | 90 (start, ej utbytt) | 1 (4 avslut) | ✅ |
+| RB Leipzig | Nusa | 1+ | 69% | 90 (start, ej utbytt) | 1 (6 avslut) | ✅ |
+| Manchester United | Mbeumo | 1+ | 68% | 90 (start, ej utbytt) | 1 (2 avslut) | ✅ |
+| Manchester United | Bruno Fernandes | 1+ | 63% | 90 (start, ej utbytt) | 1 (1 avslut) | ✅ |
+| Manchester United | Cunha | 1+ | 55% | 75 (start, ut 75') | 0 (1 avslut) | ❌ |
+| RB Leipzig | Baumgartner | 1+ | 49% | 81 (start, ut 81') | 1 (4 avslut) | ✅ |
+| Napoli | McTominay | 1+ | 66% | 90 (start, ej utbytt) | 1 (4 avslut) | ✅ |
+| Napoli | Højlund | 1+ | 57% | 88 (start, ut 88') | 2 (mål 10', 5 avslut) | ✅ |
+
+**12 träffar på 15 rader mot 9,0 förväntade.** Samtliga femton rader gick att avgöra —
+första kvällen någonsin med full täckning, och det beror på att UEFA:s egen
+händelseström listar varje avslut per spelare (**J7**). **En rad föll på minuter:**
+Moleiro var oanvänd avbytare. **En rad vanns trots minuterna:** Mikautadze, kvällens
+högst skattade rad på 72%, var **inte i startelvan** utan hoppade in i 63:e — och gjorde
+två skott på mål ändå. Båda raderna pekar åt samma håll: filens 19:15-tillägg lovade att
+"startelvorna släpps ca 20:00 och stänger den sista luckan", men **ingen 20:00-kontroll
+gjordes och ingen skottrad stämdes av mot bekräftad elva** (**J4**). Två av femton rader
+vilade alltså på en elvgissning som aldrig kontrollerades.
+
+Den prissatta skottmarknaden **Bruno Fernandes 2+ skott på mål @ 2,10**, medvetet
+undviken på skattningen 26% mot kravet 47,6%, slutade på **1 skott på mål** — avståendet
+var korrekt.
+
+**De namngivna raderna utan underlag.** Samtliga trettionio utvärderades mot linjen 1+;
+sexton landade. Per match, med minuter:
+
+| Match | Rader utan underlag (minuter · skott på mål) |
+|---|---|
+| Villarreal – Sabah | Buchanan 17 (start, ut skadad 17') · 0 ❌ — Mickels 90 · 0 ❌ — Simić 62 (start, ut 62') · 2 ✅ — Aliyev 10 (in 80') · 1 ✅ |
+| Viking – Feyenoord | Botheim 90 · 0 ❌ — Tripić 90 (ut 90+3') · 2 ✅ — Christiansen 90 (ut 90+2') · 2 ✅ — van Persie 11 (in 79') · 0 ❌ — Steijn 0 (oanvänd avbytare) ❌ — Valente 90 · 2 ✅ |
+| Bayern – Slavia | Karl 90 · 1 ✅ — Chytil 0 (in 90', endast tilläggstid) · 0 ❌ — Ayaosi 90 (ut 90') · 0 ❌ — Suleiman 90 (ut 90') · 1 ✅ |
+| Barcelona – Man City | Adeyemi 84 (start, ut 84') · 1 ✅ — Gordon 70 (start, ut 70') · 1 ✅ — Doku 66 (start, ut 66') · 0 ❌ — Semenyo 24 (in 66') · 0 ❌ |
+| Roma – Sporting CP | Malen 90 · 0 ❌ — Soulé 90 · 0 ❌ — Mora 46 (start, ut 46') · 2 ✅ — Suárez 85 (start, ut 85') · 0 ❌ — Irankunda 0 (oanvänd avbytare) ❌ — Luis Guilherme 75 (start, ut 75') · 0 ❌ |
+| Aston Villa – PSG | McGinn 73 (start, ut 73') · 2 ✅ — Manzambi 73 (start, ut 73') · 1 ✅ — Akliouche 46 (start, ut 46') · 0 ❌ — Mayulu 61 (start, ut 61') · 0 ❌ |
+| Man United – Leipzig | Gruda 90 · 1 ✅ |
+| Napoli – Club Brugge | Politano 73 (start, ut 73') · 0 ❌ — Tresoldi 90 · 3 ✅ — Forbs 90 · 0 ❌ — Vanaken 90 · 0 ❌ |
+| AEK – Galatasaray | Jović 90 · 2 ✅ — Kutesa 65 (start, ut 65') · 0 ❌ — Gaćinović 90 · 0 ❌ — B. A. Yılmaz 88 (start, ut 88') · 2 ✅ — Akgün 88 (start, ut 88') · 0 ❌ — Batrakov 78 (start, ut 78') · 0 ❌ |
+
+Tre av trettionio spelade noll minuter (två oanvända avbytare, ett inhopp i 90:e som
+bara fick tilläggstid) och samtliga tre föll — samma minutmönster som tidigare kvällar
+(**J4**, **J7**).
+
+### Kuponger
+
+Filen innehåller **ett enda kupongset**. Analysen 13:00 publicerade kupongen, 17:15
+rörde bara singeln och 19:15 skrev ned kupongens insats 90 → 45 kr och villkorade den
+till 5,33 eller bättre. Avsnittstotal och dagstotal är därför samma siffra.
+
+| Kupong | Resultat | Fallet ben |
+|---|---|---|
+| 1 — Ankare: Bayern under 3,5 + Manchester United under 3,5, 45 kr @ 5,33 | ❌ −45 kr | **Bayern under 3,5** (3–5, åtta mål). United-benet landade (1–1). |
+
+**0/1 kuponger.**
+
+### Totalt: 0/1 kuponger · 0/2 singlar · −135 kr
+
+Priserna är indikativa, men **varje position föll**, och en förlorad post förlorar sin
+insats oavsett odds — summan är därför oberoende av prisspannet. Den enda osäkerheten
+är **villkoret på kupongen**: 19:15-tillägget krävde 5,33 eller bättre och kunde inte
+verifieras i efterhand, varför spannet för natten är **−135 kr** (kupongen spelad) till
+**−90 kr** (kupongen passad). Den lägre, för facit sämre, posten används här eftersom
+kupongen publicerades med insats och pris och inte drogs tillbaka — och eftersom det
+motsatta valet hade smickrat facit på en natt då filens eget tillägg betvivlade priset.
+
+### Orsak
+
+| Spel | Utfall | Orsak |
+|---|---|---|
+| Kupong 1, ankaret (45 kr) | −45 kr | Korrelation — två underben uttrycker en enda tes om en målfattig kväll, mot en ligafas vars uppmätta bas är 3,83 mål per match (**C11**) |
+| Bayern under 3,5 (ben) | ❌ | Varians — fem mål på fem skott på mål går inte att prissätta; sekundärt överkonfidens på etiketten "kvällens tydligaste pris" vid 7/10 för ett lag utan tre förstaval efter bortaförlust |
+| Manchester United under 3,5 (ben) | ✅ | Bra beslut — nedskrivningen 56% → 51% kl 19:15 på tre namngivna källor pekade rätt och benet landade |
+| Aston Villa – PSG över 3,5 (40 kr) | −40 kr | Överkonfidens — brytpunkten 46,7% låg inne i bandet 44–62%, vilket är PASS enligt **L1**; insatsen sänktes i stället för att spelet ströks |
+| Napoli – Brugge över 3,5 (50 kr) | −50 kr | Överkonfidens — samma **L1**-brott, brytpunkt 46,9% inne i bandet 45–57% |
+| Villarreal – Sabah under 3,5 (dragen) | +50 kr sparat | Bra beslut — **L1** korrekt tillämpat när priset rörde sig; marknaden föll på sex mål |
+| Barcelona – City under 3,5 (passad) | — | Bra beslut — brytpunkt inne i bandet; marknaden landade, men avståendet följde regeln |
+| Roma – Sporting under 3,5 (passad) | — | Bra beslut — samma test, landade på 0–0 |
+| Viking – Feyenoord Viking vinst (passad) | — | Bra beslut — utpekad som matchens bästa marknad, brytpunkt inne i bandet, landade |
+| AEK – Galatasaray under 2,5 (passad) | — | Bra beslut — brytpunkt inne i bandet och marknaden föll på sex mål |
+| Nio lagtotaler utan pris | 5/9 mot 5,02 förväntade | Dåligt marknadsval — kvällens bäst kalibrerade kolumn gick åter oprissatt (**K4b**, **K4c**) |
+| Skottraderna | 12/15 mot 9,0 förväntade | Varians åt rätt håll — men elvorna kontrollerades aldrig kl 20:00 trots att filen utlovade det, och två rader vilade på en ogranskad elvgissning (**J4**) |
+
+**Lärdom:** Kvällens två insatser utanför kupongen delar ett och samma fel, och det är
+inget nytt fel: **brytpunkten låg inne i sannolikhetsbandet i båda, vilket enligt L1 är
+PASS, och båda spelades ändå som 🟡 litet spel med sänkt insats.** Samma test
+tillämpades korrekt fyra gånger samma kväll — på den dragna singeln och på tre av
+passen, varav tre marknader sedan landade. Felet är alltså inte okunskap om regeln utan
+att "sänk insatsen" användes som utväg där regeln säger "spela inte". Det går till
+`bet-bot-brain` som daterat underlag till **L1**, inte som ny regel.
