@@ -396,3 +396,23 @@ Tre av de sex matcher som bär spel har fått bekräftade elvor som flyttar en b
 **Vad detta gör med spelen:** en insats flyttas. **Anderlecht vinst sänks från 20 kr till 10 kr** — brytpunkten gick in i bandet. Kupong 4 behålls oförändrad på 50 kr: Jagiellonia-benet stärktes, men ett ben som blivit bättre är inget skäl att höja insatsen mitt i kvällen. Rennes under 2,5 ligger kvar på 40 kr med tunnare kant. Totalen går från 415 kr till **405 kr**.
 
 **Prisnot.** En indikativ notering på Anderlecht vinst 2,25 (Wincomparator) hittades, men sidan märker själv siffran som preliminär och den gick inte att bekräfta mot en andra källa — priset i tabellen står därför kvar på 2,63 från previewkällan. Skulle det verkliga priset ligga nära 2,25 är brytpunkten 44,4% över skattningen 41% och spelet ska inte läggas alls.
+
+## 🔄 Tillägg 20:25 — bekräftade elvor 21:00
+
+Av de sex matcher som bär spel går fyra att bekräfta helt eller delvis; Real Sociedad–Torreense saknar bekräftad elva och står kvar på förväntad (**L7**). En bedömning flyttas.
+
+**Leverkusen – Beşiktaş.** Beşiktaş gör **sex ändringar** från 6-2-matchen mot Samsunspor: Nübel; Bulut, Djaló, Topçu, Yılmaz; Miretti, Özcan, Kökçü; Poku, Oh, Trossard. Vlahović saknas i truppen, Ndidi och Ouattara är bänkade. Leverkusens försvarslinje är samtidigt intakt — Flekken; Medina, Tapsoba, Badé, Doué — så premissen om ett insläppt mål på fem turneringsmatcher står kvar (Medina startar trots en förhandsuppgift om avstängning; den var fel). Motargumentet i blocket — att Beşiktaş är ligafasens näst bästa anfallsrad — bär sämre mot en roterad anfallstrio. Men Kökçü, deras kreatör, startar, och Trossard, Oh och Poku är etablerade spelare, så boosten kapas (**E2**, **E3**).
+→ BTTS-Nej: **50% (43–57%) → 52% (46–58%)**, rättvist odds 1,92, odds 2,50, brytpunkt 40,0%, EV **+25% → +30%**. Bandets nedre kant ligger klart över brytpunkten — kanten är robust (**L1**). Utfallskonfidens 5,5 → 6/10 när rotationsosäkerheten är borta; kvalitet 🟢 7,5 oförändrad.
+Skottraderna i blocket: Maza, Oh och Kökçü startar · Diaby startar inte · Vlahović saknas i truppen.
+
+**Levski – Lillestrøm.** Vutsov i mål, Reinaldo på topp, Serginho bakom; Lillestrøm med Dahlberg och Thomas Lehne Olsen från start, där en förhandskälla hade honom på bänken. Olsen ingår i de två mål på fem turneringsmatcher som tesen är byggd på (**L3**) — ingen ändring.
+
+**Lyon – Union SG.** Descamps i mål i stället för Greif; Union i 3-4-2-1 med Koffi. Båda försvarsprofilerna intakta och källorna oense om Lyons formation — ingen ändring.
+
+**Lech – Ferencváros.** Lech bekräftat: Lis; Gurgul, Gumny, Skrzypczak, Pereira. Ferencváros elva går inte att bekräfta mot två oberoende källor; Yusuf avstängd som känt — ingen ändring.
+
+**Bournemouth – Plzeň.** Plzeň bekräftat med Wiegele i mål och trebackslinjen Vavro, Prebsl, Dweh. Bournemouths elva går inte att bekräfta — ingen ändring.
+
+**Real Sociedad – Torreense.** Ingen bekräftad elva hittad. Den väntade rotationen med Marrero före Remiro är fortfarande obekräftad, så singeln står kvar på förväntad elva (**L7**).
+
+**Vad detta gör med spelen:** ingen insats flyttas. Leverkusen-benet blev något starkare, men ett ben som förbättrats är inget skäl att höja insatsen mitt i kvällen — samma linje som 17:50. Exponeringen står kvar på **405 kr**.
