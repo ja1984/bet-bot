@@ -379,3 +379,20 @@ Tre rader utan underlag (Adu, Memic, Doski).
 ## 🟨 Kort
 
 Gil Manzano ligger på 4,92 gula per match över 106 karriärmatcher och Schnyder på 3,96 över 343. Övriga sexton domare saknar verifierad kortstatistik. Inget kortspel — lagens kort per match går inte att belägga och ingen linje finns att spela mot.
+
+## 🔄 Tillägg 17:50 — bekräftade elvor 18:45
+
+Tre av de sex matcher som bär spel har fått bekräftade elvor som flyttar en bedömning. Marseille–Celta och Hapoel–Juventus saknar fortfarande bekräftad uppställning och står kvar på förväntad elva. Omonia–Celtic är kontrollerad men ändrar ingenting: O'Neill gjorde fem byten och Carter-Vickers startar trots ljumsktvivel — ett försvar som stärks och en anfallstrio som är intakt tar ut varandra. 21:00-matcherna är fyra timmar bort och lämnas orörda.
+
+**Jagiellonia – Crystal Palace.** Palace gör **åtta byten** (klubbens eget lagbesked). Mateta och Wharton på bänken, Pino avstängd, Sarr och Riad skadade, Chilwell och Mitchell reste inte med. Startelva: Henderson; Ahanor, Disasi, Tomiyasu, Khalaili, Timber, Hughes, McNeil, Osorio, Nketiah, Strand Larsen. Motargumentet i blocket — att vändningen under ny tränare kan vara verklig — bär sämre när laget som vände inte är det här laget. Nketiah och Strand Larsen är etablerade, så höjningen hålls nere (**E2**, **E3**).
+→ Dubbelchans 1X: **54% (48–60%) → 59% (53–64%)**, rättvist odds 1,69, odds 2,23, brytpunkt 44,8%, EV **+32%**. Brytpunkten ligger nu klart under bandets nedre kant. Utfallskonfidens 5,5 → 6,5/10.
+
+**Anderlecht – Hoffenheim.** Båda anfallen ser annorlunda ut än antagandet. Hoffenheim utan **Kramarić** (skytteligaetta, bekräftat ur elvan) samt Gendrey och Hajdari; kvar är Hlozek, Asllani och Daghim — fullgoda ersättare, så boosten kapas (**E3**). Anderlecht startar samtidigt **utan Dolberg och Verschaeren**: Coosemans; Maamar, Biancone, Petrot, Augustinsson; Stroeykens, Aasgaard; Ambros, Winkler; Cvetković, Sikan. Försvarstesen (fem nollor på sju hemma) står kvar — backlinjen är intakt — så spelet nudgas, dras inte (**L7**). Nettot lutar svagt emot hemmavinst: Anderlecht tappar mer mot sin egen förutsättning än Hoffenheim gör mot sin.
+→ Anderlecht vinst: **43% (38–48%) → 41% (35–47%)**, rättvist odds 2,44, odds 2,63, brytpunkt 38,0%, EV **+8%**. Brytpunkten ligger nu **inne i bandet** — spelet är marginellt (**L1**).
+
+**Rennes – Dinamo Zagreb.** Officiell uppställning bekräftar **Belazzoug i mål** — Samba ute med höftskada — och Oliveira in för Rouault i mittlåset. McKenna startar för Dinamo trots muskelbristning. Reservmålvakt plus omgjort mittlås ger ett försiktigt uppåttryck på målbilden; bådas låga målsnitt står kvar.
+→ Under 2,5: **56% (49–62%) → 53% (46–59%)**, rättvist odds 1,89, odds 2,25, brytpunkt 44,4%, EV **+19%**. Brytpunkten ligger fortfarande under bandets nedre kant — kanten är tunnare men håller. Utfallskonfidens 6 → 5,5/10, kvalitet 🟢 7,5 → 🟢 7.
+
+**Vad detta gör med spelen:** en insats flyttas. **Anderlecht vinst sänks från 20 kr till 10 kr** — brytpunkten gick in i bandet. Kupong 4 behålls oförändrad på 50 kr: Jagiellonia-benet stärktes, men ett ben som blivit bättre är inget skäl att höja insatsen mitt i kvällen. Rennes under 2,5 ligger kvar på 40 kr med tunnare kant. Totalen går från 415 kr till **405 kr**.
+
+**Prisnot.** En indikativ notering på Anderlecht vinst 2,25 (Wincomparator) hittades, men sidan märker själv siffran som preliminär och den gick inte att bekräfta mot en andra källa — priset i tabellen står därför kvar på 2,63 från previewkällan. Skulle det verkliga priset ligga nära 2,25 är brytpunkten 44,4% över skattningen 41% och spelet ska inte läggas alls.
