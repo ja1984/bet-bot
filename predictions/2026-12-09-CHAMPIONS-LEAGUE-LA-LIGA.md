@@ -209,3 +209,174 @@ BTTS föll mot över 2,5: båda lagen gör mål, men Como gör klart flest av de
 ## 🟨 Kort
 
 Kvällens domarurval är för tunt för att spela på: Pinheiro och Meler har en match var den här säsongen, Letexier, Stieler och Rumšas två, Oliver, Gözübüyük och Jablonski tre — alla långt under den gräns där säsongssiffran säger något, och karriärsiffrorna gick inte att belägga. Inget kortspel. Mest anmärkningsvärt är ändå att Meler ligger på nio gula på sin enda match och Gözübüyük på 4,67 över tre, båda över turneringssnittet på 3,52.
+
+---
+
+## 📊 Efteranalys
+
+**90 minuter:** Ligafasen har ingen förlängning och Rayo–Athletic var en återupptagen
+ligamatch som spelades till 90 — samtliga mål nedan föll därför i ordinarie tid.
+Tre mål kom i tilläggstid och alla tre räknas (**C10**): Bellingham 45+3',
+Berenguer i Vallecas och — det enda som påverkade en kupong — **Beier 90+5' i
+Dortmund**. Det målet gjorde matchen treemålig och lämnade under 3,5 med exakt en
+måls marginal; ett fjärde mål i samma skede hade tagit kupong 2 med sig.
+
+### Resultat
+
+| Match | Resultat | Nyckelhändelser |
+|---|---|---|
+| Real Betis – Como | 0–0 | Betis 0 skott på mål av 10, Como 3 av 14. Nico Paz gult 43' |
+| Slovan Bratislava – Shakhtar | 0–3 | Alisson 4', Marlon Gomes 55', Meirelles 59'. Slovan 1 skott på mål |
+| Rayo Vallecano – Athletic | 0–5 | Återupptagen från 24:e min i tom arena. Gerenabarrena 37', Sancet 45+, Ruiz de Galarreta 64', Laporte, Berenguer (tilläggstid) |
+| Borussia Dortmund – Inter | 2–1 | Dimarco 44' (Lautaro), Guirassy 63' straff, Beier 90+5' (Fábio Silva) |
+| Liverpool – Porto | 1–2 | Wirtz 60', Pepê 80', Borja Sainz 89'. Liverpool 7 skott på mål av 21 |
+| LASK – Fenerbahçe | 2–2 | Guendouzi 26', Adeniran 58', Greenwood 76', Lang 83' |
+| VfB Stuttgart – Lille | 0–1 | Ueda 3' (Diaoune). Stuttgart 0 skott på mål av 12 |
+| PSV – Atlético Madrid | 1–1 | Grimaldo 20' straff, Pepi 85' |
+| Lens – Bodø/Glimt | 4–0 | Thauvin 20' och 68', Ivanović 34', Bulatović 61'. Lens första nollan på 19 CL-matcher |
+| Arsenal – Real Madrid | 2–4 | Mbappé 2' och 19', Diomande 4', Ødegaard 13', Gyökeres 38', Bellingham 45+3' |
+
+**Kvällens nio ligafasmatcher gav 26 mål, 2,89 per match** — klart under omgång 1:s
+3,83. Fyra av nio matcher stannade på två mål eller färre. Det var exakt den tesen
+kvällens 130 kupongkronor låg på.
+
+### Marknader
+
+| Match | Marknad | Sannolikhet | Odds | Insats | Utfall | Resultat |
+|---|---|---|---|---|---|---|
+| Betis–Como | Över 2,5 | 67% (61–73%) | 1,49 | — | 0 mål | ❌ |
+| Betis–Como | BTTS | 67% (61–73%) | 1,42 | — | Ingen gjorde mål | ❌ |
+| Betis–Como | Under 2,5 | 33% (27–39%) | 2,63 | — | 0 mål | ✅ |
+| Betis–Como | Como över 1,5 *(bästa marknad)* | 54% (47–60%) | `PRIS EJ TILLGÄNGLIGT` | — | Como 0 mål | ❌ |
+| Slovan–Shakhtar | **BTTS-Nej** | 63% (55–71%) | 2,05 | kupongben, 70 kr | Slovan 0 mål, 1 skott på mål | ✅ |
+| Slovan–Shakhtar | Under 2,5 | 54% (45–63%) | 2,18 | — | 3 mål | ❌ |
+| Slovan–Shakhtar | Shakhtar utan oavgjort | 79% (72–84%) | 1,25 | — | Shakhtar vann | ✅ |
+| Slovan–Shakhtar | Slovan under 0,5 | 61% (53–68%) | `PRIS EJ TILLGÄNGLIGT` | — | Slovan 0 mål | ✅ |
+| Rayo–Athletic | Under 2,5 *(bästa marknad)* | 69% (63–74%) | `PRIS EJ TILLGÄNGLIGT` | — | 5 mål | ❌ |
+| Rayo–Athletic | Över 2,5 | 31% (26–37%) | 2,88 | — | 5 mål | ✅ |
+| Rayo–Athletic | BTTS | 39% (33–45%) | 2,35 | — | Rayo 0 mål | ❌ |
+| Rayo–Athletic | Rayo över 0,5 | 63% (56–69%) | `PRIS EJ TILLGÄNGLIGT` | — | Rayo 0 mål | ❌ |
+| Dortmund–Inter | **Under 3,5** | 58% (52–64%) | 1,85 | kupongben, 60 kr | 3 mål | ✅ |
+| Dortmund–Inter | Över 2,5 | 64% (57–70%) | 1,45 | — | 3 mål | ✅ |
+| Dortmund–Inter | BTTS | 65% (58–71%) | 1,38 | — | Båda gjorde mål | ✅ |
+| Dortmund–Inter | Under 2,5 | 36% (30–43%) | 2,75 | — | 3 mål | ❌ |
+| Liverpool–Porto | Liverpool över 1,5 *(bästa marknad)* | 67% (60–73%) | `PRIS EJ TILLGÄNGLIGT` | — | Liverpool 1 mål på 21 avslut | ❌ |
+| Liverpool–Porto | Över 2,5 | 64% (58–70%) | 1,48 | — | 3 mål | ✅ |
+| Liverpool–Porto | BTTS | 57% (50–64%) | 1,61 | — | Båda gjorde mål | ✅ |
+| Liverpool–Porto | BTTS-Nej | 43% (36–50%) | 2,28 | — | Båda gjorde mål | ❌ |
+| LASK–Fenerbahçe | Över 2,5 | 68% (62–73%) | 1,46 | — | 4 mål | ✅ |
+| LASK–Fenerbahçe | BTTS | 68% (62–73%) | 1,40 | — | Båda gjorde mål | ✅ |
+| LASK–Fenerbahçe | Under 2,5 | 32% (27–38%) | 2,70 | — | 4 mål | ❌ |
+| LASK–Fenerbahçe | LASK över 1,5 *(bästa marknad)* | 57% (49–63%) | `PRIS EJ TILLGÄNGLIGT` | — | LASK 2 mål | ✅ |
+| Stuttgart–Lille | **Under 2,5** | 53% (46–59%) | 2,60 | kupongben, 70 kr | 1 mål | ✅ |
+| Stuttgart–Lille | BTTS-Nej | 49% (42–56%) | 2,55 | — | Stuttgart 0 mål | ✅ |
+| Stuttgart–Lille | Över 2,5 | 47% (41–54%) | 1,50 | — | 1 mål | ❌ |
+| Stuttgart–Lille | Lille under 1,5 | 70% (63–76%) | `PRIS EJ TILLGÄNGLIGT` | — | Lille 1 mål | ✅ |
+| PSV–Atlético | **Under 2,5** | 47% (40–56%) | 2,90 | kupongben, 60 kr | 2 mål | ✅ |
+| PSV–Atlético | BTTS-Nej | 51% (44–58%) | 2,90 | — | Båda gjorde mål | ❌ |
+| PSV–Atlético | Över 2,5 | 53% (44–60%) | 1,41 | — | 2 mål | ❌ |
+| PSV–Atlético | PSV över 1,5 | 41% (34–49%) | `PRIS EJ TILLGÄNGLIGT` | — | PSV 1 mål | ❌ |
+| Lens–Bodø/Glimt | **Bodø/Glimt över 1,5** | 57% (48–63%) | 2,00 | singel, 40 kr | Bodø 0 mål, 2 skott på mål | ❌ |
+| Lens–Bodø/Glimt | Över 2,5 | 71% (64–76%) | 1,40 | — | 4 mål | ✅ |
+| Lens–Bodø/Glimt | BTTS | 67% (59–73%) | 1,36 | — | Bodø 0 mål | ❌ |
+| Lens–Bodø/Glimt | Under 2,5 | 29% (24–36%) | 2,95 | — | 4 mål | ❌ |
+| Arsenal–Real Madrid | Under 2,5 | 43% (37–50%) | 2,20 | — | 6 mål | ❌ |
+| Arsenal–Real Madrid | Över 2,5 | 57% (50–63%) | 1,68 | — | 6 mål | ✅ |
+| Arsenal–Real Madrid | BTTS | 60% (54–66%) | 1,56 | — | Båda gjorde mål | ✅ |
+| Arsenal–Real Madrid | Real Madrid över 1,5 | 55% (47–62%) | `PRIS EJ TILLGÄNGLIGT` | — | Real Madrid 4 mål | ✅ |
+
+**Bedömda marknader totalt: 40, varav 22 landade.** De fem rekommenderade gick **4/5**.
+De sju BTTS-Ja-marknader som bedömdes men passades gick 4/7 — marknaden var aldrig
+prissatt så att den blev spelbar, vilket är skälet A7-räknaren i `CALIBRATION.md`
+nu står still för tjugotredje kontrollen i följd (**A7**).
+
+**De fyra uttryckligt utpekade `bästa marknad`-raderna utan pris gick 1/4** (LASK över 1,5
+✅; Como över 1,5, Rayo under 2,5 och Liverpool över 1,5 ❌). **K4c** höll alltså tre
+förlorande spel borta från kupongen den här kvällen. Det är en nattobservation och
+inget mönster — regeln säger själv att blindfläcken inte är jämnt kostsam.
+
+### Skott på mål
+
+Förhandsanalysen publicerade **inga linjer och inga sannolikheter** — per-spelarstatistik
+gick inte att hämta, så de tjugo namnen stod som `rader utan underlag`. De utvärderas
+ändå, och minuterna är verifierade på samtliga (**J4**, **J7**).
+
+| Lag | Spelare | Linje | Sannolikhet | Minuter | Skott på mål | Utfall |
+|---|---|---|---|---|---|---|
+| Stuttgart | Undav | — | — | 70' (start, ut 70') | **0** (laget 0 av 12) | ingen linje publicerad |
+| Stuttgart | Demirović | — | — | 46' (start, ut 46') | **0** (laget 0 av 12) | ingen linje publicerad |
+| Lille | Ueda | — | — | 85' (start, ut 85') | **≥1** (mål 3') | ingen linje publicerad |
+| Atlético | Julián Álvarez | — | — | 90' (start, ej utbytt) | ej bedömbar (laget 5) | ingen linje publicerad |
+| Atlético | Baena | — | — | 32' (start, ut 32') | ej bedömbar | ingen linje publicerad |
+| PSV | Pepi | — | — | 90' (start, ej utbytt) | **≥1** (mål 85') | ingen linje publicerad |
+| Dortmund | Guirassy | — | — | 90' (start, ej utbytt) | **≥1** (straffmål 63') | ingen linje publicerad |
+| Dortmund | Nmecha | — | — | 90' (start, ej utbytt) | ej bedömbar (laget 5) | ingen linje publicerad |
+| Dortmund | Beier | — | — | 36' (inhopp 59') | **≥1** (mål 90+5') | ingen linje publicerad |
+| Inter | Lautaro Martínez | — | — | 90' (start, ej utbytt) | ej bedömbar (laget 4) | ingen linje publicerad |
+| Inter | Thuram | — | — | 64' (start, ut 64') | ej bedömbar | ingen linje publicerad |
+| Inter | Esposito | — | — | 26' (inhopp 64') | ej bedömbar | ingen linje publicerad |
+| Lens | Thauvin | — | — | 88' (start, ut 88') | **≥2** (mål 20' och 68') | ingen linje publicerad |
+| Bodø/Glimt | Helmersen | — | — | 26' (inhopp 64') | ej bedömbar (laget 2) | ingen linje publicerad |
+| Bodø/Glimt | Blomberg | — | — | 90' (start, ej utbytt) | ej bedömbar (laget 2) | ingen linje publicerad |
+| Liverpool | Isak | — | — | 25' (inhopp 65') | ej bedömbar (laget 7) | ingen linje publicerad |
+| Como | Nico Paz | — | — | 90' (start, ej utbytt) | ej bedömbar (laget 3) | ingen linje publicerad |
+| Como | Douvikas | — | — | 30' (inhopp 60') | ej bedömbar | ingen linje publicerad |
+| Betis | Parrott | — | — | 61' (start, ut 61') | **0** (laget 0 av 10) | ingen linje publicerad |
+| Arsenal | Gyökeres | — | — | 90' (start, ej utbytt) | **≥1** (mål 38') | ingen linje publicerad |
+
+Tjugo rader, **nio går att avgöra, elva inte**. Mot en 1+-linje hade de nio gått **6/9**
+— de tre missarna är Undav, Demirović och Parrott, och alla tre föll på *skjutandet*:
+deras lag sköt tillsammans noll skott på mål. **Ingen rad föll på minuter.** Samtliga
+tjugo spelade minst 26 minuter, vilket är första kvällen på länge utan en enda
+noll-minutersrad — och förklaringen är trivial: utan linjer fanns ingen förväntad elva
+att skriva raderna mot. `trupp ej verifierad` för Slovan–Shakhtar står kvar som
+obedömbar (**J4c**). Namnet Parrott gick att spåra till en verifierad trupp (Betis,
+startade) — raden är alltså korrekt skriven.
+
+Eftersom ingen rad bär en sannolikhet ger kvällen **noll kalibreringsrader** för
+`Spelarmarknader`. Det är kvällens tydligaste processförlust: tjugo namn publicerades,
+nio gick att avgöra i efterhand, och ingen av dem kan mäta någonting.
+
+### Kuponger
+
+| Kupong | Resultat | Fallet ben |
+|---|---|---|
+| 1 — Ankare, 70 kr @ 5,33 | ✅ **VINST** — 373,10 kr | — (Stuttgart–Lille under 2,5 ✅ · Slovan BTTS-Nej ✅) |
+| 2 — Huvudspel, 60 kr @ 5,37 | ✅ **VINST** — 322,20 kr | — (PSV–Atlético under 2,5 ✅ · Dortmund–Inter under 3,5 ✅) |
+
+**Singel:** Bodø/Glimt över 1,5 @ 2,00, 40 kr — ❌, Bodø 0 mål på 12 avslut.
+
+| Spel | Insats | Utbetalning | Netto |
+|---|---|---|---|
+| Kupong 1 | 70 kr | 373,10 kr | **+303,10 kr** |
+| Kupong 2 | 60 kr | 322,20 kr | **+262,20 kr** |
+| Singel | 40 kr | 0 kr | **−40,00 kr** |
+| **Summa** | **170 kr** | **695,30 kr** | **+525,30 kr** |
+
+### Totalt: 2/2 kuponger · 0/1 singlar · +525,30 kr
+
+*Priserna är indikativa och hämtade ur previewmaterial (Sportsgambler, Ladbrokes via
+ToffeeWeb, Caesars via Sportytrader) — 2,60 / 2,90 / 2,05 / 1,85 / 2,00. Summan bygger
+på dem och kan avvika uppåt eller nedåt några tiotal kronor mot ett verkligt spelat
+pris; kupongoddsen 5,33 och 5,37 följer av benen och inte av en noterad kupong.*
+
+### Orsak
+
+| Spel | Utfall | Orsak |
+|---|---|---|
+| Slovan BTTS-Nej (kupong 1) | ✅ | **Bra beslut** — filen skrev ut att *"en 3–0 fäller under 2,5 men inte BTTS-Nej"*; matchen slutade exakt 0–3 (**N4**) |
+| Stuttgart–Lille under 2,5 (kupong 1) | ✅ | **Bra beslut** — låg målmiljö rätt läst; målet kom från det lag tesen friskrev och hemmalaget sköt 0 på mål, men under 2,5 är okänsligt för fördelningen |
+| PSV–Atlético under 2,5 (kupong 2) | ✅ | **Bra beslut** — 47% till 2,90 är rätt sorts spel under 50% (**N5**); BTTS-Nej till samma pris valdes bort på korrelation och föll på 1–1 |
+| Dortmund–Inter under 3,5 (kupong 2) | ✅ | **Varians** — brytpunkten 54,1% låg i bandet och benet redovisades som marginellt; 3 mål med segermål 90+5' är en måls marginal |
+| Bodø/Glimt över 1,5 (singel) | −40 kr | **Dålig tolkning** — Lens 19 insläppta var data under förra tränaren; tränarbytet nämndes men sänkte inte skattningen (**L2**) |
+| Rayo–Athletic under 2,5 (ej spelad) | ❌ | **Dålig sannolikhet** — 69% på 66 minuter i tom arena utan hemmafördel motiverade ett bredare band än 63–74% |
+| Liverpool över 1,5 (ej spelad) | ❌ | **Dåligt pris räddade ett dåligt spel** — **K4c** höll det borta, inte analysen; 67% på ett lag som gjorde ett mål på 21 avslut var för högt |
+| Betis–Como över 2,5 + BTTS (ej spelade) | ❌ | **Bra beslut, dålig skattning** — passet var rätt på pris (brytpunkt 67,1% mot 67%), men två 67%-skattningar på en 0–0 med 0 hemmaskott på mål är en skattningsmiss |
+
+**Lärdom:** `Under 2,5` i bandet 50–59% passerar med kvällens Stuttgart-ben **A2b:s
+trettio observationer** och står på **13/30 (43,3%) mot ett vägt angivet snitt på
+55,5%** — tolv procentenheters överskattning i precis det band där de flesta
+under-spel ligger. Cellen 60–64% står samtidigt på 8/13 mot ett snitt på 61,5%, alltså
+i linje. Fyndet går till PR mot `bet-bot-brain` som en mätt *prior*, aldrig ett förbud
+(**N7**). Noteras att regeln inte hade ändrat något ikväll: båda under-spelen låg på
+2,60 och 2,90 och bär sitt pris även vid 43%.
