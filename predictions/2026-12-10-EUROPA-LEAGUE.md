@@ -416,3 +416,261 @@ Skottraderna i blocket: Maza, Oh och Kökçü startar · Diaby startar inte · V
 **Real Sociedad – Torreense.** Ingen bekräftad elva hittad. Den väntade rotationen med Marrero före Remiro är fortfarande obekräftad, så singeln står kvar på förväntad elva (**L7**).
 
 **Vad detta gör med spelen:** ingen insats flyttas. Leverkusen-benet blev något starkare, men ett ben som förbättrats är inget skäl att höja insatsen mitt i kvällen — samma linje som 17:50. Exponeringen står kvar på **405 kr**.
+
+---
+
+## 📊 Efteranalys
+
+**90 minuter:** Ligafasen spelas som enkelmöten utan förlängning, så samtliga 48 mål
+föll inom 90 minuter plus tilläggstid och räknas fullt ut (**C10**). Tre mål föll i
+eller nära slutminuterna och är kontrollerade var för sig: Anderlechts reducering genom
+Maamar **90+2'**, Quansahs fjärde för Leverkusen **90+1'** och Dimitrovs kvittering för
+Levski **89'** — alla tre inom ordinarie tid. Ingen match gick till förlängning och
+inget mål har räknats bort. VAR annullerade ett Torreense-mål (Marín) kring 90', vilket
+bekräftar 3–2 som slutresultat.
+
+**En enda kupongomgång.** Filen innehåller ett kupongset (analyserat 12:30) med två
+uppdateringar som justerade sannolikheter och en insats, inte nya kuponger. Därför
+redovisas ingen uppdelning per avsparksfönster — dagstotalen är hela facit.
+
+### Resultat
+
+| Match | Resultat | Nyckelhändelser |
+|---|---|---|
+| Omonia – Celtic | 2–3 | Tankovic 11', C. Durán 23', Ewandro 34', Yang 48', Høgh 89' (straff) |
+| Ararat-Armenia – NEC | 2–3 | França 32', NEC vänder två gånger, Linssen 89' avgör |
+| Hapoel Be'er Sheva – Juventus | 1–5 | Ekhator 1' och 53', N. González 7', Kolo Muani 32' och 80', João Victor 87' |
+| Anderlecht – Hoffenheim | 1–4 | Hlozek 22', Asllani 29', 43', 55', Maamar 90+2' |
+| Rennes – Dinamo Zagreb | 2–1 | Dani Rodríguez 15', Szymański 60', Lepaul 80' (straff) |
+| Jagiellonia – Crystal Palace | 2–2 | Strand Larsen 16', Sow 22', Szmyt 45+4' (straff), Nketiah 64' |
+| Marseille – Celta Vigo | 1–1 | H. Álvarez 70', Paixão 74' (straff); Borja Iglesias missade straff 29' |
+| AZ Alkmaar – Sturm Graz | 1–0 | AZ vann med tio man efter utvisning tidigt i andra halvlek; målskytt ej belagd |
+| Celje – Olympiacos | 1–1 | Målskyttar ej belagda i tillgängliga källor |
+| Milan – Sunderland | 3–0 | Ramos 12', Jashari 34', Camarda 38' — allt avgjort i första halvlek |
+| Leverkusen – Beşiktaş | 4–0 | Moreira 18', Kofane 55', Quansah 86' och 90+1' |
+| Lyon – Union SG | 2–2 | G. Smith 22', Boudache 33', Tolisso 62', Sylla 83' |
+| Levski Sofia – Lillestrøm | 3–3 | Serginho 7', T. L. Olsen 21', El Moubarik 49', Ibrahimaj 71', Nyheim 76', K. Dimitrov 89' |
+| Benfica – OFI | 6–1 | Pavlidis 6', Echeverri 12', Bah 29', Aursnes 49', Schjelderup 52', Fountas 66', Lukébakio 82' |
+| Real Sociedad – Torreense | 3–2 | Aguirre 43', Abubakari 67', Kubo 73' och 75', Óskarsson 86' |
+| RB Salzburg – Sparta Prag | 1–0 | Veratschnig 43' (inhoppare) |
+| Bournemouth – Viktoria Plzeň | 2–3 | Kroupi 7', Kabongo 17', Adli 40', Prebsl 46', Pališčák 66' |
+| Lech Poznań – Ferencváros | 2–1 | Agnero 5', L. Joseph 37', Raemaekers självmål 56'; Zohoré utvisad 63' |
+
+**Kvällens målbild:** 71 mål på 18 matcher — **3,94 per match**, mot omgång 5:s 3,11.
+BTTS i **14 av 18 (78%)** och över 2,5 i **14 av 18 (78%)**. Det var en målrik kväll, och
+det är kvällens enskilt viktigaste siffra: **325 kr av 405 kr låg på att det skulle bli få
+mål.** Filen kvantifierade själv den exponeringen i förväg och tog ner totalen för den
+(**L6**) — men sju matcher bar samma tes, och tesen var fel om kvällen som helhet.
+
+### Marknader
+
+Spelade och bedömda i samma tabell. Tom `Insats` = marknaden bedömdes men spelades inte.
+
+| Match | Marknad | Sannolikhet | Odds | Insats | Utfall | Resultat |
+|---|---|---|---|---|---|---|
+| Omonia – Celtic | **Över 2,5** | 70% (64–75%) | 1,57 | kupongben 1 | 5 mål | ✅ |
+| Omonia – Celtic | BTTS | 68% (61–73%) | 1,50 | — | båda gjorde mål | ✅ |
+| Omonia – Celtic | Över 3,5 | 48% (41–55%) | inget pris | — | 5 mål | ✅ |
+| Omonia – Celtic | Celtic över 1,5 | 54% (47–60%) | inget pris | — | 3 mål | ✅ |
+| Ararat-Armenia – NEC | Över 2,5 | 76% (70–81%) | 1,36 | — | 5 mål | ✅ |
+| Ararat-Armenia – NEC | NEC vinst | 70% (63–75%) | 1,45 | — | 2–3 | ✅ |
+| Ararat-Armenia – NEC | BTTS | 64% (57–70%) | 1,57 | — | båda gjorde mål | ✅ |
+| Ararat-Armenia – NEC | NEC över 1,5 | 71% (64–77%) | inget pris | — | 3 mål | ✅ |
+| Hapoel – Juventus | **BTTS-Nej** | 61% (55–66%) | 2,04 | kupongben 3 | João Victor 87' | ❌ |
+| Hapoel – Juventus | Juventus vinst | 72% (65–78%) | 1,27 | — | 1–5 | ✅ |
+| Hapoel – Juventus | Juventus −1,75 | 50% (43–56%) | 1,91 | — | vann med 4 | ✅ |
+| Hapoel – Juventus | Juventus över 1,5 | 72% (65–78%) | inget pris | — | 5 mål | ✅ |
+| Anderlecht – Hoffenheim | **Anderlecht vinst** | 43% → 41% (35–47%) | 2,63 | 10 kr (singel) | 1–4 | ❌ |
+| Anderlecht – Hoffenheim | Under 2,5 | 45% (39–50%) | 2,50 | — | 5 mål | ❌ |
+| Anderlecht – Hoffenheim | Dubbelchans 1X | 71% (65–76%) | 1,52 | — | förlust | ❌ |
+| Anderlecht – Hoffenheim | Anderlecht över 1,5 | 41% (35–47%) | inget pris | — | 1 mål | ❌ |
+| Rennes – Dinamo Zagreb | **Under 2,5** | 56% → 53% (46–59%) | 2,25 | 40 kr (singel) | 3 mål | ❌ |
+| Rennes – Dinamo Zagreb | Över 2,5 | 44% (38–51%) | 1,64 | — | 3 mål | ✅ |
+| Rennes – Dinamo Zagreb | BTTS | 50% (43–57%) | 1,61 | — | båda gjorde mål | ✅ |
+| Rennes – Dinamo Zagreb | Rennes över 1,5 | 30% (25–36%) | inget pris | — | 2 mål | ✅ |
+| Jagiellonia – Crystal Palace | **Dubbelchans 1X** | 54% → 59% (53–64%) | 2,23 | kupongben 4 | 2–2 | ✅ |
+| Jagiellonia – Crystal Palace | Jagiellonia +0,75 | 54% (48–60%) | 2,00 | — | oavgjort | ✅ |
+| Jagiellonia – Crystal Palace | Palace vinst | 46% (40–52%) | 1,64 | — | 2–2 | ❌ |
+| Jagiellonia – Crystal Palace | Jagiellonia över 0,5 | 63% (56–69%) | inget pris | — | 2 mål | ✅ |
+| Marseille – Celta Vigo | **Marseille vinst** | 50% (44–55%) | 2,35 | kupongben 2 | 1–1 | ❌ |
+| Marseille – Celta Vigo | Under 2,5 | 60% (53–65%) | 1,86 | — | 2 mål | ✅ |
+| Marseille – Celta Vigo | BTTS | 44% (38–50%) | 1,68 | — | båda gjorde mål | ✅ |
+| Marseille – Celta Vigo | Marseille över 1,5 | 44% (38–50%) | inget pris | — | 1 mål | ❌ |
+| AZ Alkmaar – Sturm Graz | Över 2,5 | 62% (55–70%) | 1,45 | — | 1 mål | ❌ |
+| AZ Alkmaar – Sturm Graz | Under 2,5 | 38% (30–45%) | 2,70 | — | 1 mål | ✅ |
+| AZ Alkmaar – Sturm Graz | AZ vinst | 65% (58–71%) | 1,42 | — | 1–0 | ✅ |
+| AZ Alkmaar – Sturm Graz | AZ över 1,5 | 66% (58–73%) | inget pris | — | 1 mål | ❌ |
+| Celje – Olympiacos | Olympiacos vinst | 52% (44–59%) | 1,67 | — | 1–1 | ❌ |
+| Celje – Olympiacos | Över 2,5 | 56% (48–63%) | inget pris | — | 2 mål | ❌ |
+| Celje – Olympiacos | BTTS | 54% (46–61%) | inget pris | — | båda gjorde mål | ✅ |
+| Celje – Olympiacos | Olympiacos över 1,5 | 44% (37–51%) | inget pris | — | 1 mål | ❌ |
+| Milan – Sunderland | Under 2,5 | 57% (50–63%) | 1,86 | — | 3 mål | ❌ |
+| Milan – Sunderland | BTTS-Nej | 58% (51–64%) | 1,89 | — | Sunderland nollades | ✅ |
+| Milan – Sunderland | Milan vinst | 57% (50–63%) | 1,75 | — | 3–0 | ✅ |
+| Milan – Sunderland | Milan över 1,5 | 55% (48–62%) | inget pris | — | 3 mål | ✅ |
+| Leverkusen – Beşiktaş | **BTTS-Nej** | 50% → 52% (46–58%) | 2,50 | kupongben 2 | Beşiktaş nollades | ✅ |
+| Leverkusen – Beşiktaş | Leverkusen vinst | 65% (58–71%) | 1,48 | — | 4–0 | ✅ |
+| Leverkusen – Beşiktaş | Över 2,5 | 62% (55–68%) | 1,37 | — | 4 mål | ✅ |
+| Leverkusen – Beşiktaş | Leverkusen över 1,5 | 59% (52–66%) | inget pris | — | 4 mål | ✅ |
+| Lyon – Union SG | **Under 2,5** | 60% (53–66%) | 1,98 | kupongben 3 | 4 mål | ❌ |
+| Lyon – Union SG | BTTS-Nej | 55% (48–61%) | 2,12 | — | båda gjorde mål | ❌ |
+| Lyon – Union SG | Över 2,5 | 40% (34–47%) | 1,80 | — | 4 mål | ✅ |
+| Lyon – Union SG | Lyon under 1,5 | 77% (70–82%) | inget pris | — | 2 mål | ❌ |
+| Levski – Lillestrøm | **BTTS-Nej** | 66% (59–71%) | 2,00 | kupongben 1 | Olsen 21' | ❌ |
+| Levski – Lillestrøm | Under 2,5 | 62% (55–68%) | 1,98 | — | 6 mål | ❌ |
+| Levski – Lillestrøm | Levski vinst | 56% (49–62%) | 1,70 | — | 3–3 | ❌ |
+| Levski – Lillestrøm | Lillestrøm under 0,5 | 60% (53–66%) | inget pris | — | 3 mål | ❌ |
+| Benfica – OFI | BTTS-Nej | 58% (51–64%) | 1,90 | — | Fountas 66' | ❌ |
+| Benfica – OFI | Över 2,5 | 72% (65–78%) | 1,23 | — | 7 mål | ✅ |
+| Benfica – OFI | Benfica vinst | 80% (73–85%) | 1,12 | — | 6–1 | ✅ |
+| Benfica – OFI | Benfica över 1,5 | 74% (67–80%) | inget pris | — | 6 mål | ✅ |
+| Real Sociedad – Torreense | **BTTS** | 59% (53–65%) | 1,91 | 20 kr (singel) | båda gjorde mål | ✅ |
+| Real Sociedad – Torreense | Över 2,5 | 68% (61–74%) | 1,28 | — | 5 mål | ✅ |
+| Real Sociedad – Torreense | Sociedad vinst | 72% (65–78%) | 1,17 | — | 3–2 | ✅ |
+| Real Sociedad – Torreense | Torreense över 0,5 | 70% (63–76%) | inget pris | — | 2 mål | ✅ |
+| RB Salzburg – Sparta Prag | BTTS-Nej | 42% (35–49%) | 2,60 | — | Sparta nollades | ✅ |
+| RB Salzburg – Sparta Prag | Över 2,5 | 60% (53–67%) | 1,49 | — | 1 mål | ❌ |
+| RB Salzburg – Sparta Prag | Salzburg vinst | 53% (46–59%) | 1,97 | — | 1–0 | ✅ |
+| RB Salzburg – Sparta Prag | Salzburg över 1,5 | 57% (50–64%) | inget pris | — | 1 mål | ❌ |
+| Bournemouth – Plzeň | **BTTS-Nej** | 60% (53–66%) | 1,97 | 35 kr (singel) | Kabongo 17' | ❌ |
+| Bournemouth – Plzeň | Över 2,5 | 60% (53–66%) | 1,38 | — | 5 mål | ✅ |
+| Bournemouth – Plzeň | Bournemouth vinst | 72% (65–78%) | 1,24 | — | 2–3 | ❌ |
+| Bournemouth – Plzeň | Plzeň under 0,5 | 55% (48–62%) | inget pris | — | 3 mål | ❌ |
+| Lech Poznań – Ferencváros | **Ferencváros vinst** | 49% (43–55%) | 2,56 | kupongben 4 | 2–1 Lech | ❌ |
+| Lech Poznań – Ferencváros | Över 2,5 | 62% (55–68%) | 1,70 | — | 3 mål | ✅ |
+| Lech Poznań – Ferencváros | BTTS | 58% (51–64%) | 1,60 | — | båda gjorde mål | ✅ |
+| Lech Poznań – Ferencváros | Ferencváros över 1,5 | 65% (58–71%) | inget pris | — | 1 mål | ❌ |
+
+**Rekommenderade marknader: 4 av 12 (33%) mot 6,8 förväntade träffar.** Samtliga
+bedömda marknader, spelade och ospelade: **42 av 72 (58%)** — läsningen av enskilda
+matcher höll alltså ungefär måttet, medan urvalet av vad som faktiskt spelades inte gjorde
+det. Det är skillnaden mellan fråga 1 och fråga 2 i **N1**.
+
+### Singlar
+
+Speglar singeltabellen i sektion 3 rad för rad, i samma ordning och med samma
+sannolikheter som där. Där 17:50-uppdateringen reviderade en siffra står båda.
+
+| Tid | Match | Spel | Typ | Odds | Sannolikhet | Insats | Utfall | Resultat |
+|---|---|---|---|---|---|---|---|---|
+| 18:45 | Rennes – Dinamo Zagreb | Under 2,5 | Mål | 2,25 | 56% (49–62%) → 53% (46–59%) | 40 kr | 3 mål (1–2 efter straff 80') | ❌ |
+| 21:00 | Bournemouth – Viktoria Plzeň | BTTS-Nej | Mål | 1,97 | 60% (53–66%) | 35 kr | Kabongo 17' | ❌ |
+| 21:00 | Real Sociedad – Torreense | BTTS | Mål | 1,91 | 59% (53–65%) | 20 kr | Torreense 43' och 67' | ✅ |
+| 18:45 | Anderlecht – Hoffenheim | Anderlecht vinst | Resultat | 2,63 | 43% (38–48%) → 41% (35–47%) | 20 kr → 10 kr | 1–4 | ❌ |
+
+Inga kort- eller lagtotalsspel publicerades (sexton av arton domare saknade verifierad
+kortstatistik), så singeltabellen består av tre målmarknader och en resultatmarknad.
+**1 av 4 träff, −66,80 kr.**
+
+### Skott på mål
+
+Minuter är ifyllda på varje rad, även de ingen skulle ha spelat (**J4**, **J7**).
+`ej bedömbar` betyder att spelarvis skott på mål inte gick att hämta i efterhand — det
+är ett påstående om källan, inte om spelaren.
+
+| Lag | Spelare | Linje | Sannolikhet | Minuter | Skott på mål | Utfall |
+|---|---|---|---|---|---|---|
+| Marseille | Gouiri | 1+ | 75% | 67 (start, ut 67') | avslut 52', träffbild ej belagd | ej bedömbar |
+| Celta | Durán | 1+ | 69% | 79 (start, ut 79') | assist till 1–1 70'; egna avslut ej belagda | ej bedömbar |
+| Marseille | Paixão | 1+ | 56% | 23 (in 67') | mål på straff 74' | ✅ |
+| Marseille | Harit | 1+ | 37% | 67 (start, ut 67') | 1 på mål 16' | ✅ |
+| Celta | Jutglà | 1+ | 32% | 45 (in 45') | assist till avslut 60'; eget ej belagt | ej bedömbar |
+| Celta | Swedberg | *underlag saknas* | — | 45 (start, ut 45') | ej belagt | ej bedömbar |
+| Sunderland | Brobbey | 1+ | 58% | **0 (ej i truppen)** | — | ❌ |
+| Milan | Ramos | 1+ | 58% | 67 (start, ut 67') | mål 12' | ✅ |
+| Milan | Pulisic | 1+ | 52% | 23 (in 67') | 1 på mål 85' (räddning Roefs) | ✅ |
+| Sunderland | Isidor | 1+ | 28% | 90 (start) | avslut utanför 10'; övriga ej belagda | ej bedömbar |
+| Milan | Cissè | *underlag saknas* | — | 90 (start) | avslut 75', träffbild ej belagd | ej bedömbar |
+| Sunderland | Tuterov | *underlag saknas* | — | **0 (oanvänd avbytare)** | — | ❌ |
+| Leverkusen | Schick | 1+ | 84% | **45 (start, ut i halvtid)** | avslut utanför 13', assist till 1–0 | ej bedömbar |
+| Leverkusen | Diaby | *underlag saknas* | — | **0 (ej i truppen)** | — | ❌ |
+| Leverkusen | Maza | *underlag saknas* | — | 74 (start, ut 74') | 2 räddade av Nübel 10' och 50' | ✅ |
+| Beşiktaş | Vlahović | *underlag saknas* | — | **0 (muskelskada)** | — | ❌ |
+| Beşiktaş | Oh | *underlag saknas* | — | 90 (start) | 1 räddad av Flekken 28' | ✅ |
+| Beşiktaş | Kökçü | *underlag saknas* | — | 79 (start, ut 79') | 1 på mål 34' | ✅ |
+| Bournemouth | Kluivert | 1+ | 63% | 27 (in 63') | ej belagt | ej bedömbar |
+| Bournemouth | Evanilson | 1+ | 55% | 16 (in 74') | ej belagt | ej bedömbar |
+| Bournemouth | Adli | 1+ | 28% | 90 (start) | mål 40' | ✅ |
+| Plzeň | Adu | *underlag saknas* | — | 58 (start, ut 58') | ej belagt | ej bedömbar |
+| Plzeň | Memić | *underlag saknas* | — | 82 (start, ut 82') | ej belagt | ej bedömbar |
+| Plzeň | Doski | *underlag saknas* | — | 90 (start) | ej belagt | ej bedömbar |
+
+**24 rader: 8 ✅ · 4 ❌ · 12 ej bedömbara.** Minutkontrollen gick igenom på alla 24.
+
+**Alla fyra förlorade rader föll på minuter, ingen på skjutande** (**J4**). Tre av dem
+var `underlag saknas`-rader och två av de tre — Diaby och Vlahović — stod utpekade som
+icke-spelande i filens **egen** 20:25-uppdatering och fick ändå stå kvar i tabellen.
+Kontrollen enligt **J4b** utfördes alltså och skrevs ned, men resultatet städades aldrig
+in i raden. Brobbey är det fjärde fallet och ett annat: Milan–Sunderland var en PASS-match
+och omfattades därför inte av någon elvakontroll alls — raden på 58% stod på en förväntad
+elva som aldrig verifierades, och spelaren saknades i truppen.
+
+**Den högst skattade raden i hela gruppen (Schick, 84%) föll inte på skjutande heller:**
+han byttes ut i halvtid efter 45 minuter, med ett avslut utanför och en assist. Raden är
+`ej bedömbar` därför att siffran inte gick att hämta — men minuttalet är det som gör
+skillnaden läsbar, och det är precis **J4**:s poäng.
+
+### Kuponger
+
+| Kupong | Resultat | Fallet ben |
+|---|---|---|
+| 1 — Ankare (3,14, 100 kr) | ❌ | Levski–Lillestrøm BTTS-Nej (Olsen 21'). Omonia–Celtic över 2,5 landade |
+| 2 — Huvudspel (5,88, 80 kr) | ❌ | Marseille vinst (1–1). Leverkusen BTTS-Nej landade |
+| 3 — Defensiv (4,04, 70 kr) | ❌ | Båda benen: Hapoel BTTS-Nej (87') och Lyon–Union under 2,5 (4 mål) |
+| 4 — Mix (5,71, 50 kr) | ❌ | Ferencváros vinst (2–1 Lech). Jagiellonia dubbelchans 1X landade |
+
+Tre av fyra kuponger föll på **ett** ben. Fyra av åtta kupongben landade — exakt hälften
+— och ändå gick ingen kupong in. Det är dubbelbenens aritmetik och inte ett omdöme om
+benen: vid 50% per ben väntas 1,0 av 4 kuponger, inte 0.
+
+### Totalt: 0/4 kuponger · 1/4 singlar · −366,80 kr
+
+Kuponger −300,00 kr · singlar −66,80 kr (Real Sociedad BTTS +18,20 kr, övriga tre −85,00 kr).
+
+*Priserna är indikativa, hämtade ur previewartiklar publicerade 8–9 december, och är
+inte verkliga avräkningspriser. Kupongoddsen 3,14–5,88 och singeloddsen 1,91–2,63
+bygger på dessa noteringar; den enda vinnande positionen avräknas på 1,91. Ett verkligt
+spelbolagspris kan ha legat några procent från dessa, och summan ska läsas som
+storleksordning, inte som exakt krontal.*
+
+### Orsak
+
+| Spel | Utfall | Orsak |
+|---|---|---|
+| Levski BTTS-Nej (ben 1) | −100 kr | Recensbias — två mål på fem turneringsmatcher och två mållösa bortamatcher lästes som egenskap utan opponentjustering (**L3**, **A2**) |
+| Omonia–Celtic över 2,5 (ben 1) | ben ✅ | Bra beslut — två sönderskjutna försvar, 70% skattat, fem mål |
+| Leverkusen BTTS-Nej (ben 2) | ben ✅ | Bra beslut — premissen om en intakt försvarslinje kontrollerades mot elvan 20:25 och höll |
+| Marseille vinst (ben 2) | −80 kr | Dåligt marknadsval — filen skrev själv att under 2,5 överlever scenariot bättre, och valde ändå vinstmarknaden (**N4**) |
+| Hapoel BTTS-Nej (ben 3) | −70 kr | Dåligt marknadsval — BTTS-Nej parades med en väntad storseger, vilket **C8** uttryckligen förbjuder; tröstmålet kom 87' |
+| Lyon under 2,5 (ben 3) | −70 kr | Varians — två lag på 0,9 respektive 2,2 mål per match producerade fyra, kvitteringen 83' |
+| Jagiellonia 1X (ben 4) | ben ✅ | Bra beslut — åtta Palace-byten lyfte skattningen 54→59% och höjde inte insatsen (**L7**) |
+| Ferencváros vinst (ben 4) | −50 kr | Varians — självmål 56' och utvisning 63'; **A1**:s kategori av oprognosticerbara händelser |
+| Rennes under 2,5 (singel) | −40 kr | Varians — straff 80' avgjorde en match som låg på 2 mål i 79 minuter |
+| Bournemouth BTTS-Nej (singel) | −35 kr | Dålig sannolikhet — motbeviset (4–0 borta mot Benfica) togs in men kostade bara 4 procentenheter (**L4**) |
+| Real Sociedad BTTS (singel) | +18,20 kr | Bra beslut — den ensidiga tolkningen avvisades och totalen var för dyr för samma tes (**K3**, **N5**) |
+| Anderlecht vinst (singel) | −10 kr | Dålig tolkning — fem nollor på sju hemma var belgisk liganivå och överfördes till Bundesliga-anfall (**F10**); insatssänkningen till 10 kr var däremot rätt |
+
+**Passen som bar.** Fyra PASS-beslut var korrekta i kronor: Milan–Sunderland (den
+utpekade bästa marknaden under 2,5 föll på 3 mål), Benfica–OFI (BTTS-Nej passades
+uttryckligen för att tröstmål kommer vid tre mål upp — Fountas 66'), AZ–Sturm (över 2,5
+föll på 1 mål) och Celje–Olympiacos. Två PASS kostade: Ararat–NEC, där **alla fyra**
+bedömda marknader landade, och Salzburg–Sparta, där den utpekade bästa marknaden
+BTTS-Nej @2,60 landade. Nettot av kvällens pass är positivt.
+
+**Den dyraste inkonsekvensen.** Samma regel — **C8**, att BTTS-Nej är skört i
+storsegrar — användes korrekt för att passa Benfica–OFI och ignorerades för
+Hapoel–Juventus, där filen själv skattade Juventus vinst till 72% och Juventus över 1,5
+till 72%. Båda matcherna slutade precis som **C8** beskriver: 6–1 med tröstmål 66' och
+1–5 med tröstmål 87'. Regeln fanns, checklistan har raden, och den tillämpades i den ena
+matchen och inte i den andra. Det är ingen ny lärdom — det är en tillämpningsmiss på en
+befintlig regel, och den kostade 70 kr.
+
+**Lärdom (två, båda räknade och båda över bevisribban):**
+`BTTS-Nej` passerar med kvällens fyra rader **33 avgjorda observationer** och klarar
+därmed **A2b**:s trettio för första gången: **18/33 (54,5%) mot ett angivet medelvärde på
+58,7%** — en skillnad på 1,4 träffar, alltså välkalibrerat och ingen mätbar svaghet.
+Marknaden ska inte längre beskrivas som WEAK EVIDENCE utan prior.
+Och **C11**:s ligafasbas vilar efter ikväll på **två omgångar och 36 matcher**: omgång 1:s
+69 mål och omgång 6:s 71 ger **140 mål, 3,89 per match, BTTS 27/36 (75%) och över 2,5
+27/36 (75%)**. Även det klarar **A2b**:s trettio, och det är det talet en målfattig tes
+ska prissättas mot. Båda föreslås via PR.
