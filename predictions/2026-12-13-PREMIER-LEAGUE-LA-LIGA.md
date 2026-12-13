@@ -327,3 +327,27 @@ Alla tre singlarna står. Tavernier och Kluivert justeras ned ett snäpp på Sal
 **Döda skottrader:** Brobbey (Sunderland, 0,88) bänkad och Ayari (Brighton, 0,85) utanför elvan — raderna faller, ingen av dem bar insats. Eze saknas i Arsenals elva. Barry, Grealish, Diego Gómez, Kostoulas, Rayan, Isidor, Talbi, Gibbs-White, Delap och Ndoye startar alla.
 
 **Deportivo–Athletic (16:15):** ingen bekräftad elva och inget materiellt besked funnet. Ingen ändring.
+
+---
+
+## 🔄 Tillägg 17:45 — bekräftade elvor Real Sociedad–Getafe
+
+Elvorna till 18:30-matchen är officiella (publicerade 17:20, uppdaterade 17:24, sportaragon.com; samma namn hos WhoScoreds bekräftade uppställning). Crystal Palace–Manchester United har ännu ingen bekräftad elva. Real Madrid–Osasuna ligger utanför tretimmarsfönstret och rörs bara på den korrigerade förutsättningen nedan. Coventry–Villa rullar och rörs inte.
+
+**Real Sociedad–Getafe (kupong 1) — försvagad:** Zubeldia är avstängd, så mittbackparet blir Jon Martín–Sarr med Aihen Muñoz som vänsterback; Sergio Gómez står utanför. Guedes, Sučić och Turrientes startar inte — Óskarsson är spets, Oyarzabal bakom honom och Ochieng in från start. Getafe kommer med fyrbackslinje och Satriano och Ünal tillsammans på topp, inte den 5-3-2 varje preview modellerade, och Terrats — som flera källor angav som avstängd — startar. Mangala saknas i elvan.
+→ Två namngivna drivkrafter drar åt samma håll: ett omgjort hemmaförsvar utan sin ordinarie mittback och en mer offensiv bortauppställning än den skattningen vilade på. BTTS-Nej **58% → 55% (48–62%)**, rättvist odds 1,82. Bandet vidgas på just de två: ett mittbackspar utan inspelningstid och en bortaformation ingen källa hade rätt om. Brytpunkten 52,4% låg redan inne i bandet och ligger kvar där — spelet förblir marginellt (**L1**). EV +11% → **+5%** mot 1,91, som fortfarande är priset hos previewkällorna. Utfallskonfidens 6,5 → 6. Benet dras inte: Getafes noll mål på sju bortamatcher motbevisas inte av en formation (**L7**).
+
+**Real Madrid–Osasuna (kupong 2) — korrigerad förutsättning:** matchblocket räknar Valverde som frånvarande. Real Madrids officiella trupp till matchen (24 man, publicerad 12 december) har honom med, och bortfallet är tre spelare: Tchouaméni avstängd, Rodrygo och Asencio skadade. Detta är en rättelse av en förutsättning som var fel när den skrevs, inte ett nytt besked — men ett spel ligger på den.
+→ Osasuna +2,5 **62% → 60% (52–68%)**, rättvist odds 1,67. EV +15% → **+12%** mot 1,86. Inget nytt pris på linjen går att hämta; 1,86 från 11 december står kvar som indikativt och källorna i dag prissätter bara motsatta sidan. Brytpunkten 53,7% ligger kvar inne i bandet. Utfallskonfidens 6,5 → 6. Benet står.
+
+**Crystal Palace–Manchester United:** Sarr (ljumske), Riad (knä) och Mitchell saknas, Strand Larsen väntas på bänken; United saknar Yoro, Martínez, Ugarte, Sesko och Baleba. Allt pekar åt samma håll som passet — över 2,5 blir inte bättre av två försvagade anfall. Ingen ändring.
+
+**Skottraderna mot bekräftad elva (J4b):**
+
+| Rad | Status |
+|---|---|
+| Oyarzabal 1+ skott på mål, 68% | Startar ✓ — men bakom spetsen, inte som spets |
+| Kubo · Ünal · Satriano | Startar alla ✓ |
+| Guedes · Mangala | **Döda rader** — ingen av dem i elvan |
+
+**Vad detta gör med spelen:** ingen insats flyttas, och inga nya spel läggs till — båda ändringarna går nedåt. Kupong 2 står kvar på 80 kr med ett ben ett snäpp svagare än när det skrevs. Kupong 1:s andra ben är avgjort tidigare i dag, så kupongen räknas inte om här; den hör till efteranalysen.
