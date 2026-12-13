@@ -288,3 +288,42 @@ Tre rader utan underlag (Vinícius Júnior, Arda Güler, Raúl Moro).
 ## 🟨 Kort
 
 Domartillsättningen är bekräftad i två av nio matcher. Madley ligger på 2,69 gula per match över karriären och 4,67 på sex matcher den här säsongen, Hooper på 4,10 över femton matcher förra säsongen. Inget kortspel — lagens kort per match saknas och ingen linje går att få.
+
+---
+
+## Tillägg 14:15 — bekräftade elvor 15:00-matcherna
+
+Tre matcher sparkar igång 15:00 och har officiella lag. Deportivo–Athletic (16:15) har kontrollerats utan att något materiellt hittats. Övriga matcher ligger mer än tre timmar bort och är orörda. Atlético–Valencia rullar och rörs inte.
+
+**Brighton–Everton (kupong 1, ankaret):** Tarkowski tillbaka i stället för Keane — Evertons förstaval i mitten är på plats, och det är den sidan av BTTS-Nej som bär. Brighton startar Kostoulas med Rutter på bänken, tre matcher utan eget mål bakom sig. Dunk borta och Chema Andrés avstängd precis som analysen förutsatte.
+→ BTTS-Nej **63% → 65% (58–71%)**, rättvist odds 1,54, brytpunkt 48,1% ligger under bandet — kanten står. EV +31% → **+35%** mot 2,08. Utfallskonfidens 7 → 7,5. Kvalitet 🟢 8 oförändrad.
+
+**Sunderland–Forest (kupong 2):** Brobbey och Diarra börjar båda på bänken — originalets motargument pekade ut exakt de två som vägen till Sunderlands första hemma-BTTS, och den vägen är stängd. Sadiki utgår med vadskada, Meunier avstängd. Sunderland startar Isidor, Talbi och Angulo på två gjorda mål på sex hemmamatcher. Delap startar för Forest efter avstängning, vilket höjer Forests målchans men inte bryter BTTS-Nej.
+→ BTTS-Nej **62% → 66% (60–71%)**, rättvist odds 1,52, brytpunkt 55,9% under bandet. EV +11% → **+18%** mot 1,79. Utfallskonfidens 6,5 → 7.
+
+**Arsenal–Bournemouth (kupong 3) — försvagad:** Saliba tillbaka i Arsenalförsvaret och Gyökeres på bänken med Havertz som anfallsspets; Arteta har gjort fem byten. Bournemouth är nära full styrka med nio ändringar från Europa League-förlusten — Tavernier, Kluivert och Evanilson startar. Saliba väger tyngre mot totalen än Bournemouths styrka väger för den.
+→ Över 2,5 **61% → 57% (50–64%)**, rättvist odds 1,75. Bandet vidgas på namngiven grund: fem byten i ett lag med fyra raka oavgjorda gör anfallssamspelet otestat. **Brytpunkten 54,6% ligger nu inne i bandet — spelet är marginellt enligt L1.** EV +12% → **+4%** mot 1,83. Utfallskonfidens 6,5 → 6, kvalitet 🟡 5. Benet dras inte: tesen om Bournemouths öppna bortaspel är försvagad, inte motbevisad (**L7**).
+
+**Kupongerna omräknade** — endast ben vars matcher har bekräftade elvor har ändrats:
+
+| # | Spel | Odds | Sannolikhet | Rättvist odds | EV | Kvalitet |
+|---|---|---|---|---|---|---|
+| 1 | Brighton BTTS-Nej & Real Sociedad BTTS-Nej | 3,97 | 37,7% (29–46%) | 2,65 | +45% → **+50%** | 🟢 8 |
+| 2 | Sunderland BTTS-Nej & Osasuna +2,5 | 3,33 | 40,9% (32–50%) | 2,44 | +28% → **+36%** | 🟡 7 → 🟢 7,5 |
+| 3 | Deportivo BTTS Ja & Arsenal–Bournemouth över 2,5 | 3,15 | 35,3% (28–43%) | 2,83 | +19% → **+11%** | 🟡 6,5 → 🟡 5,5 |
+
+Kupong 3 är kvällens svagaste och bär ett ben som är marginellt för egen maskin. Kupong 1 och 2 har båda ett andra ben i en match som ligger timmar bort och fortfarande vilar på förväntad elva (**L7**).
+
+**Singlarna — skottraderna mot bekräftad elva (J4b):**
+
+| Spel | Status | Sannolikhet | Rättvist odds | Brytpunkt | EV |
+|---|---|---|---|---|---|
+| Tavernier 1+ skott på mål 2,02 | Startar ✓ | 68% → **66% (60–72%)** | 1,52 | 49,5% | **+33%** |
+| Kluivert 1+ skott på mål 2,20 | Startar ✓ | 58% → **57% (49–64%)** | 1,75 | 45,5% | **+25%** |
+| Dewsbury-Hall 1+ skott på mål 1,93 | Startar ✓ bakom Barry | 58% oförändrad (51–65%) | 1,72 | 51,8% | +12% |
+
+Alla tre singlarna står. Tavernier och Kluivert justeras ned ett snäpp på Salibas återkomst, inte på minuterna — båda är i elvan.
+
+**Döda skottrader:** Brobbey (Sunderland, 0,88) bänkad och Ayari (Brighton, 0,85) utanför elvan — raderna faller, ingen av dem bar insats. Eze saknas i Arsenals elva. Barry, Grealish, Diego Gómez, Kostoulas, Rayan, Isidor, Talbi, Gibbs-White, Delap och Ndoye startar alla.
+
+**Deportivo–Athletic (16:15):** ingen bekräftad elva och inget materiellt besked funnet. Ingen ändring.
