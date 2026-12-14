@@ -103,3 +103,11 @@ BTTS-Nej var kandidat och förlorade på pris: samma tes som måltotalen till s�
 ## 🟨 Kort
 
 Harrington ligger på 3,67 gula per match över sex matcher den här säsongen och 3,08 över hela 25/26, en bra bit under ligans 4,23. Soto Grado ligger på 4,84 över 170 karriärmatcher med tre röda på fem matcher den här säsongen, men ingen kortlinje går att få på Espanyol–Celta. Inget kortspel: det enda prissatta kortet är Crooks bokad till 2,50, där skattningen landar precis på brytpunkten.
+
+## 🔄 Tillägg 20:05 — bekräftade elvor
+
+**Hull City – Tottenham.** Tottenham saknar både Tonali och van Hecke, som inte följde med till Hull; Gray och Tosin går in i stället, och Marmoush och Tel börjar på bänken. Hull ställer upp som väntat med McBurnie tillbaka efter avstängningen. Under 2,5 flyttas till **61% (55–67%)**, rättvist odds 1,64 — en liten justering för en lösare mittlinje hos Tottenham. Dubbelchansen Hull/oavgjort ligger kvar oförändrad.
+
+**Espanyol – Celta Vigo.** Roberto Fernández — åtta av lagets sexton mål — startar, tvärtemot antagandet att han skulle missa, och Bryan Zaragoza startar bredvid honom. Puado och Pere Milla står utanför elvan. Celta kommer som väntat med Durán, Hugo Álvarez och Jutglà från start och Swedberg på bänken. Espanyols väg till mål är därmed öppnare än analysen räknade med: under 2,5 flyttas till **65% (57–72%)**, rättvist odds 1,54, och brytpunkten 57,1% ligger nu i underkanten av bandet — benet är marginellt sett för sig. Celta under 0,5 flyttas till **41% (34–48%)**, rättvist odds 2,44, eftersom ett tidigt Espanyol-mål tvingar Celta framåt.
+
+**Vad detta gör med spelen:** ingen insats flyttas. Kupongen landar på **40% (31–48%)** mot 3,43, rättvist odds 2,50 och EV +37% mot tidigare +49%; bandets underkant klarar fortfarande brytpunkten 29,2%, men marginalen är tunn och vilar nu på Hull-benet. Kvaliteten sänks till 🟢 7. Celta under 0,5 ger EV +27% mot 3,10 och behåller 🟢 7,5. Hull/oavgjort står kvar på 🟡 6.
