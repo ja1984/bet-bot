@@ -351,3 +351,191 @@ Elvorna till 18:30-matchen är officiella (publicerade 17:20, uppdaterade 17:24,
 | Guedes · Mangala | **Döda rader** — ingen av dem i elvan |
 
 **Vad detta gör med spelen:** ingen insats flyttas, och inga nya spel läggs till — båda ändringarna går nedåt. Kupong 2 står kvar på 80 kr med ett ben ett snäpp svagare än när det skrevs. Kupong 1:s andra ben är avgjort tidigare i dag, så kupongen räknas inte om här; den hör till efteranalysen.
+
+---
+
+## 📊 Efteranalys
+
+**90 minuter:** alla nio matcher är ligamatcher utan förlängning, och samtliga 25 mål föll inom ordinarie tid plus tillägg. Det senaste målet i någon match är Nsongos självmålsutjämnare i Riazor (Villares, 85' — en källa anger 84') och Espís 5–0 i Bernabéu (87'); Jacksons tredje i Coventry föll 89'. Ndoyes utjämning för Forest kom 45+2', alltså i första halvlekens tillägg och inom 90 minuter. **Inget mål är diskvalificerat enligt C10, och inget spel avgörs av tilläggstid.**
+
+### Resultat
+
+| Match | Resultat | Nyckelhändelser |
+|---|---|---|
+| Atlético Madrid – Valencia | 2–2 | Copete självmål 18', Sadiq 29' (Rioja), Grimaldo 34' (frispark), Danjuma 44'. Alla fyra målen före paus. Hugo Duro utvisad 87'. Valencia 1,07 xG mot Atléticos 0,56 |
+| Sunderland – Nottingham Forest | 2–2 | Isidor 4', Ndoye 45+2', Delap 52' (efter lång VAR-kontroll), O'Nien 61' — O'Niens första PL-mål, inhoppstvåa på Dansos långa inkast via Mukiele |
+| Brighton – Everton | 2–1 | Groß 21' (Gómez nick), Kostoulas 61', Dibling 72' (deflektion på Boscagli). Hinshelwood fick mål bortdömt för offside, Barry likaså 35'. **Everton fick sitt första skott på mål i 72:a minuten — det gick in** |
+| Arsenal – Bournemouth | 4–1 | Havertz 9' (straff), Hill 32' (nick, Kluiverts frispark), Ødegaard 52' (straff), Bruno Guimarães 56', Ødegaard 75' (Tzolis). Arsenal 8 skott på mål av 13, Bournemouth 3 av 18 |
+| Deportivo La Coruña – Athletic Club | 1–1 | Nsongo 19', Villares självmål 85' (en källa 84'). **Athletic sköt 25 gånger, 4 på mål, och gjorde inget eget mål** — bortalagets mål är ett självmål |
+| Coventry City – Aston Villa | 0–6 | Jackson 13' (McGinn), Manzambi 18', Jackson 49' (Manzambi), Alysson 78' och 80', Jackson 89' (Buendía). Coventry 14 skott, **0 på mål** |
+| Real Sociedad – Getafe | 2–0 | Soler 36' (en källa 35'), Oyarzabal 63' (straff efter VAR, Romero hand). Davinchi utvisad 88'. Getafe nu åtta bortamatcher utan mål |
+| Crystal Palace – Manchester United | 2–1 | Mateta 35' och 59' (båda framspelade av Osorio), Mbeumo 81' (Rashford). United 25 skott och 8 på mål mot Palaces 9 och 4 |
+| Real Madrid – Osasuna | 5–0 | Mbappé 23' (straff), Bernardo Silva 51', Güler 69', Vinícius 77', Espí 87'. **Osasuna 7 skott, 0 på mål** |
+
+### Marknader
+
+| Match | Marknad | Sannolikhet | Odds | Insats | Utfall | Resultat |
+|---|---|---|---|---|---|---|
+| Atlético–Valencia | **BTTS Ja** | 56% (47–63%) | 1,98 | 40 kr singel | 2–2, båda gjorde mål | ✅ +39,20 kr |
+| Atlético–Valencia | Över 2,5 | 59% (52–65%) | 1,68 | — | 4 mål | ✅ |
+| Atlético–Valencia | Under 2,5 | 41% (35–47%) | 2,12 | — | 4 mål | ❌ |
+| Atlético–Valencia | Atlético över 1,5 | 49% (42–56%) | pris saknades | — | 2 mål (ett självmål) | ✅ |
+| Sunderland–Forest | **BTTS-Nej** | 66% (60–71%) | 1,79 | kupong 2 | 2–2 | ❌ |
+| Sunderland–Forest | Under 2,5 | 67% (60–73%) | 1,61 | — | 4 mål | ❌ |
+| Sunderland–Forest | Över 2,5 | 33% (27–40%) | 2,30 | — | 4 mål | ✅ |
+| Sunderland–Forest | Sunderland under 1,5 | 79% (72–85%) | pris saknades | — | 2 mål | ❌ |
+| Brighton–Everton | **BTTS-Nej** | 65% (58–71%) | 2,08 | kupong 1 | 2–1 | ❌ |
+| Brighton–Everton | Under 2,5 | 60% (52–67%) | 2,10 | — | 3 mål | ❌ |
+| Brighton–Everton | BTTS Ja | 37% (29–46%) | 1,68 | — | båda gjorde mål | ✅ |
+| Brighton–Everton | Everton över 0,5 | 45% (38–55%) | pris saknades | — | 1 mål | ✅ |
+| Arsenal–Bournemouth | **Över 2,5** | 57% (50–64%) | 1,83 | kupong 3 | 5 mål | ✅ |
+| Arsenal–Bournemouth | BTTS Ja | 55% (47–62%) | 1,83 | — | båda gjorde mål | ✅ |
+| Arsenal–Bournemouth | Arsenal vinst | 58% (51–64%) | 1,60 | — | 4–1 | ✅ |
+| Arsenal–Bournemouth | Bournemouth över 0,5 | 65% (57–72%) | pris saknades | — | 1 mål | ✅ |
+| Deportivo–Athletic | **BTTS Ja** | 62% (55–67%) | 1,72 | kupong 3 | 1–1 (bortamålet självmål) | ✅ |
+| Deportivo–Athletic | Över 2,5 | 50% (43–57%) | 1,93 | — | 2 mål | ❌ |
+| Deportivo–Athletic | Under 2,5 | 50% (43–57%) | 1,83 | — | 2 mål | ✅ |
+| Deportivo–Athletic | Athletic över 1,5 | 49% (42–56%) | pris saknades | — | 1 mål, och det ett självmål | ❌ |
+| Coventry–Villa | Över 2,5 | 62% (56–68%) | 1,58 | — (pass) | 6 mål | ✅ |
+| Coventry–Villa | BTTS Ja | 58% (51–64%) | 1,52 | — (pass) | Coventry 0 skott på mål | ❌ |
+| Coventry–Villa | Under 2,5 | 38% (32–44%) | 2,33 | — | 6 mål | ❌ |
+| Coventry–Villa | Aston Villa över 1,5 | 48% (41–55%) | pris saknades | — | 6 mål | ✅ |
+| Real Sociedad–Getafe | **BTTS-Nej** | 55% (48–62%) | 1,91 | kupong 1 | 2–0 | ✅ |
+| Real Sociedad–Getafe | Under 2,5 | 52% (45–59%) | 2,02 | — | 2 mål | ✅ |
+| Real Sociedad–Getafe | Real Sociedad vinst | 58% (51–64%) | 1,53 | — | 2–0 | ✅ |
+| Real Sociedad–Getafe | Getafe över 0,5 | 42% (35–50%) | pris saknades | — | 0 mål | ❌ |
+| Palace–United | Över 2,5 | 66% (60–72%) | 1,53 | — (pass) | 3 mål | ✅ |
+| Palace–United | BTTS Ja | 64% (58–70%) | 1,45 | — (pass) | båda gjorde mål | ✅ |
+| Palace–United | BTTS-Nej | 36% (30–42%) | 2,60 | — | båda gjorde mål | ❌ |
+| Palace–United | Palace över 1,5 | 59% (52–66%) | pris saknades | — | 2 mål | ✅ |
+| Real Madrid–Osasuna | **Osasuna +2,5** | 60% (52–68%) | 1,86 | kupong 2 | 0–5, marginal 5 | ❌ |
+| Real Madrid–Osasuna | BTTS Ja | 54% (46–61%) | 1,93 | — | Osasuna 0 skott på mål | ❌ |
+| Real Madrid–Osasuna | Över 2,5 | 74% (68–79%) | 1,25 | — (pass) | 5 mål | ✅ |
+| Real Madrid–Osasuna | Real Madrid över 2,5 | 44% (37–51%) | pris saknades | — | 5 mål | ✅ |
+
+**36 marknader bedömda, 21 landade.** Av de sju rekommenderade fotbollsmarknaderna landade fyra. **Tre av de fyra marknader som medvetet passades på pris landade** — Coventry–Villa över 2,5 (1,58, krävde 63,3%) med sex mål, Palace–United över 2,5 (1,53) och Real Madrid över 2,5 (1,25, krävde 80,0%). Passen var ändå rätt enligt **N5**: 74% mot ett krav på 80% är ett pass oavsett hur matchen slutar, och det är precis den skillnaden mellan prediktion och spel som regeln finns för.
+
+### Singelspel
+
+Speglar singeltabellen i sektion 3, rad för rad och i samma ordning.
+
+| Tid | Turnering | Match | Spel | Typ | Odds | Sannolikhet | Insats | Utfall | Resultat |
+|---|---|---|---|---|---|---|---|---|---|
+| 14:00 | La Liga | Atlético – Valencia | BTTS Ja | Mål | 1,98 | 56% (47–63%) | 40 kr | 2–2, båda gjorde mål | ✅ +39,20 kr |
+| 15:00 | PL | Arsenal – Bournemouth | Tavernier 1+ skott på mål | Skott | 2,02 | 68% (60–74%), rev. 66% (60–72%) | 50 kr | 72 min spelade, 0 skott på mål | ❌ −50 kr |
+| 15:00 | PL | Arsenal – Bournemouth | Kluivert 1+ skott på mål | Skott | 2,20 | 58% (50–65%), rev. 57% (49–64%) | 25 kr | 64 min spelade, 0 skott på mål (1 skott utanför) | ❌ −25 kr |
+| 15:00 | PL | Brighton – Everton | Dewsbury-Hall 1+ skott på mål | Skott | 1,93 | 58% (51–65%) | 25 kr | 90 min spelade, 2 skott, 0 på mål | ❌ −25 kr |
+
+**1/4 singlar, 140 kr satsat, −60,80 kr.** De tre skottraderna låg på ett angivet snitt kring 60% och gick 0/3; sannolikheten för det vid ärliga skattningar är ungefär 6%. Ingen av de tre föll på minuter.
+
+### Skott på mål
+
+| Lag | Spelare | Linje | Sannolikhet | Minuter | Skott på mål | Utfall |
+|---|---|---|---|---|---|---|
+| Atlético | Jonathan David | 1+ | 67% | 90 (start) | ej bedömbar (källorna motsäger varandra) | — |
+| Atlético | **Julián Álvarez** | 1+ | 66% | **0 — utanför truppen** | — | ❌ **minuter** |
+| Valencia | Umar Sadiq | 1+ | 59% | 65 (start, ut 65') | ≥1 (mål 29') | ✅ |
+| Atlético | Giuliano Simeone | — | underlag saknades | 55 (start, ut 55') | ej bedömbar | — |
+| Valencia | Javi Guerra | — | underlag saknades | 65 (start, ut 65') | ej bedömbar | — |
+| Valencia | Arnaut Danjuma | — | underlag saknades | 84 (start, ut 84') | ≥1 (mål 44') | ✅ |
+| Sunderland | Brian Brobbey | 1+ | 59% | 44 (inhopp 46') | 0 | ❌ |
+| Sunderland | Wilson Isidor | — | underlag saknades | 46 (start, ut 46') | 1 (mål 4') | ✅ |
+| Sunderland | Chemsdine Talbi | — | underlag saknades | 40 (start, ut 40') | 0 | ❌ |
+| Forest | Morgan Gibbs-White | — | underlag saknades | 90 (start) | 1 (av 5 skott) | ✅ |
+| Forest | Liam Delap | — | underlag saknades | 84 (start, ut 84') | 1 (mål 52') | ✅ |
+| Forest | Dan Ndoye | — | underlag saknades | 70 (start, ut 70') | 3 (mål 45+2') | ✅ |
+| Everton | Thierno Barry | 1+ | 70% | 63 (start, ut 63') | 0 (mål bortdömt 35') | ❌ |
+| Everton | **Kiernan Dewsbury-Hall** | 1+ | 58% | **90 (start)** | **0 (2 skott)** | ❌ |
+| Brighton | Diego Gómez | 1+ | 58% | 90 (start, ut 90+3') | 0 (2 skott) | ❌ |
+| Brighton | Charalampos Kostoulas | 1+ | 58% | 73 (start, ut 73') | 1 (mål 61', av 4 skott) | ✅ |
+| Brighton | Yasin Ayari | 1+ | 57% | 17 (inhopp 73') | 0 | ❌ |
+| Everton | Jack Grealish | — | underlag saknades | 63 (start, ut 63') | 0 | ❌ |
+| Bournemouth | **Marcus Tavernier** | 1+ | 66% | **72 (start, ut 72')** | **0** | ❌ |
+| Bournemouth | **Justin Kluivert** | 1+ | 57% | **64 (start, ut 64')** | **0** (1 skott utanför, frisparksassist) | ❌ |
+| Bournemouth | Rayan | 1+ | 61% | 82 (start, ut 82') | 1 | ✅ *(ej spelad)* |
+| Arsenal | Kai Havertz | — | underlag saknades | 82 (start, ut 82') | ≥1 (straffmål 9') | ✅ |
+| Arsenal | Martin Ødegaard | — | underlag saknades | 90 (start) | 3 (två mål) | ✅ |
+| Arsenal | Eberechi Eze | — | underlag saknades | 8 (inhopp 82') | 0 (1 skott) | ❌ |
+| Deportivo | Pierre-Emerick Aubameyang | 1+ | 71% | 90 (start) | 0 (1 skott) | ❌ |
+| Deportivo | Bil Nsongo | — | underlag saknades | 73 (start, ut 73') | 1 (mål 19') | ✅ |
+| Deportivo | David Mella | — | underlag saknades | 88 (start, ut 88') | 0 (1 skott) | ❌ |
+| Athletic | Iñaki Williams | — | underlag saknades | 77 (start, ut 77') | 1 | ✅ |
+| Athletic | Nico Williams | — | underlag saknades | 90 (start) | 1 | ✅ |
+| Athletic | Oihan Sancet | — | underlag saknades | 90 (start) | 1 (av 5 skott) | ✅ |
+| Aston Villa | Nicolas Jackson | 1+ | 60% | ej verifierad (på plan 13'–89') | 3 (hattrick) | ✅ |
+| Coventry | Brandon Thomas-Asante | — | underlag saknades | 72 (start, ut 72') | 0 (laget 0 på mål) | ❌ |
+| Coventry | Jack Rudoni | — | underlag saknades | 90 (start) | 0 (laget 0 på mål) | ❌ |
+| Coventry | Gustavo Hamer | — | underlag saknades | 90 (start) | 0 (laget 0 på mål) | ❌ |
+| Aston Villa | Johan Manzambi | — | underlag saknades | ej verifierad (på plan 18'–49') | 1 (mål 18') | ✅ |
+| Aston Villa | Emiliano Buendía | — | underlag saknades | ej verifierad (på plan 89') | ej bedömbar | — |
+| Real Sociedad | Mikel Oyarzabal | 1+ | 68% | 89 (start, ut 89') | ≥1 (straffmål 63') | ✅ |
+| Real Sociedad | Takefusa Kubo | — | underlag saknades | 90 (start) | 0 | ❌ |
+| Getafe | Gonçalo Guedes | — | underlag saknades | **0 — ej i elvan** | — | ❌ minuter |
+| Getafe | Enes Ünal | — | underlag saknades | 90 (start) | 0 | ❌ |
+| Getafe | Martín Satriano | — | underlag saknades | 72 (start, ut 72') | 1 | ✅ |
+| Real Sociedad | Orel Mangala | — | underlag saknades | **0 — ej i elvan** | — | ❌ minuter |
+| Manchester United | Bryan Mbeumo | 1+ | 68% | 90 (start) | ≥1 (mål 81') | ✅ |
+| Manchester United | Bruno Fernandes | 1+ | 63% | 90 (start) | 0 (1 skott) | ❌ |
+| Crystal Palace | Jean-Philippe Mateta | — | underlag saknades | 90 (start) | ≥2 (två mål) | ✅ |
+| Crystal Palace | Yeremy Pino | — | underlag saknades | 86 (start, ut 86') | 1 | ✅ |
+| Crystal Palace | Daichi Kamada | — | underlag saknades | ej verifierad | 1 | ✅ |
+| Manchester United | Matheus Cunha | — | underlag saknades | ej verifierad (saknas i matchdata) | ej bedömbar | — |
+| Real Madrid | Kylian Mbappé | **2+** | 72% | 78 (start, ut 78') | ≥1 bekräftat (straffmål 23'), 2+ ej bedömbar | — |
+| Osasuna | Ante Budimir | 1+ | 72% | 73 (start, ut 73') | **0 — laget fick 0 skott på mål** | ❌ |
+| Real Madrid | Jude Bellingham | 1+ | 61% | 79 (start, ut 79') | ej bedömbar | — |
+| Real Madrid | Vinícius Júnior | — | underlag saknades | 90 (start) | ≥1 (mål 77') | ✅ |
+| Real Madrid | Arda Güler | — | underlag saknades | 79 (start, ut 79') | 3 (mål 69', av 8 skott) | ✅ |
+| Osasuna | Raúl Moro | — | underlag saknades | 82 (start, ut 82') | **0 — laget fick 0 skott på mål** | ❌ |
+
+**54 rader, 49 med verifierade minuter, 47 avgjorda.** Av de **20** raderna med angiven sannolikhet gick **6 ✅ / 11 ❌ / 3 ej bedömbara** — en träffkvot på 35% mot ett angivet snitt kring 63%. Av de **34** raderna märkta `underlag saknas` i förhandsanalysen gick **18 ✅, 12 ❌** och fyra kunde inte avgöras — och **elva av dem gjorde mål**. Det är **J4**:s punkt i klartext igen: etiketten beskriver källan, inte spelaren.
+
+**Tre rader föll på minuter, och en av dem skulle aldrig ha skrivits.** Guedes och Mangala flaggades redan som döda rader i tillägget 17:45 och står kvar här bara för att **J7** kräver det. **Julián Álvarez är den allvarliga.** Han ströks ur Atléticos trupp med en fotskada som klubben bekräftade **den 12 december** — dagen *innan* filen skrevs — och raden publicerades ändå 13:00. Matchen sparkade igång 14:00, så tillägget 14:15 kunde per konstruktion inte fånga den: det skrev uttryckligen *"Atlético–Valencia rullar och rörs inte"*. Det är exakt mekanismen i **J4b** och **J4c** — en rad vars namn aldrig kontrollerades mot en verifierad aktuell trupp, i den enda match där ingen senare elvakontroll var möjlig.
+
+**Minuter var inte kvällens felläge — skjutandet var det.** Alla tre spelade skottsinglarna startade och fick normal speltid (72, 64 och 90 minuter) och ingen av dem fick ett enda skott på mål. Det är tvärtemot **J4**:s normalbild, där minuter är huvudfelet.
+
+### Kuponger
+
+| Kupong | Resultat | Fallet ben |
+|---|---|---|
+| 1 — Ankare (defensiv), 110 kr @ 3,97 | ❌ −110 kr | Brighton–Everton BTTS-Nej (2–1). Real Sociedad–Getafe BTTS-Nej ✅ |
+| 2 — Huvudspel, 80 kr @ 3,33 | ❌ −80 kr | **Båda**: Sunderland–Forest BTTS-Nej (2–2) och Osasuna +2,5 (0–5) |
+| 3 — Hedge (motsatt tes), 70 kr @ 3,15 | ✅ +150,50 kr | — (Deportivo BTTS Ja ✅, Arsenal–Bournemouth över 2,5 ✅) |
+
+**Ett kupongset, tre tillägg.** Filen har tre avsnitt men bara **ett** kupongset: 13:00-analysen satte de tre kupongerna, och tilläggen 14:15 och 17:45 räknade om dem utan att flytta en krona. Redovisningen per avsnitt blir därför en redovisning av hur skattningarna rörde sig, och alla tre tilläggen rörde dem åt fel håll:
+
+| Ben | 13:00 | Efter tillägg | Utfall | Riktning |
+|---|---|---|---|---|
+| Sunderland BTTS-Nej | 62% | **66%** (14:15) | ❌ | Upp — fel |
+| Arsenal–Bournemouth över 2,5 | 61% | **57%** (14:15), kvalitet 6,5 → 5,5 | ✅ | Ned — fel |
+| Real Sociedad BTTS-Nej | 58% | **55%** (17:45) | ✅ | Ned — fel |
+| Osasuna +2,5 | 62% | **60%** (17:45) | ❌ | Ned — rätt |
+| Brighton BTTS-Nej | 63% | **65%** (14:15) | ❌ | Upp — fel |
+
+Fyra av fem justeringar pekade åt fel håll. **Det är fem observationer och ingen lärdom** (**A2**) — det skrivs ut för att det ska gå att räkna på när serien är lång nog, inte för att justera något i dag.
+
+### Totalt: 1/3 kuponger · 1/4 singlar · −100,30 kr
+
+Kuponger: 260 kr satsat, 220,50 kr tillbaka → **−39,50 kr**. Singlar: 140 kr satsat, 79,20 kr tillbaka → **−60,80 kr**. Dagens netto **−100,30 kr**.
+
+*Priserna är inte verkliga pengar. Samtliga odds är indikativa och hämtade ur previewmaterial daterat 11 december (**I7**), två dygn före avspark; filen flaggade det själv. Summan bygger på de priserna rakt av. Spannet är okänt eftersom ingen marknad gick att prisas om på matchdagen — ett verkligt spelat utfall kan ligga åt båda hållen, och tyngst väger kupong 3:s 3,15, där hela nettot för kvällen sitter.*
+
+### Orsak
+
+| Spel | Utfall | Orsak |
+|---|---|---|
+| Atlético–Valencia BTTS Ja (singel) | +39,20 kr | Bra beslut — båda lagens egna målvägar höll; fyra mål före paus |
+| Brighton–Everton BTTS-Nej | ❌ | Varians — Evertons **enda** skott på mål på hela matchen gick in, deflekterat, i 72:a |
+| Real Sociedad–Getafe BTTS-Nej | ✅ | Bra beslut — nedjusteringen 58→55% på en formationsuppgift var onödig; bortalaget nollade för åttonde bortamatchen i rad |
+| Sunderland–Forest BTTS-Nej | ❌ | Dåliga data, och dålig tolkning på uppjusteringen — tesen vilade på **sex** hemmamatcher, under **A3**:s åttagräns och aldrig flaggad som kort urval; 14:15 lästes två bänkade anfallare som stängd målväg fyra minuter innan den startande spetsen gjorde mål |
+| Real Madrid–Osasuna Osasuna +2,5 | ❌ | Varians — 60% var en ärlig siffra (Poisson på filens egna snitt ger 59%); 0–5 ligger i svansen |
+| Deportivo–Athletic BTTS Ja | ✅ | Varians — rätt utfall av fel skäl: Athletic sköt 25 gånger utan eget mål och benet räddades av ett självmål i 85:e |
+| Arsenal–Bournemouth över 2,5 | ✅ | Bra beslut — benet hölls trots nedjusteringen till 🟡 5,5 (**L7**: försvagad, inte motbevisad); fem mål |
+| Tavernier 1+ skott på mål | −50 kr | Korrelation — 75 kr på två spelare i **samma** anfall; laget fick tre skott på mål och den tredje raden i samma match, som valdes bort just för exponeringen, tog ett av dem |
+| Kluivert 1+ skott på mål | −25 kr | Korrelation — samma match, samma anfall; exponeringen kvantifierades i skrift (**L6**) men flyttade ingen insats, vilket är **H5**:s invändning |
+| Dewsbury-Hall 1+ skott på mål | −25 kr | Varians — 90 spelade minuter och två skott, inget på mål; laget fick sitt första skott på mål i 72:a |
+| Kupong 1 (ankare, 110 kr) | −110 kr | Varians — kvällens största position på kvällens bäst skattade marknad, fälld av ett deflekterat skott |
+| Kupong 2 (80 kr) | −80 kr | Dåliga data — båda benen bar en brytpunkt inne i bandet, och det ena en venue-statistik under **A3**:s gräns |
+| Kupong 3 (70 kr) | +150,50 kr | Varians — kupongen filen själv kallade kvällens svagaste (🟡 5,5 efter elvorna) blev kvällens enda vinst |
+| Julián Álvarez, skottrad | ingen insats | **Dåliga data** — raden publicerades 13:00 om en spelare vars frånvaro klubben bekräftat den 12 december (**J4c**) |
+
+**Lärdom:** `BTTS-Nej` passerar **36 avgjorda observationer** i `CALIBRATION.md` med kvällens tre rader — över **A2b**:s trettio — och mäter **19/36 (52,8%) mot ett angivet snitt på 59,0%**, alltså sex procentenheter för optimistiskt, men med **+13,8% avkastning** på ett snittodds på 2,13. Det är ett räknat marknadsprior: *skatta ned, spela vidare* (**N7**), inte ett förbud. Bandet 65–69% står på **0/7** och är kvällens skarpaste delsignal — men sju är under **A2**:s åtta, så det skrivs ut och får inte verka ännu. Förslaget går via pull request mot `bet-bot-brain`; **A7**:s påstående att BTTS-Nej är WEAK EVIDENCE utan prior stämmer inte längre.
